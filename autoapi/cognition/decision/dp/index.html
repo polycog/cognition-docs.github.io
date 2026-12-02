@@ -6,7 +6,7 @@
     function setColorMode(t){let e=document.documentElement;e.setAttribute("data-color-mode",t);let a=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches,s=t;"auto"===t&&(s=a?"dark":"light"),"light"===s?(e.classList.remove("dark"),e.classList.add("light")):(e.classList.remove("light"),e.classList.add("dark"))}
     setColorMode(localStorage._theme||"auto");
   </script><link rel="stylesheet" type="text/css" href="../../../../_static/pygments.css?v=e1a1ceaf" />
-    <link rel="stylesheet" type="text/css" href="../../../../_static/shibuya.css?v=44020203" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/shibuya.css?v=2ceb65ce" />
     <link rel="stylesheet" type="text/css" href="../../../../_static/graphviz.css?v=4ae1632d" />
     <link rel="stylesheet" type="text/css" href="../../../../_static/copybutton.css?v=76b2166b" />
     <link media="print" rel="stylesheet" type="text/css" href="../../../../_static/print.css?v=20ff2c19" />
@@ -20,7 +20,8 @@
   --sy-f-heading: "Inter", var(--sy-f-sys), var(--sy-f-cjk), sans-serif;
 }
 </style>
-    <meta property="og:type" content="website"/><meta property="og:title" content="cognition.decision.dp"/>
+    
+  <meta property="og:type" content="website"/><meta property="og:title" content="cognition.decision.dp"/>
     <meta name="twitter:card" content="summary"/>
   </head>
 <body><div class="sy-head">
@@ -137,27 +138,27 @@ data-aria-dark="Switch to auto color mode">
 <li><a class="reference internal" href="#module-contents">Module Contents</a><ul>
 <li><a class="reference internal" href="#cognition.decision.dp.OPERATOR_SELF_PARAM"><code class="docutils literal notranslate"><span class="pre">OPERATOR_SELF_PARAM</span></code></a></li>
 <li><a class="reference internal" href="#cognition.decision.dp.Rank"><code class="docutils literal notranslate"><span class="pre">Rank</span></code></a><ul>
-<li><a class="reference internal" href="#cognition.decision.dp.Rank.HIGH"><code class="docutils literal notranslate">HIGH</span></code></a></li>
-<li><a class="reference internal" href="#cognition.decision.dp.Rank.MEDIUM"><code class="docutils literal notranslate">MEDIUM</span></code></a></li>
-<li><a class="reference internal" href="#cognition.decision.dp.Rank.LOW"><code class="docutils literal notranslate">LOW</span></code></a></li>
+<li><a class="reference internal" href="#cognition.decision.dp.Rank.HIGH"><code class="docutils literal notranslate"><span class="pre">Rank.HIGH</span></code></a></li>
+<li><a class="reference internal" href="#cognition.decision.dp.Rank.MEDIUM"><code class="docutils literal notranslate"><span class="pre">Rank.MEDIUM</span></code></a></li>
+<li><a class="reference internal" href="#cognition.decision.dp.Rank.LOW"><code class="docutils literal notranslate"><span class="pre">Rank.LOW</span></code></a></li>
 </ul>
 </li>
 <li><a class="reference internal" href="#cognition.decision.dp.args_added"><code class="docutils literal notranslate"><span class="pre">args_added()</span></code></a></li>
 <li><a class="reference internal" href="#cognition.decision.dp.create_elaborator"><code class="docutils literal notranslate"><span class="pre">create_elaborator()</span></code></a></li>
 <li><a class="reference internal" href="#cognition.decision.dp.NamedObject"><code class="docutils literal notranslate"><span class="pre">NamedObject</span></code></a><ul>
-<li><a class="reference internal" href="#cognition.decision.dp.NamedObject.name"><code class="docutils literal notranslate">name</span></code></a></li>
-<li><a class="reference internal" href="#cognition.decision.dp.NamedObject.params"><code class="docutils literal notranslate">params</span></code></a></li>
+<li><a class="reference internal" href="#cognition.decision.dp.NamedObject.name"><code class="docutils literal notranslate"><span class="pre">NamedObject.name</span></code></a></li>
+<li><a class="reference internal" href="#cognition.decision.dp.NamedObject.params"><code class="docutils literal notranslate"><span class="pre">NamedObject.params</span></code></a></li>
 </ul>
 </li>
 <li><a class="reference internal" href="#cognition.decision.dp.format_name_params"><code class="docutils literal notranslate"><span class="pre">format_name_params()</span></code></a></li>
 <li><a class="reference internal" href="#cognition.decision.dp.create_named_action"><code class="docutils literal notranslate"><span class="pre">create_named_action()</span></code></a></li>
 <li><a class="reference internal" href="#cognition.decision.dp.OperatorGenerator"><code class="docutils literal notranslate"><span class="pre">OperatorGenerator</span></code></a><ul>
-<li><a class="reference internal" href="#cognition.decision.dp.OperatorGenerator.get_name"><code class="docutils literal notranslate">get_name()</span></code></a></li>
-<li><a class="reference internal" href="#cognition.decision.dp.OperatorGenerator.generate"><code class="docutils literal notranslate">generate()</span></code></a></li>
+<li><a class="reference internal" href="#cognition.decision.dp.OperatorGenerator.get_name"><code class="docutils literal notranslate"><span class="pre">OperatorGenerator.get_name()</span></code></a></li>
+<li><a class="reference internal" href="#cognition.decision.dp.OperatorGenerator.generate"><code class="docutils literal notranslate"><span class="pre">OperatorGenerator.generate()</span></code></a></li>
 </ul>
 </li>
 <li><a class="reference internal" href="#cognition.decision.dp.Operator"><code class="docutils literal notranslate"><span class="pre">Operator</span></code></a><ul>
-<li><a class="reference internal" href="#cognition.decision.dp.Operator.can_perform"><code class="docutils literal notranslate">can_perform()</span></code></a></li>
+<li><a class="reference internal" href="#cognition.decision.dp.Operator.can_perform"><code class="docutils literal notranslate"><span class="pre">Operator.can_perform()</span></code></a></li>
 </ul>
 </li>
 <li><a class="reference internal" href="#cognition.decision.dp.add_generator"><code class="docutils literal notranslate"><span class="pre">add_generator()</span></code></a></li>
@@ -166,19 +167,19 @@ data-aria-dark="Switch to auto color mode">
 <li><a class="reference internal" href="#cognition.decision.dp.sorting_evaluator"><code class="docutils literal notranslate"><span class="pre">sorting_evaluator()</span></code></a></li>
 <li><a class="reference internal" href="#cognition.decision.dp.operator_sorting_key"><code class="docutils literal notranslate"><span class="pre">operator_sorting_key()</span></code></a></li>
 <li><a class="reference internal" href="#cognition.decision.dp.Elaborable"><code class="docutils literal notranslate"><span class="pre">Elaborable</span></code></a><ul>
-<li><a class="reference internal" href="#cognition.decision.dp.Elaborable.elaborator"><code class="docutils literal notranslate">elaborator</span></code></a></li>
+<li><a class="reference internal" href="#cognition.decision.dp.Elaborable.elaborator"><code class="docutils literal notranslate"><span class="pre">Elaborable.elaborator</span></code></a></li>
 </ul>
 </li>
 <li><a class="reference internal" href="#cognition.decision.dp.TERMINAL_ACTION_ATTR"><code class="docutils literal notranslate"><span class="pre">TERMINAL_ACTION_ATTR</span></code></a></li>
 <li><a class="reference internal" href="#cognition.decision.dp.DecisionProcess"><code class="docutils literal notranslate"><span class="pre">DecisionProcess</span></code></a><ul>
-<li><a class="reference internal" href="#cognition.decision.dp.DecisionProcess.args_added"><code class="docutils literal notranslate">args_added()</span></code></a></li>
-<li><a class="reference internal" href="#cognition.decision.dp.DecisionProcess.add_generator"><code class="docutils literal notranslate">add_generator()</span></code></a></li>
-<li><a class="reference internal" href="#cognition.decision.dp.DecisionProcess.add_generator_c"><code class="docutils literal notranslate">add_generator_c()</span></code></a></li>
-<li><a class="reference internal" href="#cognition.decision.dp.DecisionProcess.generator"><code class="docutils literal notranslate">generator()</span></code></a></li>
-<li><a class="reference internal" href="#cognition.decision.dp.DecisionProcess.add_operator"><code class="docutils literal notranslate">add_operator()</span></code></a></li>
-<li><a class="reference internal" href="#cognition.decision.dp.DecisionProcess.add_operator_c"><code class="docutils literal notranslate">add_operator_c()</span></code></a></li>
-<li><a class="reference internal" href="#cognition.decision.dp.DecisionProcess.operator"><code class="docutils literal notranslate">operator()</span></code></a></li>
-<li><a class="reference internal" href="#cognition.decision.dp.DecisionProcess.__call__"><code class="docutils literal notranslate">__call__()</span></code></a></li>
+<li><a class="reference internal" href="#cognition.decision.dp.DecisionProcess.args_added"><code class="docutils literal notranslate"><span class="pre">DecisionProcess.args_added()</span></code></a></li>
+<li><a class="reference internal" href="#cognition.decision.dp.DecisionProcess.add_generator"><code class="docutils literal notranslate"><span class="pre">DecisionProcess.add_generator()</span></code></a></li>
+<li><a class="reference internal" href="#cognition.decision.dp.DecisionProcess.add_generator_c"><code class="docutils literal notranslate"><span class="pre">DecisionProcess.add_generator_c()</span></code></a></li>
+<li><a class="reference internal" href="#cognition.decision.dp.DecisionProcess.generator"><code class="docutils literal notranslate"><span class="pre">DecisionProcess.generator()</span></code></a></li>
+<li><a class="reference internal" href="#cognition.decision.dp.DecisionProcess.add_operator"><code class="docutils literal notranslate"><span class="pre">DecisionProcess.add_operator()</span></code></a></li>
+<li><a class="reference internal" href="#cognition.decision.dp.DecisionProcess.add_operator_c"><code class="docutils literal notranslate"><span class="pre">DecisionProcess.add_operator_c()</span></code></a></li>
+<li><a class="reference internal" href="#cognition.decision.dp.DecisionProcess.operator"><code class="docutils literal notranslate"><span class="pre">DecisionProcess.operator()</span></code></a></li>
+<li><a class="reference internal" href="#cognition.decision.dp.DecisionProcess.__call__"><code class="docutils literal notranslate"><span class="pre">DecisionProcess.__call__()</span></code></a></li>
 </ul>
 </li>
 </ul>
@@ -226,10 +227,10 @@ data-aria-dark="Switch to auto color mode">
       <div class="relative min-w-0 max-w-6xl px-6 pb-6 pt-8 xl:px-12">
   <article class="yue" role="main">
           <section id="module-cognition.decision.dp">
-<span id="cognition-decision-dp"></span><h1>cognition.decision.dp<a class="headerlink" href="#module-cognition.decision.dp" title="Link to this heading">¶</a></h1>
+<span id="cognition-decision-dp"></span><h1>cognition.decision.dp<a class="headerlink" href="#module-cognition.decision.dp" title="Link to this heading">#</a></h1>
 <p>Decision process (with batteries included)</p>
 <section id="attributes">
-<h2>Attributes<a class="headerlink" href="#attributes" title="Link to this heading">¶</a></h2>
+<h2>Attributes<a class="headerlink" href="#attributes" title="Link to this heading">#</a></h2>
 <div class="table-wrapper autosummary longtable docutils container">
 <table class="autosummary longtable docutils align-default">
 <tbody>
@@ -244,7 +245,7 @@ data-aria-dark="Switch to auto color mode">
 </div>
 </section>
 <section id="classes">
-<h2>Classes<a class="headerlink" href="#classes" title="Link to this heading">¶</a></h2>
+<h2>Classes<a class="headerlink" href="#classes" title="Link to this heading">#</a></h2>
 <div class="table-wrapper autosummary longtable docutils container">
 <table class="autosummary longtable docutils align-default">
 <tbody>
@@ -271,7 +272,7 @@ data-aria-dark="Switch to auto color mode">
 </div>
 </section>
 <section id="functions">
-<h2>Functions<a class="headerlink" href="#functions" title="Link to this heading">¶</a></h2>
+<h2>Functions<a class="headerlink" href="#functions" title="Link to this heading">#</a></h2>
 <div class="table-wrapper autosummary longtable docutils container">
 <table class="autosummary longtable docutils align-default">
 <tbody>
@@ -307,34 +308,34 @@ data-aria-dark="Switch to auto color mode">
 </div>
 </section>
 <section id="module-contents">
-<h2>Module Contents<a class="headerlink" href="#module-contents" title="Link to this heading">¶</a></h2>
+<h2>Module Contents<a class="headerlink" href="#module-contents" title="Link to this heading">#</a></h2>
 <dl class="py data">
 <dt class="sig sig-object py" id="cognition.decision.dp.OPERATOR_SELF_PARAM">
-<span class="sig-prename descclassname"><span class="pre">cognition.decision.dp.</span></span><span class="sig-name descname"><span class="pre">OPERATOR_SELF_PARAM</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'_op'</span></span><a class="headerlink" href="#cognition.decision.dp.OPERATOR_SELF_PARAM" title="Link to this definition">¶</a></dt>
+<span class="sig-prename descclassname"><span class="pre">cognition.decision.dp.</span></span><span class="sig-name descname"><span class="pre">OPERATOR_SELF_PARAM</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'_op'</span></span><a class="headerlink" href="#cognition.decision.dp.OPERATOR_SELF_PARAM" title="Link to this definition">#</a></dt>
 <dd><p>Default <a class="reference internal" href="#cognition.decision.dp.NamedObject" title="cognition.decision.dp.NamedObject"><code class="xref py py-class docutils literal notranslate"><span class="pre">NamedObject</span></code></a> parameter key to access source operator</p>
 </dd></dl>
 
 <dl class="py class">
 <dt class="sig sig-object py" id="cognition.decision.dp.Rank">
-<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">cognition.decision.dp.</span></span><span class="sig-name descname"><span class="pre">Rank</span></span><a class="headerlink" href="#cognition.decision.dp.Rank" title="Link to this definition">¶</a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">cognition.decision.dp.</span></span><span class="sig-name descname"><span class="pre">Rank</span></span><a class="headerlink" href="#cognition.decision.dp.Rank" title="Link to this definition">#</a></dt>
 <dd><p>Bases: <code class="xref py py-obj docutils literal notranslate"><span class="pre">enum.IntEnum</span></code></p>
 <p>Example 3-level rankings of actions</p>
 <p>Initialize self.  See help(type(self)) for accurate signature.</p>
 <dl class="py attribute">
 <dt class="sig sig-object py" id="cognition.decision.dp.Rank.HIGH">
-<span class="sig-name descname"><span class="pre">HIGH</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">1</span></span><a class="headerlink" href="#cognition.decision.dp.Rank.HIGH" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">HIGH</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">1</span></span><a class="headerlink" href="#cognition.decision.dp.Rank.HIGH" title="Link to this definition">#</a></dt>
 <dd><p>High importance</p>
 </dd></dl>
 
 <dl class="py attribute">
 <dt class="sig sig-object py" id="cognition.decision.dp.Rank.MEDIUM">
-<span class="sig-name descname"><span class="pre">MEDIUM</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">2</span></span><a class="headerlink" href="#cognition.decision.dp.Rank.MEDIUM" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">MEDIUM</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">2</span></span><a class="headerlink" href="#cognition.decision.dp.Rank.MEDIUM" title="Link to this definition">#</a></dt>
 <dd><p>Medium importance</p>
 </dd></dl>
 
 <dl class="py attribute">
 <dt class="sig sig-object py" id="cognition.decision.dp.Rank.LOW">
-<span class="sig-name descname"><span class="pre">LOW</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">3</span></span><a class="headerlink" href="#cognition.decision.dp.Rank.LOW" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">LOW</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">3</span></span><a class="headerlink" href="#cognition.decision.dp.Rank.LOW" title="Link to this definition">#</a></dt>
 <dd><p>Low importance</p>
 </dd></dl>
 
@@ -342,7 +343,7 @@ data-aria-dark="Switch to auto color mode">
 
 <dl class="py function">
 <dt class="sig sig-object py" id="cognition.decision.dp.args_added">
-<span class="sig-prename descclassname"><span class="pre">cognition.decision.dp.</span></span><span class="sig-name descname"><span class="pre">args_added</span></span><span class="sig-paren">[</span><em class="sig-param"><span class="n"><span class="pre">S</span></span></em><span class="sig-paren">]</span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">dp</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">info</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.decision.dp.args_added" title="Link to this definition">¶</a></dt>
+<span class="sig-prename descclassname"><span class="pre">cognition.decision.dp.</span></span><span class="sig-name descname"><span class="pre">args_added</span></span><span class="sig-paren">[</span><em class="sig-param"><span class="n"><span class="pre">S</span></span></em><span class="sig-paren">]</span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">dp</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">info</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.decision.dp.args_added" title="Link to this definition">#</a></dt>
 <dd><p>Provides <cite>io.a</cite> values temporarily</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -362,7 +363,7 @@ data-aria-dark="Switch to auto color mode">
 
 <dl class="py function">
 <dt class="sig sig-object py" id="cognition.decision.dp.create_elaborator">
-<span class="sig-prename descclassname"><span class="pre">cognition.decision.dp.</span></span><span class="sig-name descname"><span class="pre">create_elaborator</span></span><span class="sig-paren">[</span><em class="sig-param"><span class="n"><span class="pre">S</span></span></em><span class="sig-paren">]</span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">name</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">kwargs</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.decision.dp.create_elaborator" title="Link to this definition">¶</a></dt>
+<span class="sig-prename descclassname"><span class="pre">cognition.decision.dp.</span></span><span class="sig-name descname"><span class="pre">create_elaborator</span></span><span class="sig-paren">[</span><em class="sig-param"><span class="n"><span class="pre">S</span></span></em><span class="sig-paren">]</span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">name</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">kwargs</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.decision.dp.create_elaborator" title="Link to this definition">#</a></dt>
 <dd><p>Elaborator generator given association between keywords and value-producing functions</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -382,12 +383,12 @@ data-aria-dark="Switch to auto color mode">
 
 <dl class="py class">
 <dt class="sig sig-object py" id="cognition.decision.dp.NamedObject">
-<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">cognition.decision.dp.</span></span><span class="sig-name descname"><span class="pre">NamedObject</span></span><a class="headerlink" href="#cognition.decision.dp.NamedObject" title="Link to this definition">¶</a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">cognition.decision.dp.</span></span><span class="sig-name descname"><span class="pre">NamedObject</span></span><a class="headerlink" href="#cognition.decision.dp.NamedObject" title="Link to this definition">#</a></dt>
 <dd><p>Bases: <code class="xref py py-obj docutils literal notranslate"><span class="pre">Protocol</span></code></p>
 <p>An object that has name/params annotations</p>
 <dl class="py property">
 <dt class="sig sig-object py" id="cognition.decision.dp.NamedObject.name">
-<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">name</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#cognition.decision.dp.NamedObject.name" title="Link to this definition">¶</a></dt>
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">name</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#cognition.decision.dp.NamedObject.name" title="Link to this definition">#</a></dt>
 <dd><dl class="field-list simple">
 <dt class="field-odd">Returns<span class="colon">:</span></dt>
 <dd class="field-odd"><p>object name</p>
@@ -400,7 +401,7 @@ data-aria-dark="Switch to auto color mode">
 
 <dl class="py property">
 <dt class="sig sig-object py" id="cognition.decision.dp.NamedObject.params">
-<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">params</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">collections.abc.Mapping</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">Any</span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#cognition.decision.dp.NamedObject.params" title="Link to this definition">¶</a></dt>
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">params</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">collections.abc.Mapping</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">Any</span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#cognition.decision.dp.NamedObject.params" title="Link to this definition">#</a></dt>
 <dd><dl class="field-list simple">
 <dt class="field-odd">Returns<span class="colon">:</span></dt>
 <dd class="field-odd"><p>optional augmentations in the name</p>
@@ -415,7 +416,7 @@ data-aria-dark="Switch to auto color mode">
 
 <dl class="py function">
 <dt class="sig sig-object py" id="cognition.decision.dp.format_name_params">
-<span class="sig-prename descclassname"><span class="pre">cognition.decision.dp.</span></span><span class="sig-name descname"><span class="pre">format_name_params</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">name</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">kwargs</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.decision.dp.format_name_params" title="Link to this definition">¶</a></dt>
+<span class="sig-prename descclassname"><span class="pre">cognition.decision.dp.</span></span><span class="sig-name descname"><span class="pre">format_name_params</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">name</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">kwargs</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.decision.dp.format_name_params" title="Link to this definition">#</a></dt>
 <dd><p>Naming convention for a combo of name + optional params
 (ignoring those whose name starts with an underscore)</p>
 <dl class="field-list simple">
@@ -436,7 +437,7 @@ data-aria-dark="Switch to auto color mode">
 
 <dl class="py function">
 <dt class="sig sig-object py" id="cognition.decision.dp.create_named_action">
-<span class="sig-prename descclassname"><span class="pre">cognition.decision.dp.</span></span><span class="sig-name descname"><span class="pre">create_named_action</span></span><span class="sig-paren">[</span><em class="sig-param"><span class="n"><span class="pre">S</span></span></em><span class="sig-paren">]</span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">name</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">f</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">kwargs</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.decision.dp.create_named_action" title="Link to this definition">¶</a></dt>
+<span class="sig-prename descclassname"><span class="pre">cognition.decision.dp.</span></span><span class="sig-name descname"><span class="pre">create_named_action</span></span><span class="sig-paren">[</span><em class="sig-param"><span class="n"><span class="pre">S</span></span></em><span class="sig-paren">]</span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">name</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">f</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">kwargs</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.decision.dp.create_named_action" title="Link to this definition">#</a></dt>
 <dd><p>Annotates an action via <code class="docutils literal notranslate"><span class="pre">str()</span></code> and attributes</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -457,7 +458,7 @@ data-aria-dark="Switch to auto color mode">
 
 <dl class="py class">
 <dt class="sig sig-object py" id="cognition.decision.dp.OperatorGenerator">
-<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">cognition.decision.dp.</span></span><span class="sig-name descname"><span class="pre">OperatorGenerator</span></span><span class="sig-paren">[</span><em class="sig-param"><span class="n"><span class="pre">S</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">X</span></span></em><span class="sig-paren">]</span><span class="sig-paren">(</span><em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">kwargs</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.decision.dp.OperatorGenerator" title="Link to this definition">¶</a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">cognition.decision.dp.</span></span><span class="sig-name descname"><span class="pre">OperatorGenerator</span></span><span class="sig-paren">[</span><em class="sig-param"><span class="n"><span class="pre">S</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">X</span></span></em><span class="sig-paren">]</span><span class="sig-paren">(</span><em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">kwargs</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.decision.dp.OperatorGenerator" title="Link to this definition">#</a></dt>
 <dd><p>Bases: <code class="xref py py-obj docutils literal notranslate"><span class="pre">_BaseOperator</span></code>[<code class="xref py py-obj docutils literal notranslate"><span class="pre">S</span></code>]</p>
 <p>A pattern for generating state-specific action(s)</p>
 <dl class="field-list simple">
@@ -470,7 +471,7 @@ data-aria-dark="Switch to auto color mode">
 </dl>
 <dl class="py method">
 <dt class="sig sig-object py" id="cognition.decision.dp.OperatorGenerator.get_name">
-<span class="property"><span class="k"><span class="pre">classmethod</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">get_name</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#cognition.decision.dp.OperatorGenerator.get_name" title="Link to this definition">¶</a></dt>
+<span class="property"><span class="k"><span class="pre">classmethod</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">get_name</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#cognition.decision.dp.OperatorGenerator.get_name" title="Link to this definition">#</a></dt>
 <dd><dl class="field-list simple">
 <dt class="field-odd">Abstractmethod<span class="colon">:</span></dt>
 <dd class="field-odd"><p></p></dd>
@@ -485,7 +486,7 @@ data-aria-dark="Switch to auto color mode">
 
 <dl class="py method">
 <dt class="sig sig-object py" id="cognition.decision.dp.OperatorGenerator.generate">
-<span class="property"><span class="k"><span class="pre">classmethod</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">generate</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">state</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">io</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">extra</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.decision.dp.OperatorGenerator.generate" title="Link to this definition">¶</a></dt>
+<span class="property"><span class="k"><span class="pre">classmethod</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">generate</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">state</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">io</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">extra</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.decision.dp.OperatorGenerator.generate" title="Link to this definition">#</a></dt>
 <dd><dl class="field-list simple">
 <dt class="field-odd">Abstractmethod<span class="colon">:</span></dt>
 <dd class="field-odd"><p></p></dd>
@@ -522,7 +523,7 @@ data-aria-dark="Switch to auto color mode">
 
 <dl class="py class">
 <dt class="sig sig-object py" id="cognition.decision.dp.Operator">
-<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">cognition.decision.dp.</span></span><span class="sig-name descname"><span class="pre">Operator</span></span><span class="sig-paren">[</span><em class="sig-param"><span class="n"><span class="pre">S</span></span></em><span class="sig-paren">]</span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">name</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">kwargs</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.decision.dp.Operator" title="Link to this definition">¶</a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">cognition.decision.dp.</span></span><span class="sig-name descname"><span class="pre">Operator</span></span><span class="sig-paren">[</span><em class="sig-param"><span class="n"><span class="pre">S</span></span></em><span class="sig-paren">]</span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">name</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">kwargs</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.decision.dp.Operator" title="Link to this definition">#</a></dt>
 <dd><p>Bases: <code class="xref py py-obj docutils literal notranslate"><span class="pre">_BaseOperator</span></code>[<code class="xref py py-obj docutils literal notranslate"><span class="pre">S</span></code>]</p>
 <p>A predicate gating a single action</p>
 <dl class="field-list simple">
@@ -535,7 +536,7 @@ data-aria-dark="Switch to auto color mode">
 </dl>
 <dl class="py method">
 <dt class="sig sig-object py" id="cognition.decision.dp.Operator.can_perform">
-<span class="property"><span class="k"><span class="pre">abstractmethod</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">can_perform</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">state</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">io</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.decision.dp.Operator.can_perform" title="Link to this definition">¶</a></dt>
+<span class="property"><span class="k"><span class="pre">abstractmethod</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">can_perform</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">state</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">io</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.decision.dp.Operator.can_perform" title="Link to this definition">#</a></dt>
 <dd><p>Does the action hold in the current state?</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -557,7 +558,7 @@ data-aria-dark="Switch to auto color mode">
 
 <dl class="py function">
 <dt class="sig sig-object py" id="cognition.decision.dp.add_generator">
-<span class="sig-prename descclassname"><span class="pre">cognition.decision.dp.</span></span><span class="sig-name descname"><span class="pre">add_generator</span></span><span class="sig-paren">[</span><em class="sig-param"><span class="n"><span class="pre">S</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">X</span></span></em><span class="sig-paren">]</span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">dp</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">gen_type</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">extra</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">self_param</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">OPERATOR_SELF_PARAM</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.decision.dp.add_generator" title="Link to this definition">¶</a></dt>
+<span class="sig-prename descclassname"><span class="pre">cognition.decision.dp.</span></span><span class="sig-name descname"><span class="pre">add_generator</span></span><span class="sig-paren">[</span><em class="sig-param"><span class="n"><span class="pre">S</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">X</span></span></em><span class="sig-paren">]</span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">dp</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">gen_type</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">extra</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">self_param</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">OPERATOR_SELF_PARAM</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.decision.dp.add_generator" title="Link to this definition">#</a></dt>
 <dd><p>Instantiates the generator within a decision process</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -580,7 +581,7 @@ action param -&gt; the produced ops (for purposes of comparison)</p></li>
 
 <dl class="py function">
 <dt class="sig sig-object py" id="cognition.decision.dp.add_operator">
-<span class="sig-prename descclassname"><span class="pre">cognition.decision.dp.</span></span><span class="sig-name descname"><span class="pre">add_operator</span></span><span class="sig-paren">[</span><em class="sig-param"><span class="n"><span class="pre">S</span></span></em><span class="sig-paren">]</span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">dp</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">op</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">self_param</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">OPERATOR_SELF_PARAM</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.decision.dp.add_operator" title="Link to this definition">¶</a></dt>
+<span class="sig-prename descclassname"><span class="pre">cognition.decision.dp.</span></span><span class="sig-name descname"><span class="pre">add_operator</span></span><span class="sig-paren">[</span><em class="sig-param"><span class="n"><span class="pre">S</span></span></em><span class="sig-paren">]</span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">dp</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">op</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">self_param</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">OPERATOR_SELF_PARAM</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.decision.dp.add_operator" title="Link to this definition">#</a></dt>
 <dd><p>Instantiates the operator within a decision process</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -601,7 +602,7 @@ action param -&gt; the produced ops (for purposes of comparison)</p></li>
 
 <dl class="py function">
 <dt class="sig sig-object py" id="cognition.decision.dp.uniform_evaluator">
-<span class="sig-prename descclassname"><span class="pre">cognition.decision.dp.</span></span><span class="sig-name descname"><span class="pre">uniform_evaluator</span></span><span class="sig-paren">[</span><em class="sig-param"><span class="n"><span class="pre">S</span></span></em><span class="sig-paren">]</span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">r</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">p</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">lambda</span> <span class="pre">_:</span> <span class="pre">...</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">name</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.decision.dp.uniform_evaluator" title="Link to this definition">¶</a></dt>
+<span class="sig-prename descclassname"><span class="pre">cognition.decision.dp.</span></span><span class="sig-name descname"><span class="pre">uniform_evaluator</span></span><span class="sig-paren">[</span><em class="sig-param"><span class="n"><span class="pre">S</span></span></em><span class="sig-paren">]</span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">r</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">p</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">lambda</span> <span class="pre">_:</span> <span class="pre">...</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">name</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.decision.dp.uniform_evaluator" title="Link to this definition">#</a></dt>
 <dd><p>Applies a supplied rank to all potential actions that satisfy a predicate</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -622,7 +623,7 @@ action param -&gt; the produced ops (for purposes of comparison)</p></li>
 
 <dl class="py function">
 <dt class="sig sig-object py" id="cognition.decision.dp.sorting_evaluator">
-<span class="sig-prename descclassname"><span class="pre">cognition.decision.dp.</span></span><span class="sig-name descname"><span class="pre">sorting_evaluator</span></span><span class="sig-paren">[</span><em class="sig-param"><span class="n"><span class="pre">S</span></span></em><span class="sig-paren">]</span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">sorting_key</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">p</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">lambda</span> <span class="pre">_:</span> <span class="pre">...</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">rank_start</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">1</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">name</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.decision.dp.sorting_evaluator" title="Link to this definition">¶</a></dt>
+<span class="sig-prename descclassname"><span class="pre">cognition.decision.dp.</span></span><span class="sig-name descname"><span class="pre">sorting_evaluator</span></span><span class="sig-paren">[</span><em class="sig-param"><span class="n"><span class="pre">S</span></span></em><span class="sig-paren">]</span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">sorting_key</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">p</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">lambda</span> <span class="pre">_:</span> <span class="pre">...</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">rank_start</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">1</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">name</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.decision.dp.sorting_evaluator" title="Link to this definition">#</a></dt>
 <dd><p>Associates rankings based upon relative sorting order over actions</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -644,7 +645,7 @@ action param -&gt; the produced ops (for purposes of comparison)</p></li>
 
 <dl class="py function">
 <dt class="sig sig-object py" id="cognition.decision.dp.operator_sorting_key">
-<span class="sig-prename descclassname"><span class="pre">cognition.decision.dp.</span></span><span class="sig-name descname"><span class="pre">operator_sorting_key</span></span><span class="sig-paren">[</span><em class="sig-param"><span class="n"><span class="pre">S</span></span></em><span class="sig-paren">]</span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">op_param</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">OPERATOR_SELF_PARAM</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.decision.dp.operator_sorting_key" title="Link to this definition">¶</a></dt>
+<span class="sig-prename descclassname"><span class="pre">cognition.decision.dp.</span></span><span class="sig-name descname"><span class="pre">operator_sorting_key</span></span><span class="sig-paren">[</span><em class="sig-param"><span class="n"><span class="pre">S</span></span></em><span class="sig-paren">]</span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">op_param</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">OPERATOR_SELF_PARAM</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.decision.dp.operator_sorting_key" title="Link to this definition">#</a></dt>
 <dd><p>Produces an action sorting key for actions derived from operators</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -661,14 +662,14 @@ action param -&gt; the produced ops (for purposes of comparison)</p></li>
 
 <dl class="py class">
 <dt class="sig sig-object py" id="cognition.decision.dp.Elaborable">
-<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">cognition.decision.dp.</span></span><span class="sig-name descname"><span class="pre">Elaborable</span></span><span class="sig-paren">[</span><em class="sig-param"><span class="n"><span class="pre">S</span></span></em><span class="sig-paren">]</span><a class="headerlink" href="#cognition.decision.dp.Elaborable" title="Link to this definition">¶</a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">cognition.decision.dp.</span></span><span class="sig-name descname"><span class="pre">Elaborable</span></span><span class="sig-paren">[</span><em class="sig-param"><span class="n"><span class="pre">S</span></span></em><span class="sig-paren">]</span><a class="headerlink" href="#cognition.decision.dp.Elaborable" title="Link to this definition">#</a></dt>
 <dd><p>Bases: <code class="xref py py-obj docutils literal notranslate"><span class="pre">Protocol</span></code></p>
 <p>Defines a state that supplies an
 elaborator, to be added to a decision
 process upon initialization</p>
 <dl class="py property">
 <dt class="sig sig-object py" id="cognition.decision.dp.Elaborable.elaborator">
-<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">elaborator</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference internal" href="../core/index.html#cognition.decision.core.Elaborator" title="cognition.decision.core.Elaborator"><span class="pre">cognition.decision.core.Elaborator</span></a><span class="p"><span class="pre">[</span></span><span class="pre">S</span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#cognition.decision.dp.Elaborable.elaborator" title="Link to this definition">¶</a></dt>
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">elaborator</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference internal" href="../core/index.html#cognition.decision.core.Elaborator" title="cognition.decision.core.Elaborator"><span class="pre">cognition.decision.core.Elaborator</span></a><span class="p"><span class="pre">[</span></span><span class="pre">S</span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#cognition.decision.dp.Elaborable.elaborator" title="Link to this definition">#</a></dt>
 <dd><dl class="field-list simple">
 <dt class="field-odd">Abstractmethod<span class="colon">:</span></dt>
 <dd class="field-odd"><p></p></dd>
@@ -691,13 +692,13 @@ process upon initialization</p>
 
 <dl class="py data">
 <dt class="sig sig-object py" id="cognition.decision.dp.TERMINAL_ACTION_ATTR">
-<span class="sig-prename descclassname"><span class="pre">cognition.decision.dp.</span></span><span class="sig-name descname"><span class="pre">TERMINAL_ACTION_ATTR</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'terminal'</span></span><a class="headerlink" href="#cognition.decision.dp.TERMINAL_ACTION_ATTR" title="Link to this definition">¶</a></dt>
+<span class="sig-prename descclassname"><span class="pre">cognition.decision.dp.</span></span><span class="sig-name descname"><span class="pre">TERMINAL_ACTION_ATTR</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'terminal'</span></span><a class="headerlink" href="#cognition.decision.dp.TERMINAL_ACTION_ATTR" title="Link to this definition">#</a></dt>
 <dd><p>Attribute name to trigger termination for a selected action</p>
 </dd></dl>
 
 <dl class="py class">
 <dt class="sig sig-object py" id="cognition.decision.dp.DecisionProcess">
-<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">cognition.decision.dp.</span></span><span class="sig-name descname"><span class="pre">DecisionProcess</span></span><span class="sig-paren">[</span><em class="sig-param"><span class="n"><span class="pre">S</span></span></em><span class="sig-paren">]</span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">state_initializer</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">enable_terminal_check</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">True</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.decision.dp.DecisionProcess" title="Link to this definition">¶</a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">cognition.decision.dp.</span></span><span class="sig-name descname"><span class="pre">DecisionProcess</span></span><span class="sig-paren">[</span><em class="sig-param"><span class="n"><span class="pre">S</span></span></em><span class="sig-paren">]</span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">state_initializer</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">enable_terminal_check</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">True</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.decision.dp.DecisionProcess" title="Link to this definition">#</a></dt>
 <dd><p>Bases: <a class="reference internal" href="../core/index.html#cognition.decision.core.BaseDecisionProcess" title="cognition.decision.core.BaseDecisionProcess"><code class="xref py py-obj docutils literal notranslate"><span class="pre">cognition.decision.core.BaseDecisionProcess</span></code></a>[<code class="xref py py-obj docutils literal notranslate"><span class="pre">S</span></code>]</p>
 <p>Decision process implementation with batteries included</p>
 <dl class="field-list simple">
@@ -714,7 +715,7 @@ triggers termination during check</p></li>
 </dl>
 <dl class="py method">
 <dt class="sig sig-object py" id="cognition.decision.dp.DecisionProcess.args_added">
-<span class="sig-name descname"><span class="pre">args_added</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">info</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.decision.dp.DecisionProcess.args_added" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">args_added</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">info</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.decision.dp.DecisionProcess.args_added" title="Link to this definition">#</a></dt>
 <dd><p>Pass-thru to <a class="reference internal" href="#cognition.decision.dp.args_added" title="cognition.decision.dp.args_added"><code class="xref py py-func docutils literal notranslate"><span class="pre">args_added()</span></code></a></p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -728,7 +729,7 @@ triggers termination during check</p></li>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="cognition.decision.dp.DecisionProcess.add_generator">
-<span class="sig-name descname"><span class="pre">add_generator</span></span><span class="sig-paren">[</span><em class="sig-param"><span class="n"><span class="pre">X</span></span></em><span class="sig-paren">]</span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">gen_type</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">extra</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">self_param</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">OPERATOR_SELF_PARAM</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.decision.dp.DecisionProcess.add_generator" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">add_generator</span></span><span class="sig-paren">[</span><em class="sig-param"><span class="n"><span class="pre">X</span></span></em><span class="sig-paren">]</span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">gen_type</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">extra</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">self_param</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">OPERATOR_SELF_PARAM</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.decision.dp.DecisionProcess.add_generator" title="Link to this definition">#</a></dt>
 <dd><p>Pass-thru to <a class="reference internal" href="#cognition.decision.dp.add_generator" title="cognition.decision.dp.add_generator"><code class="xref py py-func docutils literal notranslate"><span class="pre">add_generator()</span></code></a>.</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -749,7 +750,7 @@ triggers termination during check</p></li>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="cognition.decision.dp.DecisionProcess.add_generator_c">
-<span class="sig-name descname"><span class="pre">add_generator_c</span></span><span class="sig-paren">[</span><em class="sig-param"><span class="n"><span class="pre">X</span></span></em><span class="sig-paren">]</span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">gen_type</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">extra</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">self_param</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">OPERATOR_SELF_PARAM</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.decision.dp.DecisionProcess.add_generator_c" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">add_generator_c</span></span><span class="sig-paren">[</span><em class="sig-param"><span class="n"><span class="pre">X</span></span></em><span class="sig-paren">]</span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">gen_type</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">extra</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">self_param</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">OPERATOR_SELF_PARAM</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.decision.dp.DecisionProcess.add_generator_c" title="Link to this definition">#</a></dt>
 <dd><p>Pass-thru to <a class="reference internal" href="#cognition.decision.dp.DecisionProcess.add_generator" title="cognition.decision.dp.DecisionProcess.add_generator"><code class="xref py py-meth docutils literal notranslate"><span class="pre">DecisionProcess.add_generator()</span></code></a>.</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -770,7 +771,7 @@ triggers termination during check</p></li>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="cognition.decision.dp.DecisionProcess.generator">
-<span class="sig-name descname"><span class="pre">generator</span></span><span class="sig-paren">[</span><em class="sig-param"><span class="n"><span class="pre">X</span></span></em><span class="sig-paren">]</span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">extra</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">self_param</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">OPERATOR_SELF_PARAM</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.decision.dp.DecisionProcess.generator" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">generator</span></span><span class="sig-paren">[</span><em class="sig-param"><span class="n"><span class="pre">X</span></span></em><span class="sig-paren">]</span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">extra</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">self_param</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">OPERATOR_SELF_PARAM</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.decision.dp.DecisionProcess.generator" title="Link to this definition">#</a></dt>
 <dd><p>Decorator version of <a class="reference internal" href="#cognition.decision.dp.add_generator" title="cognition.decision.dp.add_generator"><code class="xref py py-meth docutils literal notranslate"><span class="pre">add_generator()</span></code></a></p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -790,7 +791,7 @@ triggers termination during check</p></li>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="cognition.decision.dp.DecisionProcess.add_operator">
-<span class="sig-name descname"><span class="pre">add_operator</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">op</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">self_param</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">OPERATOR_SELF_PARAM</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.decision.dp.DecisionProcess.add_operator" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">add_operator</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">op</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">self_param</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">OPERATOR_SELF_PARAM</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.decision.dp.DecisionProcess.add_operator" title="Link to this definition">#</a></dt>
 <dd><p>Pass-thru to <a class="reference internal" href="#cognition.decision.dp.add_operator" title="cognition.decision.dp.add_operator"><code class="xref py py-func docutils literal notranslate"><span class="pre">add_operator()</span></code></a>.</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -810,7 +811,7 @@ triggers termination during check</p></li>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="cognition.decision.dp.DecisionProcess.add_operator_c">
-<span class="sig-name descname"><span class="pre">add_operator_c</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">op</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">self_param</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">OPERATOR_SELF_PARAM</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.decision.dp.DecisionProcess.add_operator_c" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">add_operator_c</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">op</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">self_param</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">OPERATOR_SELF_PARAM</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.decision.dp.DecisionProcess.add_operator_c" title="Link to this definition">#</a></dt>
 <dd><p>Pass-thru to <a class="reference internal" href="#cognition.decision.dp.add_operator" title="cognition.decision.dp.add_operator"><code class="xref py py-meth docutils literal notranslate"><span class="pre">add_operator()</span></code></a>.</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -830,7 +831,7 @@ triggers termination during check</p></li>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="cognition.decision.dp.DecisionProcess.operator">
-<span class="sig-name descname"><span class="pre">operator</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">op_name</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">self_param</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">OPERATOR_SELF_PARAM</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">kwargs</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.decision.dp.DecisionProcess.operator" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">operator</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">op_name</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">self_param</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">OPERATOR_SELF_PARAM</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">kwargs</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.decision.dp.DecisionProcess.operator" title="Link to this definition">#</a></dt>
 <dd><p>Decorator version of <a class="reference internal" href="#cognition.decision.dp.add_operator" title="cognition.decision.dp.add_operator"><code class="xref py py-meth docutils literal notranslate"><span class="pre">add_operator()</span></code></a>
 that assumes instantiation takes a positional name
 and arbitrary keywords</p>
@@ -853,7 +854,7 @@ and arbitrary keywords</p>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="cognition.decision.dp.DecisionProcess.__call__">
-<span class="sig-name descname"><span class="pre">__call__</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">max_cycles</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">suppress_errors</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">True</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">args</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.decision.dp.DecisionProcess.__call__" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">__call__</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">max_cycles</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">suppress_errors</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">True</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">args</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.decision.dp.DecisionProcess.__call__" title="Link to this definition">#</a></dt>
 <dd><p>Execute the decision process, function-style</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -923,5 +924,5 @@ without any exceptions; <code class="docutils literal notranslate"><span class="
       <script src="../../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
       <script src="../../../../_static/clipboard.min.js?v=a7894cd8"></script>
       <script src="../../../../_static/copybutton.js?v=f281be69"></script>
-      <script src="../../../../_static/shibuya.js?v=cac61aee"></script></body>
+      <script src="../../../../_static/shibuya.js?v=50760d75"></script></body>
 </html>

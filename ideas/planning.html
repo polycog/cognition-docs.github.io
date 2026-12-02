@@ -6,7 +6,7 @@
     function setColorMode(t){let e=document.documentElement;e.setAttribute("data-color-mode",t);let a=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches,s=t;"auto"===t&&(s=a?"dark":"light"),"light"===s?(e.classList.remove("dark"),e.classList.add("light")):(e.classList.remove("light"),e.classList.add("dark"))}
     setColorMode(localStorage._theme||"auto");
   </script><link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=e1a1ceaf" />
-    <link rel="stylesheet" type="text/css" href="../_static/shibuya.css?v=44020203" />
+    <link rel="stylesheet" type="text/css" href="../_static/shibuya.css?v=2ceb65ce" />
     <link rel="stylesheet" type="text/css" href="../_static/graphviz.css?v=4ae1632d" />
     <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
     <link media="print" rel="stylesheet" type="text/css" href="../_static/print.css?v=20ff2c19" />
@@ -20,7 +20,8 @@
   --sy-f-heading: "Inter", var(--sy-f-sys), var(--sy-f-cjk), sans-serif;
 }
 </style>
-    <meta property="og:type" content="website"/><meta property="og:title" content="Reasoning: Planning"/>
+    
+  <meta property="og:type" content="website"/><meta property="og:title" content="Reasoning: Planning"/>
     <meta name="twitter:card" content="summary"/>
   </head>
 <body><div class="sy-head">
@@ -175,7 +176,7 @@ data-aria-dark="Switch to auto color mode">
       <div class="relative min-w-0 max-w-6xl px-6 pb-6 pt-8 xl:px-12">
   <article class="yue" role="main">
           <section class="tex2jax_ignore mathjax_ignore" id="reasoning-planning">
-<h1>Reasoning: Planning<a class="headerlink" href="#reasoning-planning" title="Link to this heading">¶</a></h1>
+<h1>Reasoning: Planning<a class="headerlink" href="#reasoning-planning" title="Link to this heading">#</a></h1>
 <p>At its core, planning is the process of generating a causal sequence of actions from a given starting point to achieve a desired target state.</p>
 <div class="note admonition">
 <p class="admonition-title">Agentic AI Equivalent</p>
@@ -195,7 +196,7 @@ A target logical condition that explicitly defines the criteria for a successful
 General-purpose graph traversal and optimization algorithms (e.g., <span class="math notranslate nohighlight">\(A^*\)</span>, Breadth-First Search, Depth-First Search) used to systematically explore the state-action graph and discover an optimal path from the initial state to a goal state.</p></li>
 </ol>
 <section id="planning-vs-decision-processes">
-<h2>Planning vs. Decision Processes<a class="headerlink" href="#planning-vs-decision-processes" title="Link to this heading">¶</a></h2>
+<h2>Planning vs. Decision Processes<a class="headerlink" href="#planning-vs-decision-processes" title="Link to this heading">#</a></h2>
 <p>While closely related, Planning and <a class="reference internal" href="kadp.html"><span class="std std-doc">Decision Process (DP)</span></a> operate at different stages of execution:</p>
 <ul class="simple">
 <li><p><strong>Planner</strong>: Operates offline in a hypothetical state space – it searches for and outputs a static sequence of actions (a plan) without altering the live system.</p></li>
@@ -203,7 +204,7 @@ General-purpose graph traversal and optimization algorithms (e.g., <span class="
 </ul>
 </section>
 <section id="what-are-the-scientific-principles">
-<h2>What are the scientific principles?<a class="headerlink" href="#what-are-the-scientific-principles" title="Link to this heading">¶</a></h2>
+<h2>What are the scientific principles?<a class="headerlink" href="#what-are-the-scientific-principles" title="Link to this heading">#</a></h2>
 <p><a class="reference external" href="https://www.icaps-conference.org/">Automated Planning and Scheduling</a> is an Artificial Intelligence discipline that provides a mathematically rigorous framework for autonomous decision-making through deterministic state-space search. While modern Large Language Models (LLMs) excel at natural language parsing and intuition, they struggle with multi-step search, strict constraint adherence, and provable correctness guarantees. Formal planning engines bridge this gap by serving as sound reasoning systems that guarantee valid, executable plan generation—making them essential for mission-critical, high-stakes autonomous systems like NASA JPL’s Mars Rover activity scheduling, where operational failure is unacceptable.</p>
 <div class="admonition seealso">
 <p class="admonition-title">See also</p>
@@ -217,7 +218,7 @@ General-purpose graph traversal and optimization algorithms (e.g., <span class="
 </div>
 </section>
 <section id="why-use-planning">
-<h2>Why Use Planning?<a class="headerlink" href="#why-use-planning" title="Link to this heading">¶</a></h2>
+<h2>Why Use Planning?<a class="headerlink" href="#why-use-planning" title="Link to this heading">#</a></h2>
 <ul class="simple">
 <li><p><strong>Explainability:</strong> Generates transparent action sequences where every step can be traced back to explicit state transitions and decision logic.</p></li>
 <li><p><strong>Causal Determinism:</strong> Ensures that actions are only selected if their preconditions are strictly met, eliminating hallucinations or illegal state transitions.</p></li>
@@ -226,10 +227,10 @@ General-purpose graph traversal and optimization algorithms (e.g., <span class="
 </ul>
 </section>
 <section id="implementation-details">
-<h2>Implementation Details<a class="headerlink" href="#implementation-details" title="Link to this heading">¶</a></h2>
+<h2>Implementation Details<a class="headerlink" href="#implementation-details" title="Link to this heading">#</a></h2>
 <p>The library provides a base implementation of graph search via the <code class="docutils literal notranslate"><span class="pre">SearchPlanner</span></code> class, which iteratively explores sequential action spaces until a goal is met.</p>
 <section id="core-architecture">
-<h3>Core Architecture<a class="headerlink" href="#core-architecture" title="Link to this heading">¶</a></h3>
+<h3>Core Architecture<a class="headerlink" href="#core-architecture" title="Link to this heading">#</a></h3>
 <p>To initialize and run a <code class="docutils literal notranslate"><span class="pre">SearchPlanner</span></code>, supply the following inputs:</p>
 <div class="table-wrapper colwidths-auto docutils container">
 <table class="docutils align-default">
@@ -265,7 +266,7 @@ General-purpose graph traversal and optimization algorithms (e.g., <span class="
 </div>
 </section>
 <section id="frontier-strategies">
-<h3>Frontier Strategies<a class="headerlink" href="#frontier-strategies" title="Link to this heading">¶</a></h3>
+<h3>Frontier Strategies<a class="headerlink" href="#frontier-strategies" title="Link to this heading">#</a></h3>
 <p>The library ships with several standard frontier factories to control search behavior:</p>
 <ul class="simple">
 <li><p><strong><code class="docutils literal notranslate"><span class="pre">Stack</span></code>:</strong> Performs Depth-First Search (DFS). Useful in memory-constrained settings where deep solution paths exist.</p></li>
@@ -278,7 +279,7 @@ General-purpose graph traversal and optimization algorithms (e.g., <span class="
 </ul>
 </section>
 <section id="action-abstractions-succession-functions">
-<h3>Action Abstractions &amp; Succession Functions<a class="headerlink" href="#action-abstractions-succession-functions" title="Link to this heading">¶</a></h3>
+<h3>Action Abstractions &amp; Succession Functions<a class="headerlink" href="#action-abstractions-succession-functions" title="Link to this heading">#</a></h3>
 <p>To simplify building custom succession functions, the library provides built-in action pattern abstractions:</p>
 <ul class="simple">
 <li><p><strong><code class="docutils literal notranslate"><span class="pre">SearchPlannerStaticOption</span></code>:</strong> Represents a static planner action available across multiple planner states.</p>
@@ -354,7 +355,7 @@ General-purpose graph traversal and optimization algorithms (e.g., <span class="
       <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
       <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
       <script src="../_static/copybutton.js?v=f281be69"></script>
-      <script src="../_static/shibuya.js?v=cac61aee"></script>
+      <script src="../_static/shibuya.js?v=50760d75"></script>
       <script>window.MathJax = {"options": {"processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
       <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script></body>
 </html>

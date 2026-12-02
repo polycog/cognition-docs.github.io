@@ -6,7 +6,7 @@
     function setColorMode(t){let e=document.documentElement;e.setAttribute("data-color-mode",t);let a=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches,s=t;"auto"===t&&(s=a?"dark":"light"),"light"===s?(e.classList.remove("dark"),e.classList.add("light")):(e.classList.remove("light"),e.classList.add("dark"))}
     setColorMode(localStorage._theme||"auto");
   </script><link rel="stylesheet" type="text/css" href="../../../../_static/pygments.css?v=e1a1ceaf" />
-    <link rel="stylesheet" type="text/css" href="../../../../_static/shibuya.css?v=44020203" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/shibuya.css?v=2ceb65ce" />
     <link rel="stylesheet" type="text/css" href="../../../../_static/graphviz.css?v=4ae1632d" />
     <link rel="stylesheet" type="text/css" href="../../../../_static/copybutton.css?v=76b2166b" />
     <link media="print" rel="stylesheet" type="text/css" href="../../../../_static/print.css?v=20ff2c19" />
@@ -20,7 +20,8 @@
   --sy-f-heading: "Inter", var(--sy-f-sys), var(--sy-f-cjk), sans-serif;
 }
 </style>
-    <meta property="og:type" content="website"/><meta property="og:title" content="cognition.language.description"/>
+    
+  <meta property="og:type" content="website"/><meta property="og:title" content="cognition.language.description"/>
     <meta name="twitter:card" content="summary"/>
   </head>
 <body><div class="sy-head">
@@ -142,32 +143,37 @@ data-aria-dark="Switch to auto color mode">
 <li><a class="reference internal" href="#cognition.language.description.basemodel_dep_types"><code class="docutils literal notranslate"><span class="pre">basemodel_dep_types()</span></code></a></li>
 <li><a class="reference internal" href="#cognition.language.description.basemodel_description"><code class="docutils literal notranslate"><span class="pre">basemodel_description()</span></code></a></li>
 <li><a class="reference internal" href="#cognition.language.description.EgColor"><code class="docutils literal notranslate"><span class="pre">EgColor</span></code></a><ul>
-<li><a class="reference internal" href="#cognition.language.description.EgColor.RED"><code class="docutils literal notranslate">RED</span></code></a></li>
-<li><a class="reference internal" href="#cognition.language.description.EgColor.GREEN"><code class="docutils literal notranslate">GREEN</span></code></a></li>
-<li><a class="reference internal" href="#cognition.language.description.EgColor.BLUE"><code class="docutils literal notranslate">BLUE</span></code></a></li>
+<li><a class="reference internal" href="#cognition.language.description.EgColor.RED"><code class="docutils literal notranslate"><span class="pre">EgColor.RED</span></code></a></li>
+<li><a class="reference internal" href="#cognition.language.description.EgColor.GREEN"><code class="docutils literal notranslate"><span class="pre">EgColor.GREEN</span></code></a></li>
+<li><a class="reference internal" href="#cognition.language.description.EgColor.BLUE"><code class="docutils literal notranslate"><span class="pre">EgColor.BLUE</span></code></a></li>
 </ul>
 </li>
 <li><a class="reference internal" href="#cognition.language.description.EgBlock"><code class="docutils literal notranslate"><span class="pre">EgBlock</span></code></a><ul>
-<li><a class="reference internal" href="#cognition.language.description.EgBlock.name"><code class="docutils literal notranslate">name</span></code></a></li>
-<li><a class="reference internal" href="#cognition.language.description.EgBlock.color"><code class="docutils literal notranslate">color</span></code></a></li>
+<li><a class="reference internal" href="#cognition.language.description.EgBlock.name"><code class="docutils literal notranslate"><span class="pre">EgBlock.name</span></code></a></li>
+<li><a class="reference internal" href="#cognition.language.description.EgBlock.color"><code class="docutils literal notranslate"><span class="pre">EgBlock.color</span></code></a></li>
 </ul>
 </li>
 <li><a class="reference internal" href="#cognition.language.description.EgSurface"><code class="docutils literal notranslate"><span class="pre">EgSurface</span></code></a><ul>
-<li><a class="reference internal" href="#cognition.language.description.EgSurface.name"><code class="docutils literal notranslate">name</span></code></a></li>
+<li><a class="reference internal" href="#cognition.language.description.EgSurface.name"><code class="docutils literal notranslate"><span class="pre">EgSurface.name</span></code></a></li>
 </ul>
 </li>
 <li><a class="reference internal" href="#cognition.language.description.EgOnTop"><code class="docutils literal notranslate"><span class="pre">EgOnTop</span></code></a><ul>
-<li><a class="reference internal" href="#cognition.language.description.EgOnTop.entity1"><code class="docutils literal notranslate">entity1</span></code></a></li>
-<li><a class="reference internal" href="#cognition.language.description.EgOnTop.entity2"><code class="docutils literal notranslate">entity2</span></code></a></li>
+<li><a class="reference internal" href="#cognition.language.description.EgOnTop.entity1"><code class="docutils literal notranslate"><span class="pre">EgOnTop.entity1</span></code></a></li>
+<li><a class="reference internal" href="#cognition.language.description.EgOnTop.entity2"><code class="docutils literal notranslate"><span class="pre">EgOnTop.entity2</span></code></a></li>
 </ul>
 </li>
 <li><a class="reference internal" href="#cognition.language.description.FactDescriber"><code class="docutils literal notranslate"><span class="pre">FactDescriber</span></code></a><ul>
-<li><a class="reference internal" href="#cognition.language.description.FactDescriber.prompt"><code class="docutils literal notranslate">prompt()</span></code></a></li>
-<li><a class="reference internal" href="#cognition.language.description.FactDescriber.__call__"><code class="docutils literal notranslate">__call__()</span></code></a></li>
-<li><a class="reference internal" href="#cognition.language.description.FactDescriber.describe"><code class="docutils literal notranslate">describe()</span></code></a></li>
+<li><a class="reference internal" href="#cognition.language.description.FactDescriber.__call__"><code class="docutils literal notranslate"><span class="pre">FactDescriber.__call__()</span></code></a></li>
+<li><a class="reference internal" href="#cognition.language.description.FactDescriber.describe"><code class="docutils literal notranslate"><span class="pre">FactDescriber.describe()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#cognition.language.description.AsyncFactDescriber"><code class="docutils literal notranslate"><span class="pre">AsyncFactDescriber</span></code></a><ul>
+<li><a class="reference internal" href="#cognition.language.description.AsyncFactDescriber.__call__"><code class="docutils literal notranslate"><span class="pre">AsyncFactDescriber.__call__()</span></code></a></li>
+<li><a class="reference internal" href="#cognition.language.description.AsyncFactDescriber.describe"><code class="docutils literal notranslate"><span class="pre">AsyncFactDescriber.describe()</span></code></a></li>
 </ul>
 </li>
 <li><a class="reference internal" href="#cognition.language.description.describe_facts"><code class="docutils literal notranslate"><span class="pre">describe_facts()</span></code></a></li>
+<li><a class="reference internal" href="#cognition.language.description.describe_facts_async"><code class="docutils literal notranslate"><span class="pre">describe_facts_async()</span></code></a></li>
 </ul>
 </li>
 </ul>
@@ -213,10 +219,10 @@ data-aria-dark="Switch to auto color mode">
       <div class="relative min-w-0 max-w-6xl px-6 pb-6 pt-8 xl:px-12">
   <article class="yue" role="main">
           <section id="module-cognition.language.description">
-<span id="cognition-language-description"></span><h1>cognition.language.description<a class="headerlink" href="#module-cognition.language.description" title="Link to this heading">¶</a></h1>
+<span id="cognition-language-description"></span><h1>cognition.language.description<a class="headerlink" href="#module-cognition.language.description" title="Link to this heading">#</a></h1>
 <p>Describing data types</p>
 <section id="classes">
-<h2>Classes<a class="headerlink" href="#classes" title="Link to this heading">¶</a></h2>
+<h2>Classes<a class="headerlink" href="#classes" title="Link to this heading">#</a></h2>
 <div class="table-wrapper autosummary longtable docutils container">
 <table class="autosummary longtable docutils align-default">
 <tbody>
@@ -235,12 +241,15 @@ data-aria-dark="Switch to auto color mode">
 <tr class="row-odd"><td><p><a class="reference internal" href="#cognition.language.description.FactDescriber" title="cognition.language.description.FactDescriber"><code class="xref py py-obj docutils literal notranslate"><span class="pre">FactDescriber</span></code></a></p></td>
 <td><p>Describes a category of BaseModel instances.</p></td>
 </tr>
+<tr class="row-even"><td><p><a class="reference internal" href="#cognition.language.description.AsyncFactDescriber" title="cognition.language.description.AsyncFactDescriber"><code class="xref py py-obj docutils literal notranslate"><span class="pre">AsyncFactDescriber</span></code></a></p></td>
+<td><p>Describes a category of BaseModel instances, for async code:</p></td>
+</tr>
 </tbody>
 </table>
 </div>
 </section>
 <section id="functions">
-<h2>Functions<a class="headerlink" href="#functions" title="Link to this heading">¶</a></h2>
+<h2>Functions<a class="headerlink" href="#functions" title="Link to this heading">#</a></h2>
 <div class="table-wrapper autosummary longtable docutils container">
 <table class="autosummary longtable docutils align-default">
 <tbody>
@@ -268,15 +277,18 @@ data-aria-dark="Switch to auto color mode">
 <tr class="row-even"><td><p><a class="reference internal" href="#cognition.language.description.describe_facts" title="cognition.language.description.describe_facts"><code class="xref py py-obj docutils literal notranslate"><span class="pre">describe_facts</span></code></a>(instances, task_desc, llm[, ...])</p></td>
 <td><p>One-off description of a supplied set of facts</p></td>
 </tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="#cognition.language.description.describe_facts_async" title="cognition.language.description.describe_facts_async"><code class="xref py py-obj docutils literal notranslate"><span class="pre">describe_facts_async</span></code></a>(instances, task_desc, llm[, ...])</p></td>
+<td><p>One-off description of a supplied set of facts, for async code</p></td>
+</tr>
 </tbody>
 </table>
 </div>
 </section>
 <section id="module-contents">
-<h2>Module Contents<a class="headerlink" href="#module-contents" title="Link to this heading">¶</a></h2>
+<h2>Module Contents<a class="headerlink" href="#module-contents" title="Link to this heading">#</a></h2>
 <dl class="py function">
 <dt class="sig sig-object py" id="cognition.language.description.enum_name_doc">
-<span class="sig-prename descclassname"><span class="pre">cognition.language.description.</span></span><span class="sig-name descname"><span class="pre">enum_name_doc</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">enum_type</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.language.description.enum_name_doc" title="Link to this definition">¶</a></dt>
+<span class="sig-prename descclassname"><span class="pre">cognition.language.description.</span></span><span class="sig-name descname"><span class="pre">enum_name_doc</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">enum_type</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.language.description.enum_name_doc" title="Link to this definition">#</a></dt>
 <dd><p>An enumeration’s name and doc string</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -293,7 +305,7 @@ data-aria-dark="Switch to auto color mode">
 
 <dl class="py function">
 <dt class="sig sig-object py" id="cognition.language.description.enum_item_doc">
-<span class="sig-prename descclassname"><span class="pre">cognition.language.description.</span></span><span class="sig-name descname"><span class="pre">enum_item_doc</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">enum_item</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.language.description.enum_item_doc" title="Link to this definition">¶</a></dt>
+<span class="sig-prename descclassname"><span class="pre">cognition.language.description.</span></span><span class="sig-name descname"><span class="pre">enum_item_doc</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">enum_item</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.language.description.enum_item_doc" title="Link to this definition">#</a></dt>
 <dd><p>An enumeration item’s value and doc string</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -310,7 +322,7 @@ data-aria-dark="Switch to auto color mode">
 
 <dl class="py function">
 <dt class="sig sig-object py" id="cognition.language.description.enum_description">
-<span class="sig-prename descclassname"><span class="pre">cognition.language.description.</span></span><span class="sig-name descname"><span class="pre">enum_description</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">enum_type</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.language.description.enum_description" title="Link to this definition">¶</a></dt>
+<span class="sig-prename descclassname"><span class="pre">cognition.language.description.</span></span><span class="sig-name descname"><span class="pre">enum_description</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">enum_type</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.language.description.enum_description" title="Link to this definition">#</a></dt>
 <dd><p>Description of an enumerated type
 and its members</p>
 <dl class="field-list simple">
@@ -328,7 +340,7 @@ and its members</p>
 
 <dl class="py function">
 <dt class="sig sig-object py" id="cognition.language.description.basemodel_name_doc">
-<span class="sig-prename descclassname"><span class="pre">cognition.language.description.</span></span><span class="sig-name descname"><span class="pre">basemodel_name_doc</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">schema_type</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.language.description.basemodel_name_doc" title="Link to this definition">¶</a></dt>
+<span class="sig-prename descclassname"><span class="pre">cognition.language.description.</span></span><span class="sig-name descname"><span class="pre">basemodel_name_doc</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">schema_type</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.language.description.basemodel_name_doc" title="Link to this definition">#</a></dt>
 <dd><p>A base model’s name and description</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -345,7 +357,7 @@ and its members</p>
 
 <dl class="py function">
 <dt class="sig sig-object py" id="cognition.language.description.basemodel_field_doc">
-<span class="sig-prename descclassname"><span class="pre">cognition.language.description.</span></span><span class="sig-name descname"><span class="pre">basemodel_field_doc</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">field_name</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">field_info</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.language.description.basemodel_field_doc" title="Link to this definition">¶</a></dt>
+<span class="sig-prename descclassname"><span class="pre">cognition.language.description.</span></span><span class="sig-name descname"><span class="pre">basemodel_field_doc</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">field_name</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">field_info</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.language.description.basemodel_field_doc" title="Link to this definition">#</a></dt>
 <dd><p>A base model field’s name, type, and description</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -365,7 +377,7 @@ and its members</p>
 
 <dl class="py function">
 <dt class="sig sig-object py" id="cognition.language.description.basemodel_dep_types">
-<span class="sig-prename descclassname"><span class="pre">cognition.language.description.</span></span><span class="sig-name descname"><span class="pre">basemodel_dep_types</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">start_schema</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">deep</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.language.description.basemodel_dep_types" title="Link to this definition">¶</a></dt>
+<span class="sig-prename descclassname"><span class="pre">cognition.language.description.</span></span><span class="sig-name descname"><span class="pre">basemodel_dep_types</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">start_schema</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">deep</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.language.description.basemodel_dep_types" title="Link to this definition">#</a></dt>
 <dd><p>Accounts for a base model’s dependent types</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -386,7 +398,7 @@ needed to understand the schema (including itself)</p>
 
 <dl class="py function">
 <dt class="sig sig-object py" id="cognition.language.description.basemodel_description">
-<span class="sig-prename descclassname"><span class="pre">cognition.language.description.</span></span><span class="sig-name descname"><span class="pre">basemodel_description</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">schema_types</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">deep</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.language.description.basemodel_description" title="Link to this definition">¶</a></dt>
+<span class="sig-prename descclassname"><span class="pre">cognition.language.description.</span></span><span class="sig-name descname"><span class="pre">basemodel_description</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">schema_types</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">deep</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.language.description.basemodel_description" title="Link to this definition">#</a></dt>
 <dd><p>Description of basemodel type(s)
 and their members</p>
 <dl class="field-list simple">
@@ -407,76 +419,83 @@ and their members</p>
 
 <dl class="py class">
 <dt class="sig sig-object py" id="cognition.language.description.EgColor">
-<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">cognition.language.description.</span></span><span class="sig-name descname"><span class="pre">EgColor</span></span><a class="headerlink" href="#cognition.language.description.EgColor" title="Link to this definition">¶</a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">cognition.language.description.</span></span><span class="sig-name descname"><span class="pre">EgColor</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="o"><span class="pre">*</span></span><span class="n"><span class="pre">args</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.language.description.EgColor" title="Link to this definition">#</a></dt>
 <dd><p>Bases: <a class="reference internal" href="../../util/enumeration/index.html#cognition.util.enumeration.AutoDocEnum" title="cognition.util.enumeration.AutoDocEnum"><code class="xref py py-obj docutils literal notranslate"><span class="pre">cognition.util.enumeration.AutoDocEnum</span></code></a></p>
 <p>Example choice of colors</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>args</strong> (<em>Any</em>)</p>
+</dd>
+</dl>
 <dl class="py attribute">
 <dt class="sig sig-object py" id="cognition.language.description.EgColor.RED">
-<span class="sig-name descname"><span class="pre">RED</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'the</span> <span class="pre">color</span> <span class="pre">red'</span></span><a class="headerlink" href="#cognition.language.description.EgColor.RED" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">RED</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'the</span> <span class="pre">color</span> <span class="pre">red'</span></span><a class="headerlink" href="#cognition.language.description.EgColor.RED" title="Link to this definition">#</a></dt>
 <dd></dd></dl>
 
 <dl class="py attribute">
 <dt class="sig sig-object py" id="cognition.language.description.EgColor.GREEN">
-<span class="sig-name descname"><span class="pre">GREEN</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'the</span> <span class="pre">color</span> <span class="pre">green'</span></span><a class="headerlink" href="#cognition.language.description.EgColor.GREEN" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">GREEN</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'the</span> <span class="pre">color</span> <span class="pre">green'</span></span><a class="headerlink" href="#cognition.language.description.EgColor.GREEN" title="Link to this definition">#</a></dt>
 <dd></dd></dl>
 
 <dl class="py attribute">
 <dt class="sig sig-object py" id="cognition.language.description.EgColor.BLUE">
-<span class="sig-name descname"><span class="pre">BLUE</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'the</span> <span class="pre">color</span> <span class="pre">blue'</span></span><a class="headerlink" href="#cognition.language.description.EgColor.BLUE" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">BLUE</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'the</span> <span class="pre">color</span> <span class="pre">blue'</span></span><a class="headerlink" href="#cognition.language.description.EgColor.BLUE" title="Link to this definition">#</a></dt>
 <dd></dd></dl>
 
 </dd></dl>
 
 <dl class="py class">
 <dt class="sig sig-object py" id="cognition.language.description.EgBlock">
-<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">cognition.language.description.</span></span><span class="sig-name descname"><span class="pre">EgBlock</span></span><a class="headerlink" href="#cognition.language.description.EgBlock" title="Link to this definition">¶</a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">cognition.language.description.</span></span><span class="sig-name descname"><span class="pre">EgBlock</span></span><a class="headerlink" href="#cognition.language.description.EgBlock" title="Link to this definition">#</a></dt>
 <dd><p>Bases: <a class="reference internal" href="../../knowledge/representation/index.html#cognition.knowledge.representation.Entity" title="cognition.knowledge.representation.Entity"><code class="xref py py-obj docutils literal notranslate"><span class="pre">cognition.knowledge.representation.Entity</span></code></a></p>
 <p>A block</p>
 <dl class="py attribute">
 <dt class="sig sig-object py" id="cognition.language.description.EgBlock.name">
-<span class="sig-name descname"><span class="pre">name</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#cognition.language.description.EgBlock.name" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">name</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#cognition.language.description.EgBlock.name" title="Link to this definition">#</a></dt>
 <dd></dd></dl>
 
 <dl class="py attribute">
 <dt class="sig sig-object py" id="cognition.language.description.EgBlock.color">
-<span class="sig-name descname"><span class="pre">color</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference internal" href="#cognition.language.description.EgColor" title="cognition.language.description.EgColor"><span class="pre">EgColor</span></a></span><a class="headerlink" href="#cognition.language.description.EgBlock.color" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">color</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference internal" href="#cognition.language.description.EgColor" title="cognition.language.description.EgColor"><span class="pre">EgColor</span></a></span><a class="headerlink" href="#cognition.language.description.EgBlock.color" title="Link to this definition">#</a></dt>
 <dd></dd></dl>
 
 </dd></dl>
 
 <dl class="py class">
 <dt class="sig sig-object py" id="cognition.language.description.EgSurface">
-<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">cognition.language.description.</span></span><span class="sig-name descname"><span class="pre">EgSurface</span></span><a class="headerlink" href="#cognition.language.description.EgSurface" title="Link to this definition">¶</a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">cognition.language.description.</span></span><span class="sig-name descname"><span class="pre">EgSurface</span></span><a class="headerlink" href="#cognition.language.description.EgSurface" title="Link to this definition">#</a></dt>
 <dd><p>Bases: <a class="reference internal" href="../../knowledge/representation/index.html#cognition.knowledge.representation.Entity" title="cognition.knowledge.representation.Entity"><code class="xref py py-obj docutils literal notranslate"><span class="pre">cognition.knowledge.representation.Entity</span></code></a></p>
 <p>A surface for blocks</p>
 <dl class="py attribute">
 <dt class="sig sig-object py" id="cognition.language.description.EgSurface.name">
-<span class="sig-name descname"><span class="pre">name</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#cognition.language.description.EgSurface.name" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">name</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#cognition.language.description.EgSurface.name" title="Link to this definition">#</a></dt>
 <dd></dd></dl>
 
 </dd></dl>
 
 <dl class="py class">
 <dt class="sig sig-object py" id="cognition.language.description.EgOnTop">
-<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">cognition.language.description.</span></span><span class="sig-name descname"><span class="pre">EgOnTop</span></span><a class="headerlink" href="#cognition.language.description.EgOnTop" title="Link to this definition">¶</a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">cognition.language.description.</span></span><span class="sig-name descname"><span class="pre">EgOnTop</span></span><a class="headerlink" href="#cognition.language.description.EgOnTop" title="Link to this definition">#</a></dt>
 <dd><p>Bases: <a class="reference internal" href="../../knowledge/representation/index.html#cognition.knowledge.representation.BinaryRelation" title="cognition.knowledge.representation.BinaryRelation"><code class="xref py py-obj docutils literal notranslate"><span class="pre">cognition.knowledge.representation.BinaryRelation</span></code></a></p>
 <p>Represents spatial relations between blocks</p>
 <dl class="py attribute">
 <dt class="sig sig-object py" id="cognition.language.description.EgOnTop.entity1">
-<span class="sig-name descname"><span class="pre">entity1</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference internal" href="#cognition.language.description.EgBlock" title="cognition.language.description.EgBlock"><span class="pre">EgBlock</span></a></span><a class="headerlink" href="#cognition.language.description.EgOnTop.entity1" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">entity1</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference internal" href="#cognition.language.description.EgBlock" title="cognition.language.description.EgBlock"><span class="pre">EgBlock</span></a></span><a class="headerlink" href="#cognition.language.description.EgOnTop.entity1" title="Link to this definition">#</a></dt>
 <dd></dd></dl>
 
 <dl class="py attribute">
 <dt class="sig sig-object py" id="cognition.language.description.EgOnTop.entity2">
-<span class="sig-name descname"><span class="pre">entity2</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference internal" href="#cognition.language.description.EgBlock" title="cognition.language.description.EgBlock"><span class="pre">EgBlock</span></a><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><a class="reference internal" href="#cognition.language.description.EgSurface" title="cognition.language.description.EgSurface"><span class="pre">EgSurface</span></a></span><a class="headerlink" href="#cognition.language.description.EgOnTop.entity2" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">entity2</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference internal" href="#cognition.language.description.EgBlock" title="cognition.language.description.EgBlock"><span class="pre">EgBlock</span></a><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><a class="reference internal" href="#cognition.language.description.EgSurface" title="cognition.language.description.EgSurface"><span class="pre">EgSurface</span></a></span><a class="headerlink" href="#cognition.language.description.EgOnTop.entity2" title="Link to this definition">#</a></dt>
 <dd></dd></dl>
 
 </dd></dl>
 
 <dl class="py class">
 <dt class="sig sig-object py" id="cognition.language.description.FactDescriber">
-<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">cognition.language.description.</span></span><span class="sig-name descname"><span class="pre">FactDescriber</span></span><span class="sig-paren">[</span><em class="sig-param"><span class="n"><span class="pre">T</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pydantic.BaseModel</span></span></em><span class="sig-paren">]</span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">schema_type</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">task_desc</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.language.description.FactDescriber" title="Link to this definition">¶</a></dt>
-<dd><p>Describes a category of BaseModel instances.</p>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">cognition.language.description.</span></span><span class="sig-name descname"><span class="pre">FactDescriber</span></span><span class="sig-paren">[</span><em class="sig-param"><span class="n"><span class="pre">T</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pydantic.BaseModel</span></span></em><span class="sig-paren">]</span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">schema_type</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">task_desc</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.language.description.FactDescriber" title="Link to this definition">#</a></dt>
+<dd><p>Bases: <code class="xref py py-obj docutils literal notranslate"><span class="pre">_DescriberBase</span></code>[<code class="xref py py-obj docutils literal notranslate"><span class="pre">T</span></code>]</p>
+<p>Describes a category of BaseModel instances.
+(blocking; see <a class="reference internal" href="#cognition.language.description.AsyncFactDescriber" title="cognition.language.description.AsyncFactDescriber"><code class="xref py py-class docutils literal notranslate"><span class="pre">AsyncFactDescriber</span></code></a> for async code)</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
 <dd class="field-odd"><ul class="simple">
@@ -486,29 +505,8 @@ and their members</p>
 </dd>
 </dl>
 <dl class="py method">
-<dt class="sig sig-object py" id="cognition.language.description.FactDescriber.prompt">
-<span class="sig-name descname"><span class="pre">prompt</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">instance</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">others</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">*</span></span><span class="n"><span class="pre">extra</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.language.description.FactDescriber.prompt" title="Link to this definition">¶</a></dt>
-<dd><p>Produces the prompt for a supplied instance</p>
-<dl class="field-list simple">
-<dt class="field-odd">Parameters<span class="colon">:</span></dt>
-<dd class="field-odd"><ul class="simple">
-<li><p><strong>instance</strong> (<em>T</em>) – instance to describe</p></li>
-<li><p><strong>others</strong> (<em>collections.abc.Iterable</em><em>[</em><em>T</em><em>]</em>) – other facts for consideration</p></li>
-<li><p><strong>extra</strong> (<em>str</em>) – dynamic extra context to supply</p></li>
-</ul>
-</dd>
-<dt class="field-even">Returns<span class="colon">:</span></dt>
-<dd class="field-even"><p>resulting describer llm prompt</p>
-</dd>
-<dt class="field-odd">Return type<span class="colon">:</span></dt>
-<dd class="field-odd"><p>str</p>
-</dd>
-</dl>
-</dd></dl>
-
-<dl class="py method">
 <dt class="sig sig-object py" id="cognition.language.description.FactDescriber.__call__">
-<span class="sig-name descname"><span class="pre">__call__</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">instance</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">others</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">llm</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">*</span></span><span class="n"><span class="pre">extra</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">timeout_secs</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">10</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.language.description.FactDescriber.__call__" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">__call__</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">instance</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">others</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">llm</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">*</span></span><span class="n"><span class="pre">extra</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">timeout_secs</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">10</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.language.description.FactDescriber.__call__" title="Link to this definition">#</a></dt>
 <dd><p>Describes the instance
 based upon a timeout budget.</p>
 <dl class="field-list simple">
@@ -532,7 +530,7 @@ based upon a timeout budget.</p>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="cognition.language.description.FactDescriber.describe">
-<span class="property"><span class="k"><span class="pre">classmethod</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">describe</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">instance</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">task_desc</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">others</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">llm</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">*</span></span><span class="n"><span class="pre">extra</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">timeout_secs</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">10</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.language.description.FactDescriber.describe" title="Link to this definition">¶</a></dt>
+<span class="property"><span class="k"><span class="pre">classmethod</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">describe</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">instance</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">task_desc</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">others</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">llm</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">*</span></span><span class="n"><span class="pre">extra</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">timeout_secs</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">10</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.language.description.FactDescriber.describe" title="Link to this definition">#</a></dt>
 <dd><p>One-off instantiation and calling of a describer</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -559,10 +557,115 @@ based upon a timeout budget.</p>
 
 </dd></dl>
 
+<dl class="py class">
+<dt class="sig sig-object py" id="cognition.language.description.AsyncFactDescriber">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">cognition.language.description.</span></span><span class="sig-name descname"><span class="pre">AsyncFactDescriber</span></span><span class="sig-paren">[</span><em class="sig-param"><span class="n"><span class="pre">T</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pydantic.BaseModel</span></span></em><span class="sig-paren">]</span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">schema_type</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">task_desc</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.language.description.AsyncFactDescriber" title="Link to this definition">#</a></dt>
+<dd><p>Bases: <code class="xref py py-obj docutils literal notranslate"><span class="pre">_DescriberBase</span></code>[<code class="xref py py-obj docutils literal notranslate"><span class="pre">T</span></code>]</p>
+<p>Describes a category of BaseModel instances, for async code:
+<code class="docutils literal notranslate"><span class="pre">text</span> <span class="pre">=</span> <span class="pre">await</span> <span class="pre">AsyncFactDescriber(Booking,</span> <span class="pre">task)(booking,</span> <span class="pre">others,</span> <span class="pre">llm)</span></code></p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>schema_type</strong> (<a class="reference internal" href="../../util/misc/index.html#cognition.util.misc.TypedMixin.type" title="cognition.util.misc.TypedMixin.type"><em>type</em></a><em>[</em><em>T</em><em>]</em>) – type for this describer</p></li>
+<li><p><strong>task_desc</strong> (<em>str</em><em> | </em><em>None</em>) – textual description of the task</p></li>
+</ul>
+</dd>
+</dl>
+<dl class="py method">
+<dt class="sig sig-object py" id="cognition.language.description.AsyncFactDescriber.__call__">
+<span class="property"><span class="k"><span class="pre">async</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">__call__</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">instance</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">others</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">llm</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">*</span></span><span class="n"><span class="pre">extra</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">timeout_secs</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">10</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.language.description.AsyncFactDescriber.__call__" title="Link to this definition">#</a></dt>
+<dd><p>Describes the instance
+based upon a timeout budget.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>instance</strong> (<em>T</em>) – instance to describe</p></li>
+<li><p><strong>others</strong> (<em>collections.abc.Iterable</em><em>[</em><em>T</em><em>]</em>) – other facts for consideration</p></li>
+<li><p><strong>llm</strong> (<em>pydantic_ai.models.Model</em>) – textual model to utilize</p></li>
+<li><p><strong>extra</strong> (<em>str</em>) – dynamic extra context to supply</p></li>
+<li><p><strong>timeout_secs</strong> (<em>int</em>) – time given per LLM call</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>description</p>
+</dd>
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>str</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="cognition.language.description.AsyncFactDescriber.describe">
+<span class="property"><span class="k"><span class="pre">classmethod</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">describe</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">instance</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">task_desc</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">others</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">llm</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">*</span></span><span class="n"><span class="pre">extra</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">timeout_secs</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">10</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.language.description.AsyncFactDescriber.describe" title="Link to this definition">#</a></dt>
+<dd><dl class="field-list simple">
+<dt class="field-odd">Async<span class="colon">:</span></dt>
+<dd class="field-odd"><p></p></dd>
+<dt class="field-even">Parameters<span class="colon">:</span></dt>
+<dd class="field-even"><ul class="simple">
+<li><p><strong>instance</strong> (<em>T</em>)</p></li>
+<li><p><strong>task_desc</strong> (<em>str</em><em> | </em><em>None</em>)</p></li>
+<li><p><strong>others</strong> (<em>collections.abc.Iterable</em><em>[</em><em>T</em><em>]</em>)</p></li>
+<li><p><strong>llm</strong> (<em>pydantic_ai.models.Model</em>)</p></li>
+<li><p><strong>extra</strong> (<em>str</em>)</p></li>
+<li><p><strong>timeout_secs</strong> (<em>int</em>)</p></li>
+</ul>
+</dd>
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>str</p>
+</dd>
+</dl>
+<p>One-off instantiation and calling of a describer</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>instance</strong> (<em>T</em>) – instance to describe</p></li>
+<li><p><strong>task_desc</strong> (<em>str</em><em> | </em><em>None</em>) – textual description of the task</p></li>
+<li><p><strong>others</strong> (<em>collections.abc.Iterable</em><em>[</em><em>T</em><em>]</em>) – other facts for consideration</p></li>
+<li><p><strong>llm</strong> (<em>pydantic_ai.models.Model</em>) – textual model to utilize</p></li>
+<li><p><strong>extra</strong> (<em>str</em>) – dynamic extra context to supply</p></li>
+<li><p><strong>timeout_secs</strong> (<em>int</em>) – time given per LLM call</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>description</p>
+</dd>
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>str</p>
+</dd>
+</dl>
+</dd></dl>
+
+</dd></dl>
+
 <dl class="py function">
 <dt class="sig sig-object py" id="cognition.language.description.describe_facts">
-<span class="sig-prename descclassname"><span class="pre">cognition.language.description.</span></span><span class="sig-name descname"><span class="pre">describe_facts</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">instances</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">task_desc</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">llm</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">timeout_secs</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">10</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">debug</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">False</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.language.description.describe_facts" title="Link to this definition">¶</a></dt>
-<dd><p>One-off description of a supplied set of facts</p>
+<span class="sig-prename descclassname"><span class="pre">cognition.language.description.</span></span><span class="sig-name descname"><span class="pre">describe_facts</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">instances</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">task_desc</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">llm</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">timeout_secs</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">10</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">debug</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">False</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.language.description.describe_facts" title="Link to this definition">#</a></dt>
+<dd><p>One-off description of a supplied set of facts
+(blocking; see <a class="reference internal" href="#cognition.language.description.describe_facts_async" title="cognition.language.description.describe_facts_async"><code class="xref py py-func docutils literal notranslate"><span class="pre">describe_facts_async()</span></code></a> for async code)</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>instances</strong> (<em>collections.abc.Iterable</em><em>[</em><em>pydantic.BaseModel</em><em>]</em>) – instance(s) to describe</p></li>
+<li><p><strong>task_desc</strong> (<em>str</em><em> | </em><em>None</em>) – textual description of the task</p></li>
+<li><p><strong>llm</strong> (<em>pydantic_ai.models.Model</em>) – textual model to utilize</p></li>
+<li><p><strong>timeout_secs</strong> (<em>int</em>) – time given per LLM call</p></li>
+<li><p><strong>debug</strong> (<em>bool</em>) – returns the prompt instead of the description</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>description (or prompt it debug)</p>
+</dd>
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>str</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="cognition.language.description.describe_facts_async">
+<span class="property"><span class="k"><span class="pre">async</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">cognition.language.description.</span></span><span class="sig-name descname"><span class="pre">describe_facts_async</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">instances</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">task_desc</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">llm</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">timeout_secs</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">10</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">debug</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">False</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.language.description.describe_facts_async" title="Link to this definition">#</a></dt>
+<dd><p>One-off description of a supplied set of facts, for async code</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
 <dd class="field-odd"><ul class="simple">
@@ -630,5 +733,5 @@ based upon a timeout budget.</p>
       <script src="../../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
       <script src="../../../../_static/clipboard.min.js?v=a7894cd8"></script>
       <script src="../../../../_static/copybutton.js?v=f281be69"></script>
-      <script src="../../../../_static/shibuya.js?v=cac61aee"></script></body>
+      <script src="../../../../_static/shibuya.js?v=50760d75"></script></body>
 </html>

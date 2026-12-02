@@ -6,7 +6,7 @@
     function setColorMode(t){let e=document.documentElement;e.setAttribute("data-color-mode",t);let a=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches,s=t;"auto"===t&&(s=a?"dark":"light"),"light"===s?(e.classList.remove("dark"),e.classList.add("light")):(e.classList.remove("light"),e.classList.add("dark"))}
     setColorMode(localStorage._theme||"auto");
   </script><link rel="stylesheet" type="text/css" href="../../../../_static/pygments.css?v=e1a1ceaf" />
-    <link rel="stylesheet" type="text/css" href="../../../../_static/shibuya.css?v=44020203" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/shibuya.css?v=2ceb65ce" />
     <link rel="stylesheet" type="text/css" href="../../../../_static/graphviz.css?v=4ae1632d" />
     <link rel="stylesheet" type="text/css" href="../../../../_static/copybutton.css?v=76b2166b" />
     <link media="print" rel="stylesheet" type="text/css" href="../../../../_static/print.css?v=20ff2c19" />
@@ -20,7 +20,8 @@
   --sy-f-heading: "Inter", var(--sy-f-sys), var(--sy-f-cjk), sans-serif;
 }
 </style>
-    <meta property="og:type" content="website"/><meta property="og:title" content="cognition.language.population"/>
+    
+  <meta property="og:type" content="website"/><meta property="og:title" content="cognition.language.population"/>
     <meta name="twitter:card" content="summary"/>
   </head>
 <body><div class="sy-head">
@@ -134,9 +135,13 @@ data-aria-dark="Switch to auto color mode">
 <li><a class="reference internal" href="#classes">Classes</a></li>
 <li><a class="reference internal" href="#module-contents">Module Contents</a><ul>
 <li><a class="reference internal" href="#cognition.language.population.ModelPopulator"><code class="docutils literal notranslate"><span class="pre">ModelPopulator</span></code></a><ul>
-<li><a class="reference internal" href="#cognition.language.population.ModelPopulator.prompt"><code class="docutils literal notranslate">prompt()</span></code></a></li>
-<li><a class="reference internal" href="#cognition.language.population.ModelPopulator.__call__"><code class="docutils literal notranslate">__call__()</span></code></a></li>
-<li><a class="reference internal" href="#cognition.language.population.ModelPopulator.populate"><code class="docutils literal notranslate">populate()</span></code></a></li>
+<li><a class="reference internal" href="#cognition.language.population.ModelPopulator.__call__"><code class="docutils literal notranslate"><span class="pre">ModelPopulator.__call__()</span></code></a></li>
+<li><a class="reference internal" href="#cognition.language.population.ModelPopulator.populate"><code class="docutils literal notranslate"><span class="pre">ModelPopulator.populate()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#cognition.language.population.AsyncModelPopulator"><code class="docutils literal notranslate"><span class="pre">AsyncModelPopulator</span></code></a><ul>
+<li><a class="reference internal" href="#cognition.language.population.AsyncModelPopulator.__call__"><code class="docutils literal notranslate"><span class="pre">AsyncModelPopulator.__call__()</span></code></a></li>
+<li><a class="reference internal" href="#cognition.language.population.AsyncModelPopulator.populate"><code class="docutils literal notranslate"><span class="pre">AsyncModelPopulator.populate()</span></code></a></li>
 </ul>
 </li>
 </ul>
@@ -184,27 +189,32 @@ data-aria-dark="Switch to auto color mode">
       <div class="relative min-w-0 max-w-6xl px-6 pb-6 pt-8 xl:px-12">
   <article class="yue" role="main">
           <section id="module-cognition.language.population">
-<span id="cognition-language-population"></span><h1>cognition.language.population<a class="headerlink" href="#module-cognition.language.population" title="Link to this heading">¶</a></h1>
+<span id="cognition-language-population"></span><h1>cognition.language.population<a class="headerlink" href="#module-cognition.language.population" title="Link to this heading">#</a></h1>
 <p>Filling a data structure with values
 based upon natural language input</p>
 <section id="classes">
-<h2>Classes<a class="headerlink" href="#classes" title="Link to this heading">¶</a></h2>
+<h2>Classes<a class="headerlink" href="#classes" title="Link to this heading">#</a></h2>
 <div class="table-wrapper autosummary longtable docutils container">
 <table class="autosummary longtable docutils align-default">
 <tbody>
 <tr class="row-odd"><td><p><a class="reference internal" href="#cognition.language.population.ModelPopulator" title="cognition.language.population.ModelPopulator"><code class="xref py py-obj docutils literal notranslate"><span class="pre">ModelPopulator</span></code></a></p></td>
 <td><p>Function to instantiate a model with values based upon an utterance</p></td>
 </tr>
+<tr class="row-even"><td><p><a class="reference internal" href="#cognition.language.population.AsyncModelPopulator" title="cognition.language.population.AsyncModelPopulator"><code class="xref py py-obj docutils literal notranslate"><span class="pre">AsyncModelPopulator</span></code></a></p></td>
+<td><p>Function to instantiate a model with values based upon an utterance,</p></td>
+</tr>
 </tbody>
 </table>
 </div>
 </section>
 <section id="module-contents">
-<h2>Module Contents<a class="headerlink" href="#module-contents" title="Link to this heading">¶</a></h2>
+<h2>Module Contents<a class="headerlink" href="#module-contents" title="Link to this heading">#</a></h2>
 <dl class="py class">
 <dt class="sig sig-object py" id="cognition.language.population.ModelPopulator">
-<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">cognition.language.population.</span></span><span class="sig-name descname"><span class="pre">ModelPopulator</span></span><span class="sig-paren">[</span><em class="sig-param"><span class="n"><span class="pre">T</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pydantic.BaseModel</span></span></em><span class="sig-paren">]</span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">model_type</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">task_desc</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.language.population.ModelPopulator" title="Link to this definition">¶</a></dt>
-<dd><p>Function to instantiate a model with values based upon an utterance</p>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">cognition.language.population.</span></span><span class="sig-name descname"><span class="pre">ModelPopulator</span></span><span class="sig-paren">[</span><em class="sig-param"><span class="n"><span class="pre">T</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pydantic.BaseModel</span></span></em><span class="sig-paren">]</span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">model_type</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">task_desc</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.language.population.ModelPopulator" title="Link to this definition">#</a></dt>
+<dd><p>Bases: <code class="xref py py-obj docutils literal notranslate"><span class="pre">_PopulatorBase</span></code>[<code class="xref py py-obj docutils literal notranslate"><span class="pre">T</span></code>]</p>
+<p>Function to instantiate a model with values based upon an utterance
+(blocking; see <a class="reference internal" href="#cognition.language.population.AsyncModelPopulator" title="cognition.language.population.AsyncModelPopulator"><code class="xref py py-class docutils literal notranslate"><span class="pre">AsyncModelPopulator</span></code></a> for async code)</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
 <dd class="field-odd"><ul class="simple">
@@ -214,28 +224,8 @@ based upon natural language input</p>
 </dd>
 </dl>
 <dl class="py method">
-<dt class="sig sig-object py" id="cognition.language.population.ModelPopulator.prompt">
-<span class="sig-name descname"><span class="pre">prompt</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">utterance</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">*</span></span><span class="n"><span class="pre">extra</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.language.population.ModelPopulator.prompt" title="Link to this definition">¶</a></dt>
-<dd><p>Produces the prompt for a supplied utterance</p>
-<dl class="field-list simple">
-<dt class="field-odd">Parameters<span class="colon">:</span></dt>
-<dd class="field-odd"><ul class="simple">
-<li><p><strong>utterance</strong> (<em>str</em>) – user input</p></li>
-<li><p><strong>extra</strong> (<em>str</em>) – dynamic extra context to supply</p></li>
-</ul>
-</dd>
-<dt class="field-even">Returns<span class="colon">:</span></dt>
-<dd class="field-even"><p>resulting filler llm prompt</p>
-</dd>
-<dt class="field-odd">Return type<span class="colon">:</span></dt>
-<dd class="field-odd"><p>str</p>
-</dd>
-</dl>
-</dd></dl>
-
-<dl class="py method">
 <dt class="sig sig-object py" id="cognition.language.population.ModelPopulator.__call__">
-<span class="sig-name descname"><span class="pre">__call__</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">utterance</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">llm</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">*</span></span><span class="n"><span class="pre">extra</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">timeout_secs</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">10</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.language.population.ModelPopulator.__call__" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">__call__</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">utterance</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">llm</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">*</span></span><span class="n"><span class="pre">extra</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">timeout_secs</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">10</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.language.population.ModelPopulator.__call__" title="Link to this definition">#</a></dt>
 <dd><p>Produces a model instance
 based upon a timeout budget.</p>
 <dl class="field-list simple">
@@ -261,7 +251,7 @@ based upon a timeout budget.</p>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="cognition.language.population.ModelPopulator.populate">
-<span class="property"><span class="k"><span class="pre">classmethod</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">populate</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">utterance</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">model_type</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">llm</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">task_desc</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">*</span></span><span class="n"><span class="pre">extra</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">timeout_secs</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">10</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.language.population.ModelPopulator.populate" title="Link to this definition">¶</a></dt>
+<span class="property"><span class="k"><span class="pre">classmethod</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">populate</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">utterance</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">model_type</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">llm</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">task_desc</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">*</span></span><span class="n"><span class="pre">extra</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">timeout_secs</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">10</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.language.population.ModelPopulator.populate" title="Link to this definition">#</a></dt>
 <dd><p>One-off instantiation and calling of a populator</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -278,7 +268,93 @@ based upon a timeout budget.</p>
 <dd class="field-even"><p>time given per LLM call</p>
 </dd>
 <dt class="field-odd">Returns<span class="colon">:</span></dt>
-<dd class="field-odd"><p>most common classification with confidence</p>
+<dd class="field-odd"><p>model instance</p>
+</dd>
+<dt class="field-even">Return type<span class="colon">:</span></dt>
+<dd class="field-even"><p>T</p>
+</dd>
+</dl>
+</dd></dl>
+
+</dd></dl>
+
+<dl class="py class">
+<dt class="sig sig-object py" id="cognition.language.population.AsyncModelPopulator">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">cognition.language.population.</span></span><span class="sig-name descname"><span class="pre">AsyncModelPopulator</span></span><span class="sig-paren">[</span><em class="sig-param"><span class="n"><span class="pre">T</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pydantic.BaseModel</span></span></em><span class="sig-paren">]</span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">model_type</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">task_desc</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.language.population.AsyncModelPopulator" title="Link to this definition">#</a></dt>
+<dd><p>Bases: <code class="xref py py-obj docutils literal notranslate"><span class="pre">_PopulatorBase</span></code>[<code class="xref py py-obj docutils literal notranslate"><span class="pre">T</span></code>]</p>
+<p>Function to instantiate a model with values based upon an utterance,
+for async code: <code class="docutils literal notranslate"><span class="pre">model</span> <span class="pre">=</span> <span class="pre">await</span> <span class="pre">AsyncModelPopulator(Booking,</span> <span class="pre">task)(utterance,</span> <span class="pre">llm)</span></code></p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>model_type</strong> (<a class="reference internal" href="../../util/misc/index.html#cognition.util.misc.TypedMixin.type" title="cognition.util.misc.TypedMixin.type"><em>type</em></a><em>[</em><em>T</em><em>]</em>) – type needing instantiation</p></li>
+<li><p><strong>task_desc</strong> (<em>str</em><em> | </em><em>None</em>) – textual description of the task</p></li>
+</ul>
+</dd>
+</dl>
+<dl class="py method">
+<dt class="sig sig-object py" id="cognition.language.population.AsyncModelPopulator.__call__">
+<span class="property"><span class="k"><span class="pre">async</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">__call__</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">utterance</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">llm</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">*</span></span><span class="n"><span class="pre">extra</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">timeout_secs</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">10</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.language.population.AsyncModelPopulator.__call__" title="Link to this definition">#</a></dt>
+<dd><p>Produces a model instance
+based upon a timeout budget.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>utterance</strong> (<em>str</em>) – text to instantiate</p></li>
+<li><p><strong>llm</strong> (<em>pydantic_ai.models.Model</em>) – textual model to utilize</p></li>
+<li><p><strong>extra</strong> (<em>str</em>) – dynamic extra context to supply</p></li>
+<li><p><strong>timeout_secs</strong> (<em>int</em>)</p></li>
+</ul>
+</dd>
+<dt class="field-even">Timeout_secs<span class="colon">:</span></dt>
+<dd class="field-even"><p>time given per LLM call</p>
+</dd>
+<dt class="field-odd">Returns<span class="colon">:</span></dt>
+<dd class="field-odd"><p>model instance</p>
+</dd>
+<dt class="field-even">Return type<span class="colon">:</span></dt>
+<dd class="field-even"><p>T</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="cognition.language.population.AsyncModelPopulator.populate">
+<span class="property"><span class="k"><span class="pre">classmethod</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">populate</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">utterance</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">model_type</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">llm</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">task_desc</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">*</span></span><span class="n"><span class="pre">extra</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">timeout_secs</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">10</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.language.population.AsyncModelPopulator.populate" title="Link to this definition">#</a></dt>
+<dd><dl class="field-list simple">
+<dt class="field-odd">Async<span class="colon">:</span></dt>
+<dd class="field-odd"><p></p></dd>
+<dt class="field-even">Parameters<span class="colon">:</span></dt>
+<dd class="field-even"><ul class="simple">
+<li><p><strong>utterance</strong> (<em>str</em>)</p></li>
+<li><p><strong>model_type</strong> (<a class="reference internal" href="../../util/misc/index.html#cognition.util.misc.TypedMixin.type" title="cognition.util.misc.TypedMixin.type"><em>type</em></a><em>[</em><em>T</em><em>]</em>)</p></li>
+<li><p><strong>llm</strong> (<em>pydantic_ai.models.Model</em>)</p></li>
+<li><p><strong>task_desc</strong> (<em>str</em><em> | </em><em>None</em>)</p></li>
+<li><p><strong>extra</strong> (<em>str</em>)</p></li>
+<li><p><strong>timeout_secs</strong> (<em>int</em>)</p></li>
+</ul>
+</dd>
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>T</p>
+</dd>
+</dl>
+<p>One-off instantiation and calling of a populator</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>utterance</strong> (<em>str</em>) – text to classify</p></li>
+<li><p><strong>model_type</strong> (<a class="reference internal" href="../../util/misc/index.html#cognition.util.misc.TypedMixin.type" title="cognition.util.misc.TypedMixin.type"><em>type</em></a><em>[</em><em>T</em><em>]</em>) – type needing instantiation</p></li>
+<li><p><strong>llm</strong> (<em>pydantic_ai.models.Model</em>) – textual model to utilize</p></li>
+<li><p><strong>task_desc</strong> (<em>str</em><em> | </em><em>None</em>) – textual description of the task</p></li>
+<li><p><strong>extra</strong> (<em>str</em>) – dynamic extra context to supply</p></li>
+<li><p><strong>timeout_secs</strong> (<em>int</em>)</p></li>
+</ul>
+</dd>
+<dt class="field-even">Timeout_secs<span class="colon">:</span></dt>
+<dd class="field-even"><p>time given per LLM call</p>
+</dd>
+<dt class="field-odd">Returns<span class="colon">:</span></dt>
+<dd class="field-odd"><p>model instance</p>
 </dd>
 <dt class="field-even">Return type<span class="colon">:</span></dt>
 <dd class="field-even"><p>T</p>
@@ -336,5 +412,5 @@ based upon a timeout budget.</p>
       <script src="../../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
       <script src="../../../../_static/clipboard.min.js?v=a7894cd8"></script>
       <script src="../../../../_static/copybutton.js?v=f281be69"></script>
-      <script src="../../../../_static/shibuya.js?v=cac61aee"></script></body>
+      <script src="../../../../_static/shibuya.js?v=50760d75"></script></body>
 </html>

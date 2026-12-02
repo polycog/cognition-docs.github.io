@@ -6,7 +6,7 @@
     function setColorMode(t){let e=document.documentElement;e.setAttribute("data-color-mode",t);let a=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches,s=t;"auto"===t&&(s=a?"dark":"light"),"light"===s?(e.classList.remove("dark"),e.classList.add("light")):(e.classList.remove("light"),e.classList.add("dark"))}
     setColorMode(localStorage._theme||"auto");
   </script><link rel="stylesheet" type="text/css" href="../../../../_static/pygments.css?v=e1a1ceaf" />
-    <link rel="stylesheet" type="text/css" href="../../../../_static/shibuya.css?v=44020203" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/shibuya.css?v=2ceb65ce" />
     <link rel="stylesheet" type="text/css" href="../../../../_static/graphviz.css?v=4ae1632d" />
     <link rel="stylesheet" type="text/css" href="../../../../_static/copybutton.css?v=76b2166b" />
     <link media="print" rel="stylesheet" type="text/css" href="../../../../_static/print.css?v=20ff2c19" />
@@ -20,7 +20,8 @@
   --sy-f-heading: "Inter", var(--sy-f-sys), var(--sy-f-cjk), sans-serif;
 }
 </style>
-    <meta property="og:type" content="website"/><meta property="og:title" content="cognition.cogent.env"/>
+    
+  <meta property="og:type" content="website"/><meta property="og:title" content="cognition.cogent.env"/>
     <meta name="twitter:card" content="summary"/>
   </head>
 <body><div class="sy-head">
@@ -136,36 +137,36 @@ data-aria-dark="Switch to auto color mode">
 <li><a class="reference internal" href="#functions">Functions</a></li>
 <li><a class="reference internal" href="#module-contents">Module Contents</a><ul>
 <li><a class="reference internal" href="#cognition.cogent.env.BaseSensor"><code class="docutils literal notranslate"><span class="pre">BaseSensor</span></code></a><ul>
-<li><a class="reference internal" href="#cognition.cogent.env.BaseSensor.name"><code class="docutils literal notranslate">name</span></code></a></li>
-<li><a class="reference internal" href="#cognition.cogent.env.BaseSensor.sense"><code class="docutils literal notranslate">sense()</span></code></a></li>
+<li><a class="reference internal" href="#cognition.cogent.env.BaseSensor.name"><code class="docutils literal notranslate"><span class="pre">BaseSensor.name</span></code></a></li>
+<li><a class="reference internal" href="#cognition.cogent.env.BaseSensor.sense"><code class="docutils literal notranslate"><span class="pre">BaseSensor.sense()</span></code></a></li>
 </ul>
 </li>
 <li><a class="reference internal" href="#cognition.cogent.env.perceive"><code class="docutils literal notranslate"><span class="pre">perceive()</span></code></a></li>
 <li><a class="reference internal" href="#cognition.cogent.env.read_sensor_data"><code class="docutils literal notranslate"><span class="pre">read_sensor_data()</span></code></a></li>
 <li><a class="reference internal" href="#cognition.cogent.env.SensorReader"><code class="docutils literal notranslate"><span class="pre">SensorReader</span></code></a></li>
 <li><a class="reference internal" href="#cognition.cogent.env.Sensor"><code class="docutils literal notranslate"><span class="pre">Sensor</span></code></a><ul>
-<li><a class="reference internal" href="#cognition.cogent.env.Sensor.name"><code class="docutils literal notranslate">name</span></code></a></li>
-<li><a class="reference internal" href="#cognition.cogent.env.Sensor.sense"><code class="docutils literal notranslate">sense()</span></code></a></li>
-<li><a class="reference internal" href="#cognition.cogent.env.Sensor.perceive"><code class="docutils literal notranslate">perceive()</span></code></a></li>
-<li><a class="reference internal" href="#cognition.cogent.env.Sensor.read"><code class="docutils literal notranslate">read()</span></code></a></li>
-<li><a class="reference internal" href="#cognition.cogent.env.Sensor.reader"><code class="docutils literal notranslate">reader</span></code></a></li>
+<li><a class="reference internal" href="#cognition.cogent.env.Sensor.name"><code class="docutils literal notranslate"><span class="pre">Sensor.name</span></code></a></li>
+<li><a class="reference internal" href="#cognition.cogent.env.Sensor.sense"><code class="docutils literal notranslate"><span class="pre">Sensor.sense()</span></code></a></li>
+<li><a class="reference internal" href="#cognition.cogent.env.Sensor.perceive"><code class="docutils literal notranslate"><span class="pre">Sensor.perceive()</span></code></a></li>
+<li><a class="reference internal" href="#cognition.cogent.env.Sensor.read"><code class="docutils literal notranslate"><span class="pre">Sensor.read()</span></code></a></li>
+<li><a class="reference internal" href="#cognition.cogent.env.Sensor.reader"><code class="docutils literal notranslate"><span class="pre">Sensor.reader</span></code></a></li>
 </ul>
 </li>
 <li><a class="reference internal" href="#cognition.cogent.env.create_sensor"><code class="docutils literal notranslate"><span class="pre">create_sensor()</span></code></a></li>
 <li><a class="reference internal" href="#cognition.cogent.env.BaseActuator"><code class="docutils literal notranslate"><span class="pre">BaseActuator</span></code></a><ul>
-<li><a class="reference internal" href="#cognition.cogent.env.BaseActuator.name"><code class="docutils literal notranslate">name</span></code></a></li>
-<li><a class="reference internal" href="#cognition.cogent.env.BaseActuator.actuate"><code class="docutils literal notranslate">actuate()</span></code></a></li>
+<li><a class="reference internal" href="#cognition.cogent.env.BaseActuator.name"><code class="docutils literal notranslate"><span class="pre">BaseActuator.name</span></code></a></li>
+<li><a class="reference internal" href="#cognition.cogent.env.BaseActuator.actuate"><code class="docutils literal notranslate"><span class="pre">BaseActuator.actuate()</span></code></a></li>
 </ul>
 </li>
 <li><a class="reference internal" href="#cognition.cogent.env.install"><code class="docutils literal notranslate"><span class="pre">install()</span></code></a></li>
 <li><a class="reference internal" href="#cognition.cogent.env.invoke_actuator"><code class="docutils literal notranslate"><span class="pre">invoke_actuator()</span></code></a></li>
 <li><a class="reference internal" href="#cognition.cogent.env.ActuatorInvoker"><code class="docutils literal notranslate"><span class="pre">ActuatorInvoker</span></code></a></li>
 <li><a class="reference internal" href="#cognition.cogent.env.Actuator"><code class="docutils literal notranslate"><span class="pre">Actuator</span></code></a><ul>
-<li><a class="reference internal" href="#cognition.cogent.env.Actuator.name"><code class="docutils literal notranslate">name</span></code></a></li>
-<li><a class="reference internal" href="#cognition.cogent.env.Actuator.actuate"><code class="docutils literal notranslate">actuate()</span></code></a></li>
-<li><a class="reference internal" href="#cognition.cogent.env.Actuator.install"><code class="docutils literal notranslate">install()</span></code></a></li>
-<li><a class="reference internal" href="#cognition.cogent.env.Actuator.invoke"><code class="docutils literal notranslate">invoke()</span></code></a></li>
-<li><a class="reference internal" href="#cognition.cogent.env.Actuator.invoker"><code class="docutils literal notranslate">invoker</span></code></a></li>
+<li><a class="reference internal" href="#cognition.cogent.env.Actuator.name"><code class="docutils literal notranslate"><span class="pre">Actuator.name</span></code></a></li>
+<li><a class="reference internal" href="#cognition.cogent.env.Actuator.actuate"><code class="docutils literal notranslate"><span class="pre">Actuator.actuate()</span></code></a></li>
+<li><a class="reference internal" href="#cognition.cogent.env.Actuator.install"><code class="docutils literal notranslate"><span class="pre">Actuator.install()</span></code></a></li>
+<li><a class="reference internal" href="#cognition.cogent.env.Actuator.invoke"><code class="docutils literal notranslate"><span class="pre">Actuator.invoke()</span></code></a></li>
+<li><a class="reference internal" href="#cognition.cogent.env.Actuator.invoker"><code class="docutils literal notranslate"><span class="pre">Actuator.invoker</span></code></a></li>
 </ul>
 </li>
 <li><a class="reference internal" href="#cognition.cogent.env.create_actuator"><code class="docutils literal notranslate"><span class="pre">create_actuator()</span></code></a></li>
@@ -214,10 +215,10 @@ data-aria-dark="Switch to auto color mode">
       <div class="relative min-w-0 max-w-6xl px-6 pb-6 pt-8 xl:px-12">
   <article class="yue" role="main">
           <section id="module-cognition.cogent.env">
-<span id="cognition-cogent-env"></span><h1>cognition.cogent.env<a class="headerlink" href="#module-cognition.cogent.env" title="Link to this heading">¶</a></h1>
+<span id="cognition-cogent-env"></span><h1>cognition.cogent.env<a class="headerlink" href="#module-cognition.cogent.env" title="Link to this heading">#</a></h1>
 <p>Environments</p>
 <section id="attributes">
-<h2>Attributes<a class="headerlink" href="#attributes" title="Link to this heading">¶</a></h2>
+<h2>Attributes<a class="headerlink" href="#attributes" title="Link to this heading">#</a></h2>
 <div class="table-wrapper autosummary longtable docutils container">
 <table class="autosummary longtable docutils align-default">
 <tbody>
@@ -232,7 +233,7 @@ data-aria-dark="Switch to auto color mode">
 </div>
 </section>
 <section id="classes">
-<h2>Classes<a class="headerlink" href="#classes" title="Link to this heading">¶</a></h2>
+<h2>Classes<a class="headerlink" href="#classes" title="Link to this heading">#</a></h2>
 <div class="table-wrapper autosummary longtable docutils container">
 <table class="autosummary longtable docutils align-default">
 <tbody>
@@ -253,7 +254,7 @@ data-aria-dark="Switch to auto color mode">
 </div>
 </section>
 <section id="functions">
-<h2>Functions<a class="headerlink" href="#functions" title="Link to this heading">¶</a></h2>
+<h2>Functions<a class="headerlink" href="#functions" title="Link to this heading">#</a></h2>
 <div class="table-wrapper autosummary longtable docutils container">
 <table class="autosummary longtable docutils align-default">
 <tbody>
@@ -280,16 +281,16 @@ data-aria-dark="Switch to auto color mode">
 </div>
 </section>
 <section id="module-contents">
-<h2>Module Contents<a class="headerlink" href="#module-contents" title="Link to this heading">¶</a></h2>
+<h2>Module Contents<a class="headerlink" href="#module-contents" title="Link to this heading">#</a></h2>
 <dl class="py class">
 <dt class="sig sig-object py" id="cognition.cogent.env.BaseSensor">
-<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">cognition.cogent.env.</span></span><span class="sig-name descname"><span class="pre">BaseSensor</span></span><span class="sig-paren">[</span><em class="sig-param"><span class="n"><span class="pre">T</span></span></em><span class="sig-paren">]</span><a class="headerlink" href="#cognition.cogent.env.BaseSensor" title="Link to this definition">¶</a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">cognition.cogent.env.</span></span><span class="sig-name descname"><span class="pre">BaseSensor</span></span><span class="sig-paren">[</span><em class="sig-param"><span class="n"><span class="pre">T</span></span></em><span class="sig-paren">]</span><a class="headerlink" href="#cognition.cogent.env.BaseSensor" title="Link to this definition">#</a></dt>
 <dd><p>Bases: <code class="xref py py-obj docutils literal notranslate"><span class="pre">Protocol</span></code></p>
 <p>Base interface for external input (of
 type <code class="docutils literal notranslate"><span class="pre">T</span></code>) to a cogent</p>
 <dl class="py property">
 <dt class="sig sig-object py" id="cognition.cogent.env.BaseSensor.name">
-<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">name</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#cognition.cogent.env.BaseSensor.name" title="Link to this definition">¶</a></dt>
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">name</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#cognition.cogent.env.BaseSensor.name" title="Link to this definition">#</a></dt>
 <dd><dl class="field-list simple">
 <dt class="field-odd">Abstractmethod<span class="colon">:</span></dt>
 <dd class="field-odd"><p></p></dd>
@@ -311,7 +312,7 @@ location on io: IOContainer.i.&lt;name&gt;</p>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="cognition.cogent.env.BaseSensor.sense">
-<span class="property"><span class="k"><span class="pre">abstractmethod</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">sense</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#cognition.cogent.env.BaseSensor.sense" title="Link to this definition">¶</a></dt>
+<span class="property"><span class="k"><span class="pre">abstractmethod</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">sense</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#cognition.cogent.env.BaseSensor.sense" title="Link to this definition">#</a></dt>
 <dd><p>Retrieve the current sensor value.</p>
 <p>Generally this should NOT be called
 directly, but rather synchronized
@@ -332,7 +333,7 @@ cached within an IOContainer).</p>
 
 <dl class="py function">
 <dt class="sig sig-object py" id="cognition.cogent.env.perceive">
-<span class="sig-prename descclassname"><span class="pre">cognition.cogent.env.</span></span><span class="sig-name descname"><span class="pre">perceive</span></span><span class="sig-paren">[</span><em class="sig-param"><span class="n"><span class="pre">ST</span></span></em><span class="sig-paren">]</span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">sensor</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">dp</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.cogent.env.perceive" title="Link to this definition">¶</a></dt>
+<span class="sig-prename descclassname"><span class="pre">cognition.cogent.env.</span></span><span class="sig-name descname"><span class="pre">perceive</span></span><span class="sig-paren">[</span><em class="sig-param"><span class="n"><span class="pre">ST</span></span></em><span class="sig-paren">]</span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">sensor</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">dp</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.cogent.env.perceive" title="Link to this definition">#</a></dt>
 <dd><p>Route sensing for a single time point to
 the IOContainer of a decision process.</p>
 <dl class="field-list simple">
@@ -350,7 +351,7 @@ the IOContainer of a decision process.</p>
 
 <dl class="py function">
 <dt class="sig sig-object py" id="cognition.cogent.env.read_sensor_data">
-<span class="sig-prename descclassname"><span class="pre">cognition.cogent.env.</span></span><span class="sig-name descname"><span class="pre">read_sensor_data</span></span><span class="sig-paren">[</span><em class="sig-param"><span class="n"><span class="pre">ST</span></span></em><span class="sig-paren">]</span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">sensor</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">io</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.cogent.env.read_sensor_data" title="Link to this definition">¶</a></dt>
+<span class="sig-prename descclassname"><span class="pre">cognition.cogent.env.</span></span><span class="sig-name descname"><span class="pre">read_sensor_data</span></span><span class="sig-paren">[</span><em class="sig-param"><span class="n"><span class="pre">ST</span></span></em><span class="sig-paren">]</span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">sensor</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">io</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.cogent.env.read_sensor_data" title="Link to this definition">#</a></dt>
 <dd><p>Retrieve sensed data from io cache.</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -370,18 +371,18 @@ the IOContainer of a decision process.</p>
 
 <dl class="py type">
 <dt class="sig sig-object py" id="cognition.cogent.env.SensorReader">
-<span class="property"><span class="k"><span class="pre">type</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">cognition.cogent.env.</span></span><span class="sig-name descname"><span class="pre">SensorReader</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><a class="reference internal" href="../../util/functypes/index.html#cognition.util.functypes.Function" title="cognition.util.functypes.Function"><span class="pre">Function</span></a><span class="p"><span class="pre">[</span></span><a class="reference internal" href="../../decision/core/index.html#cognition.decision.core.IOContainer" title="cognition.decision.core.IOContainer"><span class="pre">IOContainer</span></a><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">T</span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#cognition.cogent.env.SensorReader" title="Link to this definition">¶</a></dt>
+<span class="property"><span class="k"><span class="pre">type</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">cognition.cogent.env.</span></span><span class="sig-name descname"><span class="pre">SensorReader</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><a class="reference internal" href="../../util/functypes/index.html#cognition.util.functypes.Function" title="cognition.util.functypes.Function"><span class="pre">Function</span></a><span class="p"><span class="pre">[</span></span><a class="reference internal" href="../../decision/core/index.html#cognition.decision.core.IOContainer" title="cognition.decision.core.IOContainer"><span class="pre">IOContainer</span></a><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">T</span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#cognition.cogent.env.SensorReader" title="Link to this definition">#</a></dt>
 <dd><p>Represents a function to extract a sensor type from an io container</p>
 </dd></dl>
 
 <dl class="py class">
 <dt class="sig sig-object py" id="cognition.cogent.env.Sensor">
-<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">cognition.cogent.env.</span></span><span class="sig-name descname"><span class="pre">Sensor</span></span><span class="sig-paren">[</span><em class="sig-param"><span class="n"><span class="pre">T</span></span></em><span class="sig-paren">]</span><a class="headerlink" href="#cognition.cogent.env.Sensor" title="Link to this definition">¶</a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">cognition.cogent.env.</span></span><span class="sig-name descname"><span class="pre">Sensor</span></span><span class="sig-paren">[</span><em class="sig-param"><span class="n"><span class="pre">T</span></span></em><span class="sig-paren">]</span><a class="headerlink" href="#cognition.cogent.env.Sensor" title="Link to this definition">#</a></dt>
 <dd><p>Bases: <code class="xref py py-obj docutils literal notranslate"><span class="pre">abc.ABC</span></code>, <a class="reference internal" href="#cognition.cogent.env.BaseSensor" title="cognition.cogent.env.BaseSensor"><code class="xref py py-obj docutils literal notranslate"><span class="pre">BaseSensor</span></code></a>[<code class="xref py py-obj docutils literal notranslate"><span class="pre">T</span></code>]</p>
 <p>Useful implementation of a sensor</p>
 <dl class="py property">
 <dt class="sig sig-object py" id="cognition.cogent.env.Sensor.name">
-<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">name</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#cognition.cogent.env.Sensor.name" title="Link to this definition">¶</a></dt>
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">name</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#cognition.cogent.env.Sensor.name" title="Link to this definition">#</a></dt>
 <dd><dl class="field-list simple">
 <dt class="field-odd">Abstractmethod<span class="colon">:</span></dt>
 <dd class="field-odd"><p></p></dd>
@@ -403,7 +404,7 @@ location on io: IOContainer.i.&lt;name&gt;</p>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="cognition.cogent.env.Sensor.sense">
-<span class="property"><span class="k"><span class="pre">abstractmethod</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">sense</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#cognition.cogent.env.Sensor.sense" title="Link to this definition">¶</a></dt>
+<span class="property"><span class="k"><span class="pre">abstractmethod</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">sense</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#cognition.cogent.env.Sensor.sense" title="Link to this definition">#</a></dt>
 <dd><p>Retrieve the current sensor value.</p>
 <p>Generally this should NOT be called
 directly, but rather synchronized
@@ -422,7 +423,7 @@ cached within an IOContainer).</p>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="cognition.cogent.env.Sensor.perceive">
-<span class="sig-name descname"><span class="pre">perceive</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">dp</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.cogent.env.Sensor.perceive" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">perceive</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">dp</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.cogent.env.Sensor.perceive" title="Link to this definition">#</a></dt>
 <dd><p>See <a class="reference internal" href="#cognition.cogent.env.perceive" title="cognition.cogent.env.perceive"><code class="xref py py-func docutils literal notranslate"><span class="pre">perceive()</span></code></a></p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -436,7 +437,7 @@ cached within an IOContainer).</p>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="cognition.cogent.env.Sensor.read">
-<span class="sig-name descname"><span class="pre">read</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">io</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.cogent.env.Sensor.read" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">read</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">io</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.cogent.env.Sensor.read" title="Link to this definition">#</a></dt>
 <dd><p>See <a class="reference internal" href="#cognition.cogent.env.read_sensor_data" title="cognition.cogent.env.read_sensor_data"><code class="xref py py-func docutils literal notranslate"><span class="pre">read_sensor_data()</span></code></a></p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -450,7 +451,7 @@ cached within an IOContainer).</p>
 
 <dl class="py property">
 <dt class="sig sig-object py" id="cognition.cogent.env.Sensor.reader">
-<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">reader</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference internal" href="#cognition.cogent.env.SensorReader" title="cognition.cogent.env.SensorReader"><span class="pre">SensorReader</span></a><span class="p"><span class="pre">[</span></span><span class="pre">T</span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#cognition.cogent.env.Sensor.reader" title="Link to this definition">¶</a></dt>
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">reader</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference internal" href="#cognition.cogent.env.SensorReader" title="cognition.cogent.env.SensorReader"><span class="pre">SensorReader</span></a><span class="p"><span class="pre">[</span></span><span class="pre">T</span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#cognition.cogent.env.Sensor.reader" title="Link to this definition">#</a></dt>
 <dd><p>Produces an easy-to-call function to
 extract sensor data from an io container</p>
 <dl class="field-list simple">
@@ -467,7 +468,7 @@ extract sensor data from an io container</p>
 
 <dl class="py function">
 <dt class="sig sig-object py" id="cognition.cogent.env.create_sensor">
-<span class="sig-prename descclassname"><span class="pre">cognition.cogent.env.</span></span><span class="sig-name descname"><span class="pre">create_sensor</span></span><span class="sig-paren">[</span><em class="sig-param"><span class="n"><span class="pre">ST</span></span></em><span class="sig-paren">]</span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">name</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">sense_f</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.cogent.env.create_sensor" title="Link to this definition">¶</a></dt>
+<span class="sig-prename descclassname"><span class="pre">cognition.cogent.env.</span></span><span class="sig-name descname"><span class="pre">create_sensor</span></span><span class="sig-paren">[</span><em class="sig-param"><span class="n"><span class="pre">ST</span></span></em><span class="sig-paren">]</span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">name</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">sense_f</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.cogent.env.create_sensor" title="Link to this definition">#</a></dt>
 <dd><p>Dynamically constructs a sensor instance.</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -487,14 +488,14 @@ extract sensor data from an io container</p>
 
 <dl class="py class">
 <dt class="sig sig-object py" id="cognition.cogent.env.BaseActuator">
-<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">cognition.cogent.env.</span></span><span class="sig-name descname"><span class="pre">BaseActuator</span></span><span class="sig-paren">[</span><em class="sig-param"><span class="n"><span class="pre">P</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">F</span></span></em><span class="sig-paren">]</span><a class="headerlink" href="#cognition.cogent.env.BaseActuator" title="Link to this definition">¶</a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">cognition.cogent.env.</span></span><span class="sig-name descname"><span class="pre">BaseActuator</span></span><span class="sig-paren">[</span><em class="sig-param"><span class="n"><span class="pre">P</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">F</span></span></em><span class="sig-paren">]</span><a class="headerlink" href="#cognition.cogent.env.BaseActuator" title="Link to this definition">#</a></dt>
 <dd><p>Bases: <code class="xref py py-obj docutils literal notranslate"><span class="pre">Protocol</span></code></p>
 <p>Base interface for external output from
 a cogent; actuation is parameterized via
 type <code class="docutils literal notranslate"><span class="pre">P</span></code> and result feeback via <code class="docutils literal notranslate"><span class="pre">F</span></code></p>
 <dl class="py property">
 <dt class="sig sig-object py" id="cognition.cogent.env.BaseActuator.name">
-<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">name</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#cognition.cogent.env.BaseActuator.name" title="Link to this definition">¶</a></dt>
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">name</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#cognition.cogent.env.BaseActuator.name" title="Link to this definition">#</a></dt>
 <dd><dl class="field-list simple">
 <dt class="field-odd">Abstractmethod<span class="colon">:</span></dt>
 <dd class="field-odd"><p></p></dd>
@@ -516,7 +517,7 @@ location on io: IOContainer.o.&lt;name&gt;</p>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="cognition.cogent.env.BaseActuator.actuate">
-<span class="property"><span class="k"><span class="pre">abstractmethod</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">actuate</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">param</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.cogent.env.BaseActuator.actuate" title="Link to this definition">¶</a></dt>
+<span class="property"><span class="k"><span class="pre">abstractmethod</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">actuate</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">param</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.cogent.env.BaseActuator.actuate" title="Link to this definition">#</a></dt>
 <dd><p>Function exposed via IOContainer to
 invoke the actuator and receive feedback</p>
 <dl class="field-list simple">
@@ -536,7 +537,7 @@ invoke the actuator and receive feedback</p>
 
 <dl class="py function">
 <dt class="sig sig-object py" id="cognition.cogent.env.install">
-<span class="sig-prename descclassname"><span class="pre">cognition.cogent.env.</span></span><span class="sig-name descname"><span class="pre">install</span></span><span class="sig-paren">[</span><em class="sig-param"><span class="n"><span class="pre">AP</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">AF</span></span></em><span class="sig-paren">]</span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">actuator</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">dp</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.cogent.env.install" title="Link to this definition">¶</a></dt>
+<span class="sig-prename descclassname"><span class="pre">cognition.cogent.env.</span></span><span class="sig-name descname"><span class="pre">install</span></span><span class="sig-paren">[</span><em class="sig-param"><span class="n"><span class="pre">AP</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">AF</span></span></em><span class="sig-paren">]</span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">actuator</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">dp</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.cogent.env.install" title="Link to this definition">#</a></dt>
 <dd><p>Provide persistent access to the actuator
 via the IOContainer of the decision process</p>
 <dl class="field-list simple">
@@ -554,7 +555,7 @@ via the IOContainer of the decision process</p>
 
 <dl class="py function">
 <dt class="sig sig-object py" id="cognition.cogent.env.invoke_actuator">
-<span class="sig-prename descclassname"><span class="pre">cognition.cogent.env.</span></span><span class="sig-name descname"><span class="pre">invoke_actuator</span></span><span class="sig-paren">[</span><em class="sig-param"><span class="n"><span class="pre">AP</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">AF</span></span></em><span class="sig-paren">]</span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">actuator</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">io</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">param</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.cogent.env.invoke_actuator" title="Link to this definition">¶</a></dt>
+<span class="sig-prename descclassname"><span class="pre">cognition.cogent.env.</span></span><span class="sig-name descname"><span class="pre">invoke_actuator</span></span><span class="sig-paren">[</span><em class="sig-param"><span class="n"><span class="pre">AP</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">AF</span></span></em><span class="sig-paren">]</span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">actuator</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">io</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">param</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.cogent.env.invoke_actuator" title="Link to this definition">#</a></dt>
 <dd><p>Invokes an actuator via io.</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -575,18 +576,18 @@ via the IOContainer of the decision process</p>
 
 <dl class="py type">
 <dt class="sig sig-object py" id="cognition.cogent.env.ActuatorInvoker">
-<span class="property"><span class="k"><span class="pre">type</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">cognition.cogent.env.</span></span><span class="sig-name descname"><span class="pre">ActuatorInvoker</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><a class="reference internal" href="../../util/functypes/index.html#cognition.util.functypes.BiFunction" title="cognition.util.functypes.BiFunction"><span class="pre">BiFunction</span></a><span class="p"><span class="pre">[</span></span><a class="reference internal" href="../../decision/core/index.html#cognition.decision.core.IOContainer" title="cognition.decision.core.IOContainer"><span class="pre">IOContainer</span></a><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">P</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">F</span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#cognition.cogent.env.ActuatorInvoker" title="Link to this definition">¶</a></dt>
+<span class="property"><span class="k"><span class="pre">type</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">cognition.cogent.env.</span></span><span class="sig-name descname"><span class="pre">ActuatorInvoker</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><a class="reference internal" href="../../util/functypes/index.html#cognition.util.functypes.BiFunction" title="cognition.util.functypes.BiFunction"><span class="pre">BiFunction</span></a><span class="p"><span class="pre">[</span></span><a class="reference internal" href="../../decision/core/index.html#cognition.decision.core.IOContainer" title="cognition.decision.core.IOContainer"><span class="pre">IOContainer</span></a><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">P</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">F</span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#cognition.cogent.env.ActuatorInvoker" title="Link to this definition">#</a></dt>
 <dd><p>Represents a function to invoke an actuator on an io container</p>
 </dd></dl>
 
 <dl class="py class">
 <dt class="sig sig-object py" id="cognition.cogent.env.Actuator">
-<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">cognition.cogent.env.</span></span><span class="sig-name descname"><span class="pre">Actuator</span></span><span class="sig-paren">[</span><em class="sig-param"><span class="n"><span class="pre">P</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">F</span></span></em><span class="sig-paren">]</span><a class="headerlink" href="#cognition.cogent.env.Actuator" title="Link to this definition">¶</a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">cognition.cogent.env.</span></span><span class="sig-name descname"><span class="pre">Actuator</span></span><span class="sig-paren">[</span><em class="sig-param"><span class="n"><span class="pre">P</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">F</span></span></em><span class="sig-paren">]</span><a class="headerlink" href="#cognition.cogent.env.Actuator" title="Link to this definition">#</a></dt>
 <dd><p>Bases: <code class="xref py py-obj docutils literal notranslate"><span class="pre">abc.ABC</span></code>, <a class="reference internal" href="#cognition.cogent.env.BaseActuator" title="cognition.cogent.env.BaseActuator"><code class="xref py py-obj docutils literal notranslate"><span class="pre">BaseActuator</span></code></a>[<code class="xref py py-obj docutils literal notranslate"><span class="pre">P</span></code>, <code class="xref py py-obj docutils literal notranslate"><span class="pre">F</span></code>]</p>
 <p>Useful implementation of an actuator</p>
 <dl class="py property">
 <dt class="sig sig-object py" id="cognition.cogent.env.Actuator.name">
-<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">name</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#cognition.cogent.env.Actuator.name" title="Link to this definition">¶</a></dt>
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">name</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#cognition.cogent.env.Actuator.name" title="Link to this definition">#</a></dt>
 <dd><dl class="field-list simple">
 <dt class="field-odd">Abstractmethod<span class="colon">:</span></dt>
 <dd class="field-odd"><p></p></dd>
@@ -608,7 +609,7 @@ location on io: IOContainer.o.&lt;name&gt;</p>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="cognition.cogent.env.Actuator.actuate">
-<span class="property"><span class="k"><span class="pre">abstractmethod</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">actuate</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">param</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.cogent.env.Actuator.actuate" title="Link to this definition">¶</a></dt>
+<span class="property"><span class="k"><span class="pre">abstractmethod</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">actuate</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">param</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.cogent.env.Actuator.actuate" title="Link to this definition">#</a></dt>
 <dd><p>Function exposed via IOContainer to
 invoke the actuator and receive feedback</p>
 <dl class="field-list simple">
@@ -626,7 +627,7 @@ invoke the actuator and receive feedback</p>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="cognition.cogent.env.Actuator.install">
-<span class="sig-name descname"><span class="pre">install</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">dp</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.cogent.env.Actuator.install" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">install</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">dp</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.cogent.env.Actuator.install" title="Link to this definition">#</a></dt>
 <dd><p>See <a class="reference internal" href="#cognition.cogent.env.install" title="cognition.cogent.env.install"><code class="xref py py-func docutils literal notranslate"><span class="pre">install()</span></code></a></p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -640,7 +641,7 @@ invoke the actuator and receive feedback</p>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="cognition.cogent.env.Actuator.invoke">
-<span class="sig-name descname"><span class="pre">invoke</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">io</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">param</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.cogent.env.Actuator.invoke" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">invoke</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">io</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">param</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.cogent.env.Actuator.invoke" title="Link to this definition">#</a></dt>
 <dd><p>See <a class="reference internal" href="#cognition.cogent.env.invoke_actuator" title="cognition.cogent.env.invoke_actuator"><code class="xref py py-func docutils literal notranslate"><span class="pre">invoke_actuator()</span></code></a></p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -657,7 +658,7 @@ invoke the actuator and receive feedback</p>
 
 <dl class="py property">
 <dt class="sig sig-object py" id="cognition.cogent.env.Actuator.invoker">
-<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">invoker</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference internal" href="#cognition.cogent.env.ActuatorInvoker" title="cognition.cogent.env.ActuatorInvoker"><span class="pre">ActuatorInvoker</span></a><span class="p"><span class="pre">[</span></span><span class="pre">P</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">F</span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#cognition.cogent.env.Actuator.invoker" title="Link to this definition">¶</a></dt>
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">invoker</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference internal" href="#cognition.cogent.env.ActuatorInvoker" title="cognition.cogent.env.ActuatorInvoker"><span class="pre">ActuatorInvoker</span></a><span class="p"><span class="pre">[</span></span><span class="pre">P</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">F</span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#cognition.cogent.env.Actuator.invoker" title="Link to this definition">#</a></dt>
 <dd><p>Produces an easy-to-call function to
 invoke an actuator on an io container</p>
 <dl class="field-list simple">
@@ -674,7 +675,7 @@ invoke an actuator on an io container</p>
 
 <dl class="py function">
 <dt class="sig sig-object py" id="cognition.cogent.env.create_actuator">
-<span class="sig-prename descclassname"><span class="pre">cognition.cogent.env.</span></span><span class="sig-name descname"><span class="pre">create_actuator</span></span><span class="sig-paren">[</span><em class="sig-param"><span class="n"><span class="pre">AP</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">AF</span></span></em><span class="sig-paren">]</span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">name</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">actuate_f</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.cogent.env.create_actuator" title="Link to this definition">¶</a></dt>
+<span class="sig-prename descclassname"><span class="pre">cognition.cogent.env.</span></span><span class="sig-name descname"><span class="pre">create_actuator</span></span><span class="sig-paren">[</span><em class="sig-param"><span class="n"><span class="pre">AP</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">AF</span></span></em><span class="sig-paren">]</span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">name</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">actuate_f</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.cogent.env.create_actuator" title="Link to this definition">#</a></dt>
 <dd><p>Dynamically constructs an actuator instance.</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -741,5 +742,5 @@ invoke an actuator on an io container</p>
       <script src="../../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
       <script src="../../../../_static/clipboard.min.js?v=a7894cd8"></script>
       <script src="../../../../_static/copybutton.js?v=f281be69"></script>
-      <script src="../../../../_static/shibuya.js?v=cac61aee"></script></body>
+      <script src="../../../../_static/shibuya.js?v=50760d75"></script></body>
 </html>

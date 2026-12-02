@@ -6,7 +6,7 @@
     function setColorMode(t){let e=document.documentElement;e.setAttribute("data-color-mode",t);let a=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches,s=t;"auto"===t&&(s=a?"dark":"light"),"light"===s?(e.classList.remove("dark"),e.classList.add("light")):(e.classList.remove("light"),e.classList.add("dark"))}
     setColorMode(localStorage._theme||"auto");
   </script><link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=e1a1ceaf" />
-    <link rel="stylesheet" type="text/css" href="../_static/shibuya.css?v=44020203" />
+    <link rel="stylesheet" type="text/css" href="../_static/shibuya.css?v=2ceb65ce" />
     <link rel="stylesheet" type="text/css" href="../_static/graphviz.css?v=4ae1632d" />
     <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
     <link media="print" rel="stylesheet" type="text/css" href="../_static/print.css?v=20ff2c19" />
@@ -20,7 +20,8 @@
   --sy-f-heading: "Inter", var(--sy-f-sys), var(--sy-f-cjk), sans-serif;
 }
 </style>
-    <meta property="og:type" content="website"/><meta property="og:title" content="Search-Based Planning"/>
+    
+  <meta property="og:type" content="website"/><meta property="og:title" content="Search-Based Planning"/>
     <meta name="twitter:card" content="summary"/>
   </head>
 <body><div class="sy-head">
@@ -168,7 +169,7 @@ data-aria-dark="Switch to auto color mode">
       <div class="relative min-w-0 max-w-6xl px-6 pb-6 pt-8 xl:px-12">
   <article class="yue" role="main">
           <section class="tex2jax_ignore mathjax_ignore" id="search-based-planning">
-<h1>Search-Based Planning<a class="headerlink" href="#search-based-planning" title="Link to this heading">¶</a></h1>
+<h1>Search-Based Planning<a class="headerlink" href="#search-based-planning" title="Link to this heading">#</a></h1>
 <p>Let’s use a planner to identify the fewest US coins to provide desired total cash amount.</p>
 <p>As described in <a class="reference internal" href="../ideas/planning.html"><span class="doc std std-doc">Reasoning: Planning</span></a>, the search-based planner requires four inputs:</p>
 <ol class="arabic simple">
@@ -204,12 +205,12 @@ Below you find two complete implementations, which differ (slightly) in how the 
 <p>In practice, static options make sense when the set of available search actions are largely the same across all search states (think dense coverage), whereas dynamic options encode search-state-specific patterns to avoid considering unnecessary options (think sparse coverage).</p>
 </div>
 <section id="static-option">
-<h2>Static Option<a class="headerlink" href="#static-option" title="Link to this heading">¶</a></h2>
+<h2>Static Option<a class="headerlink" href="#static-option" title="Link to this heading">#</a></h2>
 <p>A <code class="docutils literal notranslate"><span class="pre">SearchPlannerStaticOption</span></code> is a planning analog to an <code class="docutils literal notranslate"><span class="pre">Operator</span></code> within a DP: a single predicate-gated search action.
 Once each of them has been written, the <code class="docutils literal notranslate"><span class="pre">static_opts_succession</span></code> function generates a corresponding succession function.</p>
-<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span data-line="1"><span class="linenos"> 1</span><span class="sd">&quot;&quot;&quot;</span>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span data-line="1"><span class="linenos"> 1</span><span class="sd">"""</span>
 </span><span data-line="2"><span class="linenos"> 2</span><span class="sd">Planning coins with static options</span>
-</span><span data-line="3"><span class="linenos"> 3</span><span class="sd">&quot;&quot;&quot;</span>
+</span><span data-line="3"><span class="linenos"> 3</span><span class="sd">"""</span>
 </span><span data-line="4"><span class="linenos"> 4</span>
 </span><span data-line="5"><span class="linenos"> 5</span><span class="kn">from</span><span class="w"> </span><span class="nn">collections</span><span class="w"> </span><span class="kn">import</span> <span class="n">Counter</span>
 </span><span data-line="6"><span class="linenos"> 6</span><span class="kn">from</span><span class="w"> </span><span class="nn">enum</span><span class="w"> </span><span class="kn">import</span> <span class="n">IntEnum</span>
@@ -225,7 +226,7 @@ Once each of them has been written, the <code class="docutils literal notranslat
 </span><span data-line="16"><span class="linenos">16</span>
 </span><span data-line="17"><span class="linenos">17</span>
 </span><span data-line="18"><span class="linenos">18</span><span class="k">class</span><span class="w"> </span><span class="nc">USCoin</span><span class="p">(</span><span class="n">IntEnum</span><span class="p">):</span>
-</span><span data-line="19"><span class="linenos">19</span><span class="w">    </span><span class="sd">&quot;&quot;&quot;US coin name/value&quot;&quot;&quot;</span>
+</span><span data-line="19"><span class="linenos">19</span><span class="w">    </span><span class="sd">"""US coin name/value"""</span>
 </span><span data-line="20"><span class="linenos">20</span>
 </span><span data-line="21"><span class="linenos">21</span>    <span class="n">QUARTER</span> <span class="o">=</span> <span class="mi">25</span>
 </span><span data-line="22"><span class="linenos">22</span>    <span class="n">DIME</span> <span class="o">=</span> <span class="mi">10</span>
@@ -234,12 +235,12 @@ Once each of them has been written, the <code class="docutils literal notranslat
 </span><span data-line="25"><span class="linenos">25</span>
 </span><span data-line="26"><span class="linenos">26</span>
 </span><span data-line="27"><span class="linenos">27</span><span class="k">class</span><span class="w"> </span><span class="nc">AddCoin</span><span class="p">(</span><span class="n">SearchPlannerStaticOption</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="n">USCoin</span><span class="p">]):</span>
-</span><span data-line="28"><span class="linenos">28</span><span class="w">    </span><span class="sd">&quot;&quot;&quot;</span>
+</span><span data-line="28"><span class="linenos">28</span><span class="w">    </span><span class="sd">"""</span>
 </span><span data-line="29"><span class="linenos">29</span><span class="sd">    Option to add a particular coin at any time</span>
 </span><span data-line="30"><span class="linenos">30</span>
 </span><span data-line="31"><span class="linenos">31</span><span class="sd">    State type: int (total cents)</span>
 </span><span data-line="32"><span class="linenos">32</span><span class="sd">    Action type: USCoin (above)</span>
-</span><span data-line="33"><span class="linenos">33</span><span class="sd">    &quot;&quot;&quot;</span>
+</span><span data-line="33"><span class="linenos">33</span><span class="sd">    """</span>
 </span><span data-line="34"><span class="linenos">34</span>
 </span><span data-line="35"><span class="linenos">35</span>    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">coin</span><span class="p">:</span> <span class="n">USCoin</span><span class="p">):</span>
 </span><span data-line="36"><span class="linenos">36</span>        <span class="nb">super</span><span class="p">()</span><span class="o">.</span><span class="fm">__init__</span><span class="p">(</span><span class="n">coin</span><span class="p">)</span>
@@ -274,11 +275,11 @@ Once each of them has been written, the <code class="docutils literal notranslat
 </span><span data-line="65"><span class="linenos">65</span><span class="c1"># run can optionally take maximum steps,</span>
 </span><span data-line="66"><span class="linenos">66</span><span class="c1"># to maintain reactivity via iterative</span>
 </span><span data-line="67"><span class="linenos">67</span><span class="c1"># execution; in that context, it would</span>
-</span><span data-line="68"><span class="linenos">68</span><span class="c1"># still be searching if it hadn&#39;t found</span>
+</span><span data-line="68"><span class="linenos">68</span><span class="c1"># still be searching if it hadn't found</span>
 </span><span data-line="69"><span class="linenos">69</span><span class="c1"># a plan but still had options to explore</span>
 </span><span data-line="70"><span class="linenos">70</span><span class="k">assert</span> <span class="ow">not</span> <span class="n">planner</span><span class="o">.</span><span class="n">still_searching</span>
 </span><span data-line="71"><span class="linenos">71</span>
-</span><span data-line="72"><span class="linenos">72</span><span class="c1"># False if the planner hasn&#39;t produced</span>
+</span><span data-line="72"><span class="linenos">72</span><span class="c1"># False if the planner hasn't produced</span>
 </span><span data-line="73"><span class="linenos">73</span><span class="c1"># a plan that achieves the goal</span>
 </span><span data-line="74"><span class="linenos">74</span><span class="k">assert</span> <span class="n">planner</span><span class="o">.</span><span class="n">plan_found</span>
 </span><span data-line="75"><span class="linenos">75</span>
@@ -287,17 +288,17 @@ Once each of them has been written, the <code class="docutils literal notranslat
 </span><span data-line="78"><span class="linenos">78</span>
 </span><span data-line="79"><span class="linenos">79</span><span class="c1"># Plan (119¢): {&lt;USCoin.QUARTER: 25&gt;: 4, &lt;USCoin.DIME: 10&gt;: 1,</span>
 </span><span data-line="80"><span class="linenos">80</span><span class="c1">#               &lt;USCoin.NICKLE: 5&gt;: 1, &lt;USCoin.PENNY: 1&gt;: 4}</span>
-</span><span data-line="81"><span class="linenos">81</span><span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Plan (</span><span class="si">{</span><span class="n">TARGET_CENTS</span><span class="si">}</span><span class="s2">¢): </span><span class="si">{</span><span class="nb">dict</span><span class="p">(</span><span class="n">Counter</span><span class="p">(</span><span class="n">planner</span><span class="o">.</span><span class="n">plan</span><span class="p">))</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+</span><span data-line="81"><span class="linenos">81</span><span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Plan (</span><span class="si">{</span><span class="n">TARGET_CENTS</span><span class="si">}</span><span class="s2">¢): </span><span class="si">{</span><span class="nb">dict</span><span class="p">(</span><span class="n">Counter</span><span class="p">(</span><span class="n">planner</span><span class="o">.</span><span class="n">plan</span><span class="p">))</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
 </span></pre></div>
 </div>
 </section>
 <section id="dynamic-option">
-<h2>Dynamic Option<a class="headerlink" href="#dynamic-option" title="Link to this heading">¶</a></h2>
+<h2>Dynamic Option<a class="headerlink" href="#dynamic-option" title="Link to this heading">#</a></h2>
 <p>A <code class="docutils literal notranslate"><span class="pre">SearchPlannerDynamicOption</span></code> is a planning analog to an <code class="docutils literal notranslate"><span class="pre">OperatorGenerator</span></code> within a DP: a pattern for producing a set of state-specific search actions.
 Once each of them has been written, the <code class="docutils literal notranslate"><span class="pre">dynamic_opts_succession</span></code> function generates a corresponding succession function.</p>
-<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span data-line="1"><span class="linenos"> 1</span><span class="sd">&quot;&quot;&quot;</span>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span data-line="1"><span class="linenos"> 1</span><span class="sd">"""</span>
 </span><span data-line="2"><span class="linenos"> 2</span><span class="sd">Planning coins with static options</span>
-</span><span data-line="3"><span class="linenos"> 3</span><span class="sd">&quot;&quot;&quot;</span>
+</span><span data-line="3"><span class="linenos"> 3</span><span class="sd">"""</span>
 </span><span data-line="4"><span class="linenos"> 4</span>
 </span><span data-line="5"><span class="linenos"> 5</span><span class="kn">from</span><span class="w"> </span><span class="nn">__future__</span><span class="w"> </span><span class="kn">import</span> <span class="n">annotations</span>
 </span><span data-line="6"><span class="linenos"> 6</span>
@@ -316,7 +317,7 @@ Once each of them has been written, the <code class="docutils literal notranslat
 </span><span data-line="19"><span class="linenos">19</span>
 </span><span data-line="20"><span class="linenos">20</span>
 </span><span data-line="21"><span class="linenos">21</span><span class="k">class</span><span class="w"> </span><span class="nc">USCoin</span><span class="p">(</span><span class="n">IntEnum</span><span class="p">):</span>
-</span><span data-line="22"><span class="linenos">22</span><span class="w">    </span><span class="sd">&quot;&quot;&quot;US coin name/value&quot;&quot;&quot;</span>
+</span><span data-line="22"><span class="linenos">22</span><span class="w">    </span><span class="sd">"""US coin name/value"""</span>
 </span><span data-line="23"><span class="linenos">23</span>
 </span><span data-line="24"><span class="linenos">24</span>    <span class="n">QUARTER</span> <span class="o">=</span> <span class="mi">25</span>
 </span><span data-line="25"><span class="linenos">25</span>    <span class="n">DIME</span> <span class="o">=</span> <span class="mi">10</span>
@@ -325,12 +326,12 @@ Once each of them has been written, the <code class="docutils literal notranslat
 </span><span data-line="28"><span class="linenos">28</span>
 </span><span data-line="29"><span class="linenos">29</span>
 </span><span data-line="30"><span class="linenos">30</span><span class="k">class</span><span class="w"> </span><span class="nc">AddCoin</span><span class="p">(</span><span class="n">SearchPlannerDynamicOption</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="n">USCoin</span><span class="p">]):</span>
-</span><span data-line="31"><span class="linenos">31</span><span class="w">    </span><span class="sd">&quot;&quot;&quot;</span>
+</span><span data-line="31"><span class="linenos">31</span><span class="w">    </span><span class="sd">"""</span>
 </span><span data-line="32"><span class="linenos">32</span><span class="sd">    Option to any coin at a particular time</span>
 </span><span data-line="33"><span class="linenos">33</span>
 </span><span data-line="34"><span class="linenos">34</span><span class="sd">    State type: int (total cents)</span>
 </span><span data-line="35"><span class="linenos">35</span><span class="sd">    Action type: USCoin (above)</span>
-</span><span data-line="36"><span class="linenos">36</span><span class="sd">    &quot;&quot;&quot;</span>
+</span><span data-line="36"><span class="linenos">36</span><span class="sd">    """</span>
 </span><span data-line="37"><span class="linenos">37</span>
 </span><span data-line="38"><span class="linenos">38</span>    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">coin</span><span class="p">:</span> <span class="n">USCoin</span><span class="p">):</span>
 </span><span data-line="39"><span class="linenos">39</span>        <span class="nb">super</span><span class="p">()</span><span class="o">.</span><span class="fm">__init__</span><span class="p">(</span><span class="n">coin</span><span class="p">)</span>
@@ -366,11 +367,11 @@ Once each of them has been written, the <code class="docutils literal notranslat
 </span><span data-line="69"><span class="linenos">69</span><span class="c1"># run can optionally take maximum steps,</span>
 </span><span data-line="70"><span class="linenos">70</span><span class="c1"># to maintain reactivity via iterative</span>
 </span><span data-line="71"><span class="linenos">71</span><span class="c1"># execution; in that context, it would</span>
-</span><span data-line="72"><span class="linenos">72</span><span class="c1"># still be searching if it hadn&#39;t found</span>
+</span><span data-line="72"><span class="linenos">72</span><span class="c1"># still be searching if it hadn't found</span>
 </span><span data-line="73"><span class="linenos">73</span><span class="c1"># a plan but still had options to explore</span>
 </span><span data-line="74"><span class="linenos">74</span><span class="k">assert</span> <span class="ow">not</span> <span class="n">planner</span><span class="o">.</span><span class="n">still_searching</span>
 </span><span data-line="75"><span class="linenos">75</span>
-</span><span data-line="76"><span class="linenos">76</span><span class="c1"># False if the planner hasn&#39;t produced</span>
+</span><span data-line="76"><span class="linenos">76</span><span class="c1"># False if the planner hasn't produced</span>
 </span><span data-line="77"><span class="linenos">77</span><span class="c1"># a plan that achieves the goal</span>
 </span><span data-line="78"><span class="linenos">78</span><span class="k">assert</span> <span class="n">planner</span><span class="o">.</span><span class="n">plan_found</span>
 </span><span data-line="79"><span class="linenos">79</span>
@@ -379,7 +380,7 @@ Once each of them has been written, the <code class="docutils literal notranslat
 </span><span data-line="82"><span class="linenos">82</span>
 </span><span data-line="83"><span class="linenos">83</span><span class="c1"># Plan (119¢): {&lt;USCoin.QUARTER: 25&gt;: 4, &lt;USCoin.DIME: 10&gt;: 1,</span>
 </span><span data-line="84"><span class="linenos">84</span><span class="c1">#               &lt;USCoin.NICKLE: 5&gt;: 1, &lt;USCoin.PENNY: 1&gt;: 4}</span>
-</span><span data-line="85"><span class="linenos">85</span><span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Plan (</span><span class="si">{</span><span class="n">TARGET_CENTS</span><span class="si">}</span><span class="s2">¢): </span><span class="si">{</span><span class="nb">dict</span><span class="p">(</span><span class="n">Counter</span><span class="p">(</span><span class="n">planner</span><span class="o">.</span><span class="n">plan</span><span class="p">))</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+</span><span data-line="85"><span class="linenos">85</span><span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Plan (</span><span class="si">{</span><span class="n">TARGET_CENTS</span><span class="si">}</span><span class="s2">¢): </span><span class="si">{</span><span class="nb">dict</span><span class="p">(</span><span class="n">Counter</span><span class="p">(</span><span class="n">planner</span><span class="o">.</span><span class="n">plan</span><span class="p">))</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
 </span></pre></div>
 </div>
 </section>
@@ -430,5 +431,5 @@ Once each of them has been written, the <code class="docutils literal notranslat
       <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
       <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
       <script src="../_static/copybutton.js?v=f281be69"></script>
-      <script src="../_static/shibuya.js?v=cac61aee"></script></body>
+      <script src="../_static/shibuya.js?v=50760d75"></script></body>
 </html>

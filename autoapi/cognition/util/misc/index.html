@@ -6,7 +6,7 @@
     function setColorMode(t){let e=document.documentElement;e.setAttribute("data-color-mode",t);let a=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches,s=t;"auto"===t&&(s=a?"dark":"light"),"light"===s?(e.classList.remove("dark"),e.classList.add("light")):(e.classList.remove("light"),e.classList.add("dark"))}
     setColorMode(localStorage._theme||"auto");
   </script><link rel="stylesheet" type="text/css" href="../../../../_static/pygments.css?v=e1a1ceaf" />
-    <link rel="stylesheet" type="text/css" href="../../../../_static/shibuya.css?v=44020203" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/shibuya.css?v=2ceb65ce" />
     <link rel="stylesheet" type="text/css" href="../../../../_static/graphviz.css?v=4ae1632d" />
     <link rel="stylesheet" type="text/css" href="../../../../_static/copybutton.css?v=76b2166b" />
     <link media="print" rel="stylesheet" type="text/css" href="../../../../_static/print.css?v=20ff2c19" />
@@ -20,7 +20,8 @@
   --sy-f-heading: "Inter", var(--sy-f-sys), var(--sy-f-cjk), sans-serif;
 }
 </style>
-    <meta property="og:type" content="website"/><meta property="og:title" content="cognition.util.misc"/>
+    
+  <meta property="og:type" content="website"/><meta property="og:title" content="cognition.util.misc"/>
     <meta name="twitter:card" content="summary"/>
   </head>
 <body><div class="sy-head">
@@ -135,31 +136,31 @@ data-aria-dark="Switch to auto color mode">
 <li><a class="reference internal" href="#functions">Functions</a></li>
 <li><a class="reference internal" href="#module-contents">Module Contents</a><ul>
 <li><a class="reference internal" href="#cognition.util.misc.TypedMixin"><code class="docutils literal notranslate"><span class="pre">TypedMixin</span></code></a><ul>
-<li><a class="reference internal" href="#cognition.util.misc.TypedMixin.type"><code class="docutils literal notranslate">type</span></code></a></li>
+<li><a class="reference internal" href="#cognition.util.misc.TypedMixin.type"><code class="docutils literal notranslate"><span class="pre">TypedMixin.type</span></code></a></li>
 </ul>
 </li>
 <li><a class="reference internal" href="#cognition.util.misc.is_set"><code class="docutils literal notranslate"><span class="pre">is_set()</span></code></a></li>
 <li><a class="reference internal" href="#cognition.util.misc.is_list"><code class="docutils literal notranslate"><span class="pre">is_list()</span></code></a></li>
 <li><a class="reference internal" href="#cognition.util.misc.MutableWrapper"><code class="docutils literal notranslate"><span class="pre">MutableWrapper</span></code></a><ul>
-<li><a class="reference internal" href="#cognition.util.misc.MutableWrapper.value"><code class="docutils literal notranslate">value</span></code></a></li>
-<li><a class="reference internal" href="#cognition.util.misc.MutableWrapper.__str__"><code class="docutils literal notranslate">__str__()</span></code></a></li>
-<li><a class="reference internal" href="#cognition.util.misc.MutableWrapper.__repr__"><code class="docutils literal notranslate">__repr__()</span></code></a></li>
+<li><a class="reference internal" href="#cognition.util.misc.MutableWrapper.value"><code class="docutils literal notranslate"><span class="pre">MutableWrapper.value</span></code></a></li>
+<li><a class="reference internal" href="#cognition.util.misc.MutableWrapper.__str__"><code class="docutils literal notranslate"><span class="pre">MutableWrapper.__str__()</span></code></a></li>
+<li><a class="reference internal" href="#cognition.util.misc.MutableWrapper.__repr__"><code class="docutils literal notranslate"><span class="pre">MutableWrapper.__repr__()</span></code></a></li>
 </ul>
 </li>
 <li><a class="reference internal" href="#cognition.util.misc.AttrReferral"><code class="docutils literal notranslate"><span class="pre">AttrReferral</span></code></a><ul>
-<li><a class="reference internal" href="#cognition.util.misc.AttrReferral.view"><code class="docutils literal notranslate">view()</span></code></a></li>
-<li><a class="reference internal" href="#cognition.util.misc.AttrReferral.__getattr__"><code class="docutils literal notranslate">__getattr__()</span></code></a></li>
-<li><a class="reference internal" href="#cognition.util.misc.AttrReferral.__setattr__"><code class="docutils literal notranslate">__setattr__()</span></code></a></li>
-<li><a class="reference internal" href="#cognition.util.misc.AttrReferral.__repr__"><code class="docutils literal notranslate">__repr__()</span></code></a></li>
+<li><a class="reference internal" href="#cognition.util.misc.AttrReferral.view"><code class="docutils literal notranslate"><span class="pre">AttrReferral.view()</span></code></a></li>
+<li><a class="reference internal" href="#cognition.util.misc.AttrReferral.__getattr__"><code class="docutils literal notranslate"><span class="pre">AttrReferral.__getattr__()</span></code></a></li>
+<li><a class="reference internal" href="#cognition.util.misc.AttrReferral.__setattr__"><code class="docutils literal notranslate"><span class="pre">AttrReferral.__setattr__()</span></code></a></li>
+<li><a class="reference internal" href="#cognition.util.misc.AttrReferral.__repr__"><code class="docutils literal notranslate"><span class="pre">AttrReferral.__repr__()</span></code></a></li>
 </ul>
 </li>
 <li><a class="reference internal" href="#cognition.util.misc.ImplementsLessThan"><code class="docutils literal notranslate"><span class="pre">ImplementsLessThan</span></code></a><ul>
-<li><a class="reference internal" href="#cognition.util.misc.ImplementsLessThan.__lt__"><code class="docutils literal notranslate">__lt__()</span></code></a></li>
+<li><a class="reference internal" href="#cognition.util.misc.ImplementsLessThan.__lt__"><code class="docutils literal notranslate"><span class="pre">ImplementsLessThan.__lt__()</span></code></a></li>
 </ul>
 </li>
 <li><a class="reference internal" href="#cognition.util.misc.StringifiedFunction"><code class="docutils literal notranslate"><span class="pre">StringifiedFunction</span></code></a><ul>
-<li><a class="reference internal" href="#cognition.util.misc.StringifiedFunction.__call__"><code class="docutils literal notranslate">__call__()</span></code></a></li>
-<li><a class="reference internal" href="#cognition.util.misc.StringifiedFunction.__str__"><code class="docutils literal notranslate">__str__()</span></code></a></li>
+<li><a class="reference internal" href="#cognition.util.misc.StringifiedFunction.__call__"><code class="docutils literal notranslate"><span class="pre">StringifiedFunction.__call__()</span></code></a></li>
+<li><a class="reference internal" href="#cognition.util.misc.StringifiedFunction.__str__"><code class="docutils literal notranslate"><span class="pre">StringifiedFunction.__str__()</span></code></a></li>
 </ul>
 </li>
 <li><a class="reference internal" href="#cognition.util.misc.stringify"><code class="docutils literal notranslate"><span class="pre">stringify()</span></code></a></li>
@@ -210,10 +211,10 @@ data-aria-dark="Switch to auto color mode">
       <div class="relative min-w-0 max-w-6xl px-6 pb-6 pt-8 xl:px-12">
   <article class="yue" role="main">
           <section id="module-cognition.util.misc">
-<span id="cognition-util-misc"></span><h1>cognition.util.misc<a class="headerlink" href="#module-cognition.util.misc" title="Link to this heading">¶</a></h1>
+<span id="cognition-util-misc"></span><h1>cognition.util.misc<a class="headerlink" href="#module-cognition.util.misc" title="Link to this heading">#</a></h1>
 <p>Misc utility code</p>
 <section id="classes">
-<h2>Classes<a class="headerlink" href="#classes" title="Link to this heading">¶</a></h2>
+<h2>Classes<a class="headerlink" href="#classes" title="Link to this heading">#</a></h2>
 <div class="table-wrapper autosummary longtable docutils container">
 <table class="autosummary longtable docutils align-default">
 <tbody>
@@ -237,7 +238,7 @@ data-aria-dark="Switch to auto color mode">
 </div>
 </section>
 <section id="functions">
-<h2>Functions<a class="headerlink" href="#functions" title="Link to this heading">¶</a></h2>
+<h2>Functions<a class="headerlink" href="#functions" title="Link to this heading">#</a></h2>
 <div class="table-wrapper autosummary longtable docutils container">
 <table class="autosummary longtable docutils align-default">
 <tbody>
@@ -261,14 +262,14 @@ data-aria-dark="Switch to auto color mode">
 </div>
 </section>
 <section id="module-contents">
-<h2>Module Contents<a class="headerlink" href="#module-contents" title="Link to this heading">¶</a></h2>
+<h2>Module Contents<a class="headerlink" href="#module-contents" title="Link to this heading">#</a></h2>
 <dl class="py class">
 <dt class="sig sig-object py" id="cognition.util.misc.TypedMixin">
-<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">cognition.util.misc.</span></span><span class="sig-name descname"><span class="pre">TypedMixin</span></span><a class="headerlink" href="#cognition.util.misc.TypedMixin" title="Link to this definition">¶</a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">cognition.util.misc.</span></span><span class="sig-name descname"><span class="pre">TypedMixin</span></span><a class="headerlink" href="#cognition.util.misc.TypedMixin" title="Link to this definition">#</a></dt>
 <dd><p>Provides convenient access to class type name</p>
 <dl class="py property">
 <dt class="sig sig-object py" id="cognition.util.misc.TypedMixin.type">
-<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">type</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#cognition.util.misc.TypedMixin.type" title="Link to this definition">¶</a></dt>
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">type</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#cognition.util.misc.TypedMixin.type" title="Link to this definition">#</a></dt>
 <dd><p>Access to type name</p>
 <dl class="field-list simple">
 <dt class="field-odd">Returns<span class="colon">:</span></dt>
@@ -284,7 +285,7 @@ data-aria-dark="Switch to auto color mode">
 
 <dl class="py function">
 <dt class="sig sig-object py" id="cognition.util.misc.is_set">
-<span class="sig-prename descclassname"><span class="pre">cognition.util.misc.</span></span><span class="sig-name descname"><span class="pre">is_set</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">tp</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.util.misc.is_set" title="Link to this definition">¶</a></dt>
+<span class="sig-prename descclassname"><span class="pre">cognition.util.misc.</span></span><span class="sig-name descname"><span class="pre">is_set</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">tp</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.util.misc.is_set" title="Link to this definition">#</a></dt>
 <dd><p>Determines if the supplied type annotation is a set</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -301,7 +302,7 @@ data-aria-dark="Switch to auto color mode">
 
 <dl class="py function">
 <dt class="sig sig-object py" id="cognition.util.misc.is_list">
-<span class="sig-prename descclassname"><span class="pre">cognition.util.misc.</span></span><span class="sig-name descname"><span class="pre">is_list</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">tp</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.util.misc.is_list" title="Link to this definition">¶</a></dt>
+<span class="sig-prename descclassname"><span class="pre">cognition.util.misc.</span></span><span class="sig-name descname"><span class="pre">is_list</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">tp</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.util.misc.is_list" title="Link to this definition">#</a></dt>
 <dd><p>Determines if the supplied type annotation is a list</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -318,7 +319,7 @@ data-aria-dark="Switch to auto color mode">
 
 <dl class="py class">
 <dt class="sig sig-object py" id="cognition.util.misc.MutableWrapper">
-<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">cognition.util.misc.</span></span><span class="sig-name descname"><span class="pre">MutableWrapper</span></span><span class="sig-paren">[</span><em class="sig-param"><span class="n"><span class="pre">T</span></span></em><span class="sig-paren">]</span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">value</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.util.misc.MutableWrapper" title="Link to this definition">¶</a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">cognition.util.misc.</span></span><span class="sig-name descname"><span class="pre">MutableWrapper</span></span><span class="sig-paren">[</span><em class="sig-param"><span class="n"><span class="pre">T</span></span></em><span class="sig-paren">]</span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">value</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.util.misc.MutableWrapper" title="Link to this definition">#</a></dt>
 <dd><p>Supports in-place modification
 of (potentially) immutable types
 given a shared reference</p>
@@ -329,12 +330,12 @@ given a shared reference</p>
 </dl>
 <dl class="py attribute">
 <dt class="sig sig-object py" id="cognition.util.misc.MutableWrapper.value">
-<span class="sig-name descname"><span class="pre">value</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">T</span></span><a class="headerlink" href="#cognition.util.misc.MutableWrapper.value" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">value</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">T</span></span><a class="headerlink" href="#cognition.util.misc.MutableWrapper.value" title="Link to this definition">#</a></dt>
 <dd></dd></dl>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="cognition.util.misc.MutableWrapper.__str__">
-<span class="sig-name descname"><span class="pre">__str__</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#cognition.util.misc.MutableWrapper.__str__" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">__str__</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#cognition.util.misc.MutableWrapper.__str__" title="Link to this definition">#</a></dt>
 <dd><dl class="field-list simple">
 <dt class="field-odd">Return type<span class="colon">:</span></dt>
 <dd class="field-odd"><p>str</p>
@@ -344,7 +345,7 @@ given a shared reference</p>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="cognition.util.misc.MutableWrapper.__repr__">
-<span class="sig-name descname"><span class="pre">__repr__</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#cognition.util.misc.MutableWrapper.__repr__" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">__repr__</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#cognition.util.misc.MutableWrapper.__repr__" title="Link to this definition">#</a></dt>
 <dd><dl class="field-list simple">
 <dt class="field-odd">Return type<span class="colon">:</span></dt>
 <dd class="field-odd"><p>str</p>
@@ -356,7 +357,7 @@ given a shared reference</p>
 
 <dl class="py class">
 <dt class="sig sig-object py" id="cognition.util.misc.AttrReferral">
-<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">cognition.util.misc.</span></span><span class="sig-name descname"><span class="pre">AttrReferral</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">external_source</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.util.misc.AttrReferral" title="Link to this definition">¶</a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">cognition.util.misc.</span></span><span class="sig-name descname"><span class="pre">AttrReferral</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">external_source</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.util.misc.AttrReferral" title="Link to this definition">#</a></dt>
 <dd><p>Read-only .key access to a value via external mapping { key:value }</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -365,7 +366,7 @@ given a shared reference</p>
 </dl>
 <dl class="py method">
 <dt class="sig sig-object py" id="cognition.util.misc.AttrReferral.view">
-<span class="property"><span class="k"><span class="pre">static</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">view</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">obj</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.util.misc.AttrReferral.view" title="Link to this definition">¶</a></dt>
+<span class="property"><span class="k"><span class="pre">static</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">view</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">obj</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.util.misc.AttrReferral.view" title="Link to this definition">#</a></dt>
 <dd><dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
 <dd class="field-odd"><p><strong>obj</strong> (<a class="reference internal" href="#cognition.util.misc.AttrReferral" title="cognition.util.misc.AttrReferral"><em>AttrReferral</em></a>) – object of interest</p>
@@ -381,7 +382,7 @@ given a shared reference</p>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="cognition.util.misc.AttrReferral.__getattr__">
-<span class="sig-name descname"><span class="pre">__getattr__</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">key</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.util.misc.AttrReferral.__getattr__" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">__getattr__</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">key</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.util.misc.AttrReferral.__getattr__" title="Link to this definition">#</a></dt>
 <dd><dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
 <dd class="field-odd"><p><strong>key</strong> (<em>str</em>)</p>
@@ -394,7 +395,7 @@ given a shared reference</p>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="cognition.util.misc.AttrReferral.__setattr__">
-<span class="sig-name descname"><span class="pre">__setattr__</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">_key</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">_value</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.util.misc.AttrReferral.__setattr__" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">__setattr__</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">_key</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">_value</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.util.misc.AttrReferral.__setattr__" title="Link to this definition">#</a></dt>
 <dd><dl class="field-list simple">
 <dt class="field-odd">Raises<span class="colon">:</span></dt>
 <dd class="field-odd"><p><strong>AttributeError</strong> – read-only access</p>
@@ -413,7 +414,7 @@ given a shared reference</p>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="cognition.util.misc.AttrReferral.__repr__">
-<span class="sig-name descname"><span class="pre">__repr__</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#cognition.util.misc.AttrReferral.__repr__" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">__repr__</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#cognition.util.misc.AttrReferral.__repr__" title="Link to this definition">#</a></dt>
 <dd><dl class="field-list simple">
 <dt class="field-odd">Return type<span class="colon">:</span></dt>
 <dd class="field-odd"><p>str</p>
@@ -425,12 +426,12 @@ given a shared reference</p>
 
 <dl class="py class">
 <dt class="sig sig-object py" id="cognition.util.misc.ImplementsLessThan">
-<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">cognition.util.misc.</span></span><span class="sig-name descname"><span class="pre">ImplementsLessThan</span></span><a class="headerlink" href="#cognition.util.misc.ImplementsLessThan" title="Link to this definition">¶</a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">cognition.util.misc.</span></span><span class="sig-name descname"><span class="pre">ImplementsLessThan</span></span><a class="headerlink" href="#cognition.util.misc.ImplementsLessThan" title="Link to this definition">#</a></dt>
 <dd><p>Bases: <code class="xref py py-obj docutils literal notranslate"><span class="pre">Protocol</span></code></p>
 <p>A type with <code class="docutils literal notranslate"><span class="pre">&lt;</span></code> implementation (useful for sorting)</p>
 <dl class="py method">
 <dt class="sig sig-object py" id="cognition.util.misc.ImplementsLessThan.__lt__">
-<span class="sig-name descname"><span class="pre">__lt__</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">other</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.util.misc.ImplementsLessThan.__lt__" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">__lt__</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">other</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.util.misc.ImplementsLessThan.__lt__" title="Link to this definition">#</a></dt>
 <dd><dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
 <dd class="field-odd"><p><strong>other</strong> (<em>Any</em>)</p>
@@ -445,7 +446,7 @@ given a shared reference</p>
 
 <dl class="py class">
 <dt class="sig sig-object py" id="cognition.util.misc.StringifiedFunction">
-<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">cognition.util.misc.</span></span><span class="sig-name descname"><span class="pre">StringifiedFunction</span></span><span class="sig-paren">[</span><em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">P</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">R</span></span></em><span class="sig-paren">]</span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">func</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">str_value</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.util.misc.StringifiedFunction" title="Link to this definition">¶</a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">cognition.util.misc.</span></span><span class="sig-name descname"><span class="pre">StringifiedFunction</span></span><span class="sig-paren">[</span><em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">P</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">R</span></span></em><span class="sig-paren">]</span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">func</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">str_value</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.util.misc.StringifiedFunction" title="Link to this definition">#</a></dt>
 <dd><p>A callable object that wraps a function and provides a custom <code class="xref py py-func docutils literal notranslate"><span class="pre">str()</span></code> value.</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -457,7 +458,7 @@ given a shared reference</p>
 </dl>
 <dl class="py method">
 <dt class="sig sig-object py" id="cognition.util.misc.StringifiedFunction.__call__">
-<span class="sig-name descname"><span class="pre">__call__</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="o"><span class="pre">*</span></span><span class="n"><span class="pre">args</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">kwargs</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.util.misc.StringifiedFunction.__call__" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">__call__</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="o"><span class="pre">*</span></span><span class="n"><span class="pre">args</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">kwargs</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.util.misc.StringifiedFunction.__call__" title="Link to this definition">#</a></dt>
 <dd><p>Calls the wrapped function</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -474,7 +475,7 @@ given a shared reference</p>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="cognition.util.misc.StringifiedFunction.__str__">
-<span class="sig-name descname"><span class="pre">__str__</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#cognition.util.misc.StringifiedFunction.__str__" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">__str__</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#cognition.util.misc.StringifiedFunction.__str__" title="Link to this definition">#</a></dt>
 <dd><p>Returns the custom string value</p>
 <dl class="field-list simple">
 <dt class="field-odd">Return type<span class="colon">:</span></dt>
@@ -487,7 +488,7 @@ given a shared reference</p>
 
 <dl class="py function">
 <dt class="sig sig-object py" id="cognition.util.misc.stringify">
-<span class="sig-prename descclassname"><span class="pre">cognition.util.misc.</span></span><span class="sig-name descname"><span class="pre">stringify</span></span><span class="sig-paren">[</span><em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">P</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">R</span></span></em><span class="sig-paren">]</span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">str_value</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.util.misc.stringify" title="Link to this definition">¶</a></dt>
+<span class="sig-prename descclassname"><span class="pre">cognition.util.misc.</span></span><span class="sig-name descname"><span class="pre">stringify</span></span><span class="sig-paren">[</span><em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">P</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">R</span></span></em><span class="sig-paren">]</span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">str_value</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.util.misc.stringify" title="Link to this definition">#</a></dt>
 <dd><p>Decorator for providing a callable with an <code class="xref py py-func docutils literal notranslate"><span class="pre">str()</span></code> value</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -504,7 +505,7 @@ given a shared reference</p>
 
 <dl class="py function">
 <dt class="sig sig-object py" id="cognition.util.misc.optionally_name">
-<span class="sig-prename descclassname"><span class="pre">cognition.util.misc.</span></span><span class="sig-name descname"><span class="pre">optionally_name</span></span><span class="sig-paren">[</span><em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">P</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">R</span></span></em><span class="sig-paren">]</span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">f</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">name</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.util.misc.optionally_name" title="Link to this definition">¶</a></dt>
+<span class="sig-prename descclassname"><span class="pre">cognition.util.misc.</span></span><span class="sig-name descname"><span class="pre">optionally_name</span></span><span class="sig-paren">[</span><em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">P</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">R</span></span></em><span class="sig-paren">]</span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">f</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">name</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.util.misc.optionally_name" title="Link to this definition">#</a></dt>
 <dd><p>Shorthand for optionally providing a callable an <code class="docutils literal notranslate"><span class="pre">str()</span></code> value</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -524,7 +525,7 @@ given a shared reference</p>
 
 <dl class="py function">
 <dt class="sig sig-object py" id="cognition.util.misc.timed">
-<span class="sig-prename descclassname"><span class="pre">cognition.util.misc.</span></span><span class="sig-name descname"><span class="pre">timed</span></span><span class="sig-paren">[</span><em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">P</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">R</span></span></em><span class="sig-paren">]</span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">f</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.util.misc.timed" title="Link to this definition">¶</a></dt>
+<span class="sig-prename descclassname"><span class="pre">cognition.util.misc.</span></span><span class="sig-name descname"><span class="pre">timed</span></span><span class="sig-paren">[</span><em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">P</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">R</span></span></em><span class="sig-paren">]</span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">f</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.util.misc.timed" title="Link to this definition">#</a></dt>
 <dd><p>Decorator to time the execution of the supplied function</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -579,5 +580,5 @@ given a shared reference</p>
       <script src="../../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
       <script src="../../../../_static/clipboard.min.js?v=a7894cd8"></script>
       <script src="../../../../_static/copybutton.js?v=f281be69"></script>
-      <script src="../../../../_static/shibuya.js?v=cac61aee"></script></body>
+      <script src="../../../../_static/shibuya.js?v=50760d75"></script></body>
 </html>

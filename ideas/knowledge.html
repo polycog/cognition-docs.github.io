@@ -6,7 +6,7 @@
     function setColorMode(t){let e=document.documentElement;e.setAttribute("data-color-mode",t);let a=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches,s=t;"auto"===t&&(s=a?"dark":"light"),"light"===s?(e.classList.remove("dark"),e.classList.add("light")):(e.classList.remove("light"),e.classList.add("dark"))}
     setColorMode(localStorage._theme||"auto");
   </script><link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=e1a1ceaf" />
-    <link rel="stylesheet" type="text/css" href="../_static/shibuya.css?v=44020203" />
+    <link rel="stylesheet" type="text/css" href="../_static/shibuya.css?v=2ceb65ce" />
     <link rel="stylesheet" type="text/css" href="../_static/graphviz.css?v=4ae1632d" />
     <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
     <link media="print" rel="stylesheet" type="text/css" href="../_static/print.css?v=20ff2c19" />
@@ -20,7 +20,8 @@
   --sy-f-heading: "Inter", var(--sy-f-sys), var(--sy-f-cjk), sans-serif;
 }
 </style>
-    <meta property="og:type" content="website"/><meta property="og:title" content="World Graph"/>
+    
+  <meta property="og:type" content="website"/><meta property="og:title" content="World Graph"/>
     <meta name="twitter:card" content="summary"/>
   </head>
 <body><div class="sy-head">
@@ -175,7 +176,7 @@ data-aria-dark="Switch to auto color mode">
       <div class="relative min-w-0 max-w-6xl px-6 pb-6 pt-8 xl:px-12">
   <article class="yue" role="main">
           <section class="tex2jax_ignore mathjax_ignore" id="world-graph">
-<h1>World Graph<a class="headerlink" href="#world-graph" title="Link to this heading">¶</a></h1>
+<h1>World Graph<a class="headerlink" href="#world-graph" title="Link to this heading">#</a></h1>
 <p>While most agentic frameworks rely on unstructured context windows or ad-hoc skill definitions, <code class="docutils literal notranslate"><span class="pre">cognition</span></code> provides a dedicated, persistent state-management layer: the <strong><code class="docutils literal notranslate"><span class="pre">WorldGraph</span></code></strong>. It serves as the agent’s <strong>World Model</strong>—the single source of truth for its physical and conceptual environment.</p>
 <div class="note admonition">
 <p class="admonition-title">Agentic AI Equivalent</p>
@@ -183,7 +184,7 @@ data-aria-dark="Switch to auto color mode">
 <p><code class="docutils literal notranslate"><span class="pre">cognition</span></code> provides <code class="docutils literal notranslate"><span class="pre">WorldGraph</span></code> to maintain a rich internal description of the world, providing a structured foundation for deterministic reasoning, long-horizon planning, and consistent decision-making.</p>
 </div>
 <section id="knowledge-graphs-as-world-models">
-<h2>Knowledge Graphs as World Models<a class="headerlink" href="#knowledge-graphs-as-world-models" title="Link to this heading">¶</a></h2>
+<h2>Knowledge Graphs as World Models<a class="headerlink" href="#knowledge-graphs-as-world-models" title="Link to this heading">#</a></h2>
 <p>A <strong>Knowledge Graph (KG)</strong> is a structured data network that represents information as real-world entities connected by explicit, semantic relationships. Unlike flat text buffers or traditional tables, a knowledge graph makes complex webs of interconnected data directly queryable, machine-readable, and modifiable.</p>
 <p>In <code class="docutils literal notranslate"><span class="pre">cognition</span></code>, this graph structure is implemented via <code class="docutils literal notranslate"><span class="pre">WorldGraph</span></code>, built from two core primitives:</p>
 <ul class="simple">
@@ -193,7 +194,7 @@ data-aria-dark="Switch to auto color mode">
 <p>By converting raw contextual inputs and tool outputs into a structured graph, <code class="docutils literal notranslate"><span class="pre">WorldGraph</span></code> prevents context drift and grounds the agent’s decision-making process in a coherent, queryable reality.</p>
 </section>
 <section id="the-worldgraph-execution-loop">
-<h2>The WorldGraph Execution Loop<a class="headerlink" href="#the-worldgraph-execution-loop" title="Link to this heading">¶</a></h2>
+<h2>The WorldGraph Execution Loop<a class="headerlink" href="#the-worldgraph-execution-loop" title="Link to this heading">#</a></h2>
 <p>During runtime, <code class="docutils literal notranslate"><span class="pre">WorldGraph</span></code> provides the substrate for tracking how the environment evolves across three core phases:</p>
 <ol class="arabic simple">
 <li><p><strong>Observe:</strong> Query live graph topology directly, or generate an immutable <code class="docutils literal notranslate"><span class="pre">WorldSnapshot</span></code> to inspect state without side effects.</p></li>
@@ -202,7 +203,7 @@ data-aria-dark="Switch to auto color mode">
 </ol>
 </section>
 <section id="what-are-the-scientific-principles">
-<h2>What are the scientific principles?<a class="headerlink" href="#what-are-the-scientific-principles" title="Link to this heading">¶</a></h2>
+<h2>What are the scientific principles?<a class="headerlink" href="#what-are-the-scientific-principles" title="Link to this heading">#</a></h2>
 <p>The origins of knowledge graphs trace back to 1960s artificial intelligence research, when pioneers like Ross Quillian introduced <a class="reference external" href="https://onlinelibrary.wiley.com/doi/abs/10.1002/bs.3830120511">semantic networks</a> and Marvin Minsky proposed <a class="reference external" href="https://dspace.mit.edu/entities/publication/0eca0164-cb5f-42de-8c86-43f54b23306d">frame systems</a> to model human associative memory through interlinked concepts and explicit relationships. Throughout the 1980s and 1990s, these concepts matured into formal ontologies,  <a class="reference external" href="https://en.wikipedia.org/wiki/Description_logic">description logics</a>, <a class="reference external" href="https://www.researchgate.net/profile/Craig-Knoblock/publication/2278933_PDDL_-_The_Planning_Domain_Definition_Language/links/0912f50c0c99385e19000000/PDDL-The-Planning-Domain-Definition-Language.pdf?__cf_chl_rt_tk=dyj05cZHfrAaf1kidiFHeTk4drtLojKfYwsD8WIL2.w-1790787482-1.0.1.1-dM2fr0HQxtfs90jbFABkwEvpsw_JB1AVjAzHUEA5cp4">planning languages</a>, etc., establishing mathematical frameworks for machine-driven reasoning. The modern graph ecosystem took shape in the early 2000s with the W3C’s Semantic Web standards, namely RDF and OWL, and collaborative knowledge bases like Metaweb’s Freebase. The paradigm achieved widespread industry adoption in 2012 when Google formally introduced its “Knowledge Graph,” popularizing the shift from keyword index matching to entity-centric understanding (“things, not strings”) and solidifying graph topologies as the foundation for modern semantic context.</p>
 <div class="admonition seealso">
 <p class="admonition-title">See also</p>
@@ -215,7 +216,7 @@ data-aria-dark="Switch to auto color mode">
 </div>
 </section>
 <section id="why-use-world-graphs">
-<h2>Why use world graphs?<a class="headerlink" href="#why-use-world-graphs" title="Link to this heading">¶</a></h2>
+<h2>Why use world graphs?<a class="headerlink" href="#why-use-world-graphs" title="Link to this heading">#</a></h2>
 <p>Knowledge graphs are at the core of modern search and recommendation systems. <code class="docutils literal notranslate"><span class="pre">cognition</span></code> brings this foundational AI concept to the agentic AI ecosystem. Using a world graph to describe the current state of the environment provides several advantages vis-a-vis a ‘context’.</p>
 <ul class="simple">
 <li><p><strong>Single Source of Truth:</strong> A central <code class="docutils literal notranslate"><span class="pre">WorldGraph</span></code> instance acts as the authoritative state repository across all agent operations.</p></li>
@@ -226,10 +227,10 @@ data-aria-dark="Switch to auto color mode">
 </ul>
 </section>
 <section id="implementation-details">
-<h2>Implementation Details<a class="headerlink" href="#implementation-details" title="Link to this heading">¶</a></h2>
+<h2>Implementation Details<a class="headerlink" href="#implementation-details" title="Link to this heading">#</a></h2>
 <p>World models in <code class="docutils literal notranslate"><span class="pre">cognition</span></code> are built on <a class="reference external" href="https://pydantic.dev/docs/validation/">Pydantic</a> data models to ensure strict data validation and type safety. Access to the knowledge graph is strictly mediated through these models. Underneath the hood, <code class="docutils literal notranslate"><span class="pre">cognition</span></code> uses standard Python libraries: <a class="reference external" href="https://networkx.org/en/">networkx</a>, <a class="reference external" href="https://neo4j.com/">Neo4j</a>.</p>
 <section id="core-data-models-classes">
-<h3>Core Data Models &amp; Classes<a class="headerlink" href="#core-data-models-classes" title="Link to this heading">¶</a></h3>
+<h3>Core Data Models &amp; Classes<a class="headerlink" href="#core-data-models-classes" title="Link to this heading">#</a></h3>
 <div class="table-wrapper colwidths-auto docutils container">
 <table class="docutils align-default">
 <thead>
@@ -265,7 +266,7 @@ data-aria-dark="Switch to auto color mode">
 </div>
 </section>
 <section id="system-operations">
-<h3>System Operations<a class="headerlink" href="#system-operations" title="Link to this heading">¶</a></h3>
+<h3>System Operations<a class="headerlink" href="#system-operations" title="Link to this heading">#</a></h3>
 <div class="highlight-text notranslate"><div class="highlight"><pre><span></span><span data-line="1">[ Entity: Node A ] ---&gt; ( BinaryRelation: Edge ) ---&gt; [ Entity: Node B ]
 </span><span data-line="2">                               |
 </span><span data-line="3">                   (Captured in WorldGraph)
@@ -337,5 +338,5 @@ data-aria-dark="Switch to auto color mode">
       <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
       <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
       <script src="../_static/copybutton.js?v=f281be69"></script>
-      <script src="../_static/shibuya.js?v=cac61aee"></script></body>
+      <script src="../_static/shibuya.js?v=50760d75"></script></body>
 </html>

@@ -6,7 +6,7 @@
     function setColorMode(t){let e=document.documentElement;e.setAttribute("data-color-mode",t);let a=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches,s=t;"auto"===t&&(s=a?"dark":"light"),"light"===s?(e.classList.remove("dark"),e.classList.add("light")):(e.classList.remove("light"),e.classList.add("dark"))}
     setColorMode(localStorage._theme||"auto");
   </script><link rel="stylesheet" type="text/css" href="_static/pygments.css?v=e1a1ceaf" />
-    <link rel="stylesheet" type="text/css" href="_static/shibuya.css?v=44020203" />
+    <link rel="stylesheet" type="text/css" href="_static/shibuya.css?v=2ceb65ce" />
     <link rel="stylesheet" type="text/css" href="_static/graphviz.css?v=4ae1632d" />
     <link rel="stylesheet" type="text/css" href="_static/copybutton.css?v=76b2166b" />
     <link media="print" rel="stylesheet" type="text/css" href="_static/print.css?v=20ff2c19" />
@@ -92,9 +92,15 @@ data-aria-dark="Switch to auto color mode">
 </li>
         <li><a href="autoapi/cognition/decision/state/index.html#cognition.decision.state.SelfReinitState.__call__">(cognition.decision.state.SelfReinitState method)</a>
 </li>
+        <li><a href="autoapi/cognition/language/classification/index.html#cognition.language.classification.AsyncEnumClassifier.__call__">(cognition.language.classification.AsyncEnumClassifier method)</a>
+</li>
         <li><a href="autoapi/cognition/language/classification/index.html#cognition.language.classification.EnumClassifier.__call__">(cognition.language.classification.EnumClassifier method)</a>
 </li>
+        <li><a href="autoapi/cognition/language/description/index.html#cognition.language.description.AsyncFactDescriber.__call__">(cognition.language.description.AsyncFactDescriber method)</a>
+</li>
         <li><a href="autoapi/cognition/language/description/index.html#cognition.language.description.FactDescriber.__call__">(cognition.language.description.FactDescriber method)</a>
+</li>
+        <li><a href="autoapi/cognition/language/population/index.html#cognition.language.population.AsyncModelPopulator.__call__">(cognition.language.population.AsyncModelPopulator method)</a>
 </li>
         <li><a href="autoapi/cognition/language/population/index.html#cognition.language.population.ModelPopulator.__call__">(cognition.language.population.ModelPopulator method)</a>
 </li>
@@ -129,12 +135,12 @@ data-aria-dark="Switch to auto color mode">
         <li><a href="autoapi/cognition/util/misc/index.html#cognition.util.misc.ImplementsLessThan.__lt__">(cognition.util.misc.ImplementsLessThan method)</a>
 </li>
       </ul></li>
+  </ul></td>
+  <td style="width: 33%; vertical-align: top;"><ul>
       <li><a href="autoapi/cognition/decision/core/index.html#cognition.decision.core.DecisionProcessIterator.__next__">__next__() (cognition.decision.core.DecisionProcessIterator method)</a>
 </li>
       <li><a href="autoapi/cognition/decision/core/index.html#cognition.decision.core.IOContainer.__post_init__">__post_init__() (cognition.decision.core.IOContainer method)</a>
 </li>
-  </ul></td>
-  <td style="width: 33%; vertical-align: top;"><ul>
       <li><a href="autoapi/cognition/knowledge/representation/index.html#cognition.knowledge.representation.BaseSchema.__pydantic_init_subclass__">__pydantic_init_subclass__() (cognition.knowledge.representation.BaseSchema class method)</a>
 </li>
       <li><a href="autoapi/cognition/util/misc/index.html#cognition.util.misc.AttrReferral.__repr__">__repr__() (cognition.util.misc.AttrReferral method)</a>
@@ -243,10 +249,10 @@ data-aria-dark="Switch to auto color mode">
         <li><a href="autoapi/cognition/reasoning/planning/index.html#cognition.reasoning.planning.Stack.add">(cognition.reasoning.planning.Stack method)</a>
 </li>
       </ul></li>
-  </ul></td>
-  <td style="width: 33%; vertical-align: top;"><ul>
       <li><a href="autoapi/cognition/decision/core/index.html#cognition.decision.core.BaseDecisionProcess.add_action_evaluator">add_action_evaluator() (cognition.decision.core.BaseDecisionProcess method)</a>
 </li>
+  </ul></td>
+  <td style="width: 33%; vertical-align: top;"><ul>
       <li><a href="autoapi/cognition/decision/core/index.html#cognition.decision.core.BaseDecisionProcess.add_action_factory">add_action_factory() (cognition.decision.core.BaseDecisionProcess method)</a>
 </li>
       <li><a href="autoapi/cognition/cogent/cogent/index.html#cognition.cogent.cogent.Cogent.add_actuator">add_actuator() (cognition.cogent.cogent.Cogent method)</a>
@@ -290,6 +296,12 @@ data-aria-dark="Switch to auto color mode">
       <li><a href="autoapi/cognition/cogent/cogent/index.html#cognition.cogent.cogent.Cogent.as_actuator">as_actuator() (cognition.cogent.cogent.Cogent method)</a>
 </li>
       <li><a href="autoapi/cognition/cogent/cogent/index.html#cognition.cogent.cogent.Cogent.as_sensor">as_sensor() (cognition.cogent.cogent.Cogent method)</a>
+</li>
+      <li><a href="autoapi/cognition/language/classification/index.html#cognition.language.classification.AsyncEnumClassifier">AsyncEnumClassifier (class in cognition.language.classification)</a>
+</li>
+      <li><a href="autoapi/cognition/language/description/index.html#cognition.language.description.AsyncFactDescriber">AsyncFactDescriber (class in cognition.language.description)</a>
+</li>
+      <li><a href="autoapi/cognition/language/population/index.html#cognition.language.population.AsyncModelPopulator">AsyncModelPopulator (class in cognition.language.population)</a>
 </li>
       <li><a href="autoapi/cognition/util/misc/index.html#cognition.util.misc.AttrReferral">AttrReferral (class in cognition.util.misc)</a>
 </li>
@@ -343,8 +355,12 @@ data-aria-dark="Switch to auto color mode">
 </li>
       <li><a href="autoapi/cognition/decision/core/index.html#cognition.decision.core.BaseDecisionProcess.chosen_action">chosen_action (cognition.decision.core.BaseDecisionProcess property)</a>
 </li>
-      <li><a href="autoapi/cognition/language/classification/index.html#cognition.language.classification.EnumClassifier.classify">classify() (cognition.language.classification.EnumClassifier class method)</a>
+      <li><a href="autoapi/cognition/language/classification/index.html#cognition.language.classification.AsyncEnumClassifier.classify">classify() (cognition.language.classification.AsyncEnumClassifier class method)</a>
+
+      <ul>
+        <li><a href="autoapi/cognition/language/classification/index.html#cognition.language.classification.EnumClassifier.classify">(cognition.language.classification.EnumClassifier class method)</a>
 </li>
+      </ul></li>
       <li><a href="autoapi/cognition/decision/core/index.html#cognition.decision.core.BaseDecisionProcess.clear_log">clear_log() (cognition.decision.core.BaseDecisionProcess method)</a>
 </li>
       <li><a href="autoapi/cognition/knowledge/organization/index.html#cognition.knowledge.organization.WorldSnapshot.click">click() (cognition.knowledge.organization.WorldSnapshot class method)</a>
@@ -577,11 +593,17 @@ data-aria-dark="Switch to auto color mode">
 </li>
       <li><a href="autoapi/cognition/language/classification/index.html#cognition.language.classification.DEFAULT_SCHEMA_FIELD_NAME">DEFAULT_SCHEMA_FIELD_NAME (in module cognition.language.classification)</a>
 </li>
-      <li><a href="autoapi/cognition/language/description/index.html#cognition.language.description.FactDescriber.describe">describe() (cognition.language.description.FactDescriber class method)</a>
+      <li><a href="autoapi/cognition/language/description/index.html#cognition.language.description.AsyncFactDescriber.describe">describe() (cognition.language.description.AsyncFactDescriber class method)</a>
+
+      <ul>
+        <li><a href="autoapi/cognition/language/description/index.html#cognition.language.description.FactDescriber.describe">(cognition.language.description.FactDescriber class method)</a>
 </li>
+      </ul></li>
   </ul></td>
   <td style="width: 33%; vertical-align: top;"><ul>
       <li><a href="autoapi/cognition/language/description/index.html#cognition.language.description.describe_facts">describe_facts() (in module cognition.language.description)</a>
+</li>
+      <li><a href="autoapi/cognition/language/description/index.html#cognition.language.description.describe_facts_async">describe_facts_async() (in module cognition.language.description)</a>
 </li>
       <li><a href="autoapi/cognition/util/enumeration/index.html#cognition.util.enumeration.EnumDispatch.dispatch">dispatch() (cognition.util.enumeration.EnumDispatch method)</a>
 </li>
@@ -1030,10 +1052,10 @@ data-aria-dark="Switch to auto color mode">
 </li>
       <li><a href="autoapi/cognition/decision/core/index.html#cognition.decision.core.Phase">Phase (class in cognition.decision.core)</a>
 </li>
-      <li><a href="autoapi/cognition/decision/core/index.html#cognition.decision.core.BaseDecisionProcess.phase">phase (cognition.decision.core.BaseDecisionProcess property)</a>
-</li>
   </ul></td>
   <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="autoapi/cognition/decision/core/index.html#cognition.decision.core.BaseDecisionProcess.phase">phase (cognition.decision.core.BaseDecisionProcess property)</a>
+</li>
       <li><a href="autoapi/cognition/decision/core/index.html#cognition.decision.core.BaseDecisionProcess.phases">phases() (cognition.decision.core.BaseDecisionProcess method)</a>
 </li>
       <li><a href="autoapi/cognition/reasoning/planning/index.html#cognition.reasoning.planning.SearchPlanner.plan">plan (cognition.reasoning.planning.SearchPlanner property)</a>
@@ -1042,22 +1064,18 @@ data-aria-dark="Switch to auto color mode">
 </li>
       <li><a href="autoapi/cognition/reasoning/planning/index.html#cognition.reasoning.planning.SearchPlanner.plan_found">plan_found (cognition.reasoning.planning.SearchPlanner property)</a>
 </li>
-      <li><a href="autoapi/cognition/language/population/index.html#cognition.language.population.ModelPopulator.populate">populate() (cognition.language.population.ModelPopulator class method)</a>
+      <li><a href="autoapi/cognition/language/population/index.html#cognition.language.population.AsyncModelPopulator.populate">populate() (cognition.language.population.AsyncModelPopulator class method)</a>
+
+      <ul>
+        <li><a href="autoapi/cognition/language/population/index.html#cognition.language.population.ModelPopulator.populate">(cognition.language.population.ModelPopulator class method)</a>
 </li>
+      </ul></li>
       <li><a href="autoapi/cognition/util/functypes/index.html#cognition.util.functypes.Predicate">Predicate (in module cognition.util.functypes)</a>
 </li>
       <li><a href="autoapi/cognition/reasoning/planning/index.html#cognition.reasoning.planning.PriorityQueue">PriorityQueue (class in cognition.reasoning.planning)</a>
 </li>
       <li><a href="autoapi/cognition/knowledge/organization/index.html#cognition.knowledge.organization.WorldGraph.produce_relation">produce_relation() (cognition.knowledge.organization.WorldGraph method)</a>
 </li>
-      <li><a href="autoapi/cognition/language/classification/index.html#cognition.language.classification.EnumClassifier.prompt">prompt() (cognition.language.classification.EnumClassifier method)</a>
-
-      <ul>
-        <li><a href="autoapi/cognition/language/description/index.html#cognition.language.description.FactDescriber.prompt">(cognition.language.description.FactDescriber method)</a>
-</li>
-        <li><a href="autoapi/cognition/language/population/index.html#cognition.language.population.ModelPopulator.prompt">(cognition.language.population.ModelPopulator method)</a>
-</li>
-      </ul></li>
       <li><a href="autoapi/cognition/decision/core/index.html#cognition.decision.core.Phase.PROPOSE">PROPOSE (cognition.decision.core.Phase attribute)</a>
 </li>
       <li><a href="autoapi/cognition/decision/state/index.html#cognition.decision.state.PTEState">PTEState (class in cognition.decision.state)</a>
@@ -1330,5 +1348,5 @@ data-aria-dark="Switch to auto color mode">
       <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
       <script src="_static/clipboard.min.js?v=a7894cd8"></script>
       <script src="_static/copybutton.js?v=f281be69"></script>
-      <script src="_static/shibuya.js?v=cac61aee"></script></body>
+      <script src="_static/shibuya.js?v=50760d75"></script></body>
 </html>

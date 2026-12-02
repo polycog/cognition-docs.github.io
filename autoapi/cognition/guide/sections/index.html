@@ -6,7 +6,7 @@
     function setColorMode(t){let e=document.documentElement;e.setAttribute("data-color-mode",t);let a=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches,s=t;"auto"===t&&(s=a?"dark":"light"),"light"===s?(e.classList.remove("dark"),e.classList.add("light")):(e.classList.remove("light"),e.classList.add("dark"))}
     setColorMode(localStorage._theme||"auto");
   </script><link rel="stylesheet" type="text/css" href="../../../../_static/pygments.css?v=e1a1ceaf" />
-    <link rel="stylesheet" type="text/css" href="../../../../_static/shibuya.css?v=44020203" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/shibuya.css?v=2ceb65ce" />
     <link rel="stylesheet" type="text/css" href="../../../../_static/graphviz.css?v=4ae1632d" />
     <link rel="stylesheet" type="text/css" href="../../../../_static/copybutton.css?v=76b2166b" />
     <link media="print" rel="stylesheet" type="text/css" href="../../../../_static/print.css?v=20ff2c19" />
@@ -20,7 +20,8 @@
   --sy-f-heading: "Inter", var(--sy-f-sys), var(--sy-f-cjk), sans-serif;
 }
 </style>
-    <meta property="og:type" content="website"/><meta property="og:title" content="cognition.guide.sections"/>
+    
+  <meta property="og:type" content="website"/><meta property="og:title" content="cognition.guide.sections"/>
     <meta name="twitter:card" content="summary"/>
   </head>
 <body><div class="sy-head">
@@ -135,10 +136,10 @@ data-aria-dark="Switch to auto color mode">
 <li><a class="reference internal" href="#functions">Functions</a></li>
 <li><a class="reference internal" href="#module-contents">Module Contents</a><ul>
 <li><a class="reference internal" href="#cognition.guide.sections.GuideSection"><code class="docutils literal notranslate"><span class="pre">GuideSection</span></code></a><ul>
-<li><a class="reference internal" href="#cognition.guide.sections.GuideSection.level"><code class="docutils literal notranslate">level</span></code></a></li>
-<li><a class="reference internal" href="#cognition.guide.sections.GuideSection.heading"><code class="docutils literal notranslate">heading</span></code></a></li>
-<li><a class="reference internal" href="#cognition.guide.sections.GuideSection.text"><code class="docutils literal notranslate">text</span></code></a></li>
-<li><a class="reference internal" href="#cognition.guide.sections.GuideSection.name"><code class="docutils literal notranslate">name</span></code></a></li>
+<li><a class="reference internal" href="#cognition.guide.sections.GuideSection.level"><code class="docutils literal notranslate"><span class="pre">GuideSection.level</span></code></a></li>
+<li><a class="reference internal" href="#cognition.guide.sections.GuideSection.heading"><code class="docutils literal notranslate"><span class="pre">GuideSection.heading</span></code></a></li>
+<li><a class="reference internal" href="#cognition.guide.sections.GuideSection.text"><code class="docutils literal notranslate"><span class="pre">GuideSection.text</span></code></a></li>
+<li><a class="reference internal" href="#cognition.guide.sections.GuideSection.name"><code class="docutils literal notranslate"><span class="pre">GuideSection.name</span></code></a></li>
 </ul>
 </li>
 <li><a class="reference internal" href="#cognition.guide.sections.guide_file"><code class="docutils literal notranslate"><span class="pre">guide_file()</span></code></a></li>
@@ -189,10 +190,10 @@ data-aria-dark="Switch to auto color mode">
       <div class="relative min-w-0 max-w-6xl px-6 pb-6 pt-8 xl:px-12">
   <article class="yue" role="main">
           <section id="module-cognition.guide.sections">
-<span id="cognition-guide-sections"></span><h1>cognition.guide.sections<a class="headerlink" href="#module-cognition.guide.sections" title="Link to this heading">¶</a></h1>
+<span id="cognition-guide-sections"></span><h1>cognition.guide.sections<a class="headerlink" href="#module-cognition.guide.sections" title="Link to this heading">#</a></h1>
 <p>Access to the packaged agent guide (<code class="docutils literal notranslate"><span class="pre">AGENTS.md</span></code>), one section at a time</p>
 <section id="classes">
-<h2>Classes<a class="headerlink" href="#classes" title="Link to this heading">¶</a></h2>
+<h2>Classes<a class="headerlink" href="#classes" title="Link to this heading">#</a></h2>
 <div class="table-wrapper autosummary longtable docutils container">
 <table class="autosummary longtable docutils align-default">
 <tbody>
@@ -204,7 +205,7 @@ data-aria-dark="Switch to auto color mode">
 </div>
 </section>
 <section id="functions">
-<h2>Functions<a class="headerlink" href="#functions" title="Link to this heading">¶</a></h2>
+<h2>Functions<a class="headerlink" href="#functions" title="Link to this heading">#</a></h2>
 <div class="table-wrapper autosummary longtable docutils container">
 <table class="autosummary longtable docutils align-default">
 <tbody>
@@ -222,26 +223,26 @@ data-aria-dark="Switch to auto color mode">
 </div>
 </section>
 <section id="module-contents">
-<h2>Module Contents<a class="headerlink" href="#module-contents" title="Link to this heading">¶</a></h2>
+<h2>Module Contents<a class="headerlink" href="#module-contents" title="Link to this heading">#</a></h2>
 <dl class="py class">
 <dt class="sig sig-object py" id="cognition.guide.sections.GuideSection">
-<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">cognition.guide.sections.</span></span><span class="sig-name descname"><span class="pre">GuideSection</span></span><a class="headerlink" href="#cognition.guide.sections.GuideSection" title="Link to this definition">¶</a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">cognition.guide.sections.</span></span><span class="sig-name descname"><span class="pre">GuideSection</span></span><a class="headerlink" href="#cognition.guide.sections.GuideSection" title="Link to this definition">#</a></dt>
 <dd><p>One heading of the guide and the text under it</p>
 <dl class="py attribute">
 <dt class="sig sig-object py" id="cognition.guide.sections.GuideSection.level">
-<span class="sig-name descname"><span class="pre">level</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">int</span></span><a class="headerlink" href="#cognition.guide.sections.GuideSection.level" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">level</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">int</span></span><a class="headerlink" href="#cognition.guide.sections.GuideSection.level" title="Link to this definition">#</a></dt>
 <dd><p>Heading level (1 for <code class="docutils literal notranslate"><span class="pre">#</span></code>, 2 for <code class="docutils literal notranslate"><span class="pre">##</span></code>, …)</p>
 </dd></dl>
 
 <dl class="py attribute">
 <dt class="sig sig-object py" id="cognition.guide.sections.GuideSection.heading">
-<span class="sig-name descname"><span class="pre">heading</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#cognition.guide.sections.GuideSection.heading" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">heading</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#cognition.guide.sections.GuideSection.heading" title="Link to this definition">#</a></dt>
 <dd><p>Heading exactly as written (may contain backticks)</p>
 </dd></dl>
 
 <dl class="py attribute">
 <dt class="sig sig-object py" id="cognition.guide.sections.GuideSection.text">
-<span class="sig-name descname"><span class="pre">text</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#cognition.guide.sections.GuideSection.text" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">text</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#cognition.guide.sections.GuideSection.text" title="Link to this definition">#</a></dt>
 <dd><p>The heading line through the end of the section,
 including all subsections (i.e., until the next heading
 at the same or a higher level)</p>
@@ -249,7 +250,7 @@ at the same or a higher level)</p>
 
 <dl class="py property">
 <dt class="sig sig-object py" id="cognition.guide.sections.GuideSection.name">
-<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">name</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#cognition.guide.sections.GuideSection.name" title="Link to this definition">¶</a></dt>
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">name</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#cognition.guide.sections.GuideSection.name" title="Link to this definition">#</a></dt>
 <dd><dl class="field-list simple">
 <dt class="field-odd">Returns<span class="colon">:</span></dt>
 <dd class="field-odd"><p>heading without backticks; what to pass to
@@ -265,7 +266,7 @@ at the same or a higher level)</p>
 
 <dl class="py function">
 <dt class="sig sig-object py" id="cognition.guide.sections.guide_file">
-<span class="sig-prename descclassname"><span class="pre">cognition.guide.sections.</span></span><span class="sig-name descname"><span class="pre">guide_file</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#cognition.guide.sections.guide_file" title="Link to this definition">¶</a></dt>
+<span class="sig-prename descclassname"><span class="pre">cognition.guide.sections.</span></span><span class="sig-name descname"><span class="pre">guide_file</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#cognition.guide.sections.guide_file" title="Link to this definition">#</a></dt>
 <dd><p>File path of <code class="docutils literal notranslate"><span class="pre">AGENTS.md</span></code></p>
 <dl class="field-list simple">
 <dt class="field-odd">Returns<span class="colon">:</span></dt>
@@ -279,7 +280,7 @@ at the same or a higher level)</p>
 
 <dl class="py function">
 <dt class="sig sig-object py" id="cognition.guide.sections.guide_sections">
-<span class="sig-prename descclassname"><span class="pre">cognition.guide.sections.</span></span><span class="sig-name descname"><span class="pre">guide_sections</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">text</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.guide.sections.guide_sections" title="Link to this definition">¶</a></dt>
+<span class="sig-prename descclassname"><span class="pre">cognition.guide.sections.</span></span><span class="sig-name descname"><span class="pre">guide_sections</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">text</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.guide.sections.guide_sections" title="Link to this definition">#</a></dt>
 <dd><p>Splits a markdown guide into sections, in document order.
 Lines inside fenced code blocks are never headings.</p>
 <dl class="field-list simple">
@@ -297,7 +298,7 @@ Lines inside fenced code blocks are never headings.</p>
 
 <dl class="py function">
 <dt class="sig sig-object py" id="cognition.guide.sections.guide_section">
-<span class="sig-prename descclassname"><span class="pre">cognition.guide.sections.</span></span><span class="sig-name descname"><span class="pre">guide_section</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">name</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">text</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.guide.sections.guide_section" title="Link to this definition">¶</a></dt>
+<span class="sig-prename descclassname"><span class="pre">cognition.guide.sections.</span></span><span class="sig-name descname"><span class="pre">guide_section</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">name</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">text</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.guide.sections.guide_section" title="Link to this definition">#</a></dt>
 <dd><p>Finds a section by exact heading match, ignoring backticks
 (see <a class="reference internal" href="#cognition.guide.sections.GuideSection.name" title="cognition.guide.sections.GuideSection.name"><code class="xref py py-attr docutils literal notranslate"><span class="pre">GuideSection.name</span></code></a>)</p>
 <dl class="field-list simple">
@@ -367,5 +368,5 @@ Lines inside fenced code blocks are never headings.</p>
       <script src="../../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
       <script src="../../../../_static/clipboard.min.js?v=a7894cd8"></script>
       <script src="../../../../_static/copybutton.js?v=f281be69"></script>
-      <script src="../../../../_static/shibuya.js?v=cac61aee"></script></body>
+      <script src="../../../../_static/shibuya.js?v=50760d75"></script></body>
 </html>

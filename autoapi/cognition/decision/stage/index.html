@@ -6,7 +6,7 @@
     function setColorMode(t){let e=document.documentElement;e.setAttribute("data-color-mode",t);let a=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches,s=t;"auto"===t&&(s=a?"dark":"light"),"light"===s?(e.classList.remove("dark"),e.classList.add("light")):(e.classList.remove("light"),e.classList.add("dark"))}
     setColorMode(localStorage._theme||"auto");
   </script><link rel="stylesheet" type="text/css" href="../../../../_static/pygments.css?v=e1a1ceaf" />
-    <link rel="stylesheet" type="text/css" href="../../../../_static/shibuya.css?v=44020203" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/shibuya.css?v=2ceb65ce" />
     <link rel="stylesheet" type="text/css" href="../../../../_static/graphviz.css?v=4ae1632d" />
     <link rel="stylesheet" type="text/css" href="../../../../_static/copybutton.css?v=76b2166b" />
     <link media="print" rel="stylesheet" type="text/css" href="../../../../_static/print.css?v=20ff2c19" />
@@ -20,7 +20,8 @@
   --sy-f-heading: "Inter", var(--sy-f-sys), var(--sy-f-cjk), sans-serif;
 }
 </style>
-    <meta property="og:type" content="website"/><meta property="og:title" content="cognition.decision.stage"/>
+    
+  <meta property="og:type" content="website"/><meta property="og:title" content="cognition.decision.stage"/>
     <meta name="twitter:card" content="summary"/>
   </head>
 <body><div class="sy-head">
@@ -136,8 +137,8 @@ data-aria-dark="Switch to auto color mode">
 <li><a class="reference internal" href="#functions">Functions</a></li>
 <li><a class="reference internal" href="#module-contents">Module Contents</a><ul>
 <li><a class="reference internal" href="#cognition.decision.stage.StagedState"><code class="docutils literal notranslate"><span class="pre">StagedState</span></code></a><ul>
-<li><a class="reference internal" href="#cognition.decision.stage.StagedState.stage"><code class="docutils literal notranslate">stage</span></code></a></li>
-<li><a class="reference internal" href="#cognition.decision.stage.StagedState.transition"><code class="docutils literal notranslate">transition()</span></code></a></li>
+<li><a class="reference internal" href="#cognition.decision.stage.StagedState.stage"><code class="docutils literal notranslate"><span class="pre">StagedState.stage</span></code></a></li>
+<li><a class="reference internal" href="#cognition.decision.stage.StagedState.transition"><code class="docutils literal notranslate"><span class="pre">StagedState.transition()</span></code></a></li>
 </ul>
 </li>
 <li><a class="reference internal" href="#cognition.decision.stage.StageSupporter"><code class="docutils literal notranslate"><span class="pre">StageSupporter</span></code></a></li>
@@ -187,11 +188,11 @@ data-aria-dark="Switch to auto color mode">
       <div class="relative min-w-0 max-w-6xl px-6 pb-6 pt-8 xl:px-12">
   <article class="yue" role="main">
           <section id="module-cognition.decision.stage">
-<span id="cognition-decision-stage"></span><h1>cognition.decision.stage<a class="headerlink" href="#module-cognition.decision.stage" title="Link to this heading">¶</a></h1>
+<span id="cognition-decision-stage"></span><h1>cognition.decision.stage<a class="headerlink" href="#module-cognition.decision.stage" title="Link to this heading">#</a></h1>
 <p>Support for workflow housed
 within a single enumerated field.</p>
 <section id="attributes">
-<h2>Attributes<a class="headerlink" href="#attributes" title="Link to this heading">¶</a></h2>
+<h2>Attributes<a class="headerlink" href="#attributes" title="Link to this heading">#</a></h2>
 <div class="table-wrapper autosummary longtable docutils container">
 <table class="autosummary longtable docutils align-default">
 <tbody>
@@ -203,7 +204,7 @@ within a single enumerated field.</p>
 </div>
 </section>
 <section id="classes">
-<h2>Classes<a class="headerlink" href="#classes" title="Link to this heading">¶</a></h2>
+<h2>Classes<a class="headerlink" href="#classes" title="Link to this heading">#</a></h2>
 <div class="table-wrapper autosummary longtable docutils container">
 <table class="autosummary longtable docutils align-default">
 <tbody>
@@ -215,7 +216,7 @@ within a single enumerated field.</p>
 </div>
 </section>
 <section id="functions">
-<h2>Functions<a class="headerlink" href="#functions" title="Link to this heading">¶</a></h2>
+<h2>Functions<a class="headerlink" href="#functions" title="Link to this heading">#</a></h2>
 <div class="table-wrapper autosummary longtable docutils container">
 <table class="autosummary longtable docutils align-default">
 <tbody>
@@ -227,10 +228,10 @@ within a single enumerated field.</p>
 </div>
 </section>
 <section id="module-contents">
-<h2>Module Contents<a class="headerlink" href="#module-contents" title="Link to this heading">¶</a></h2>
+<h2>Module Contents<a class="headerlink" href="#module-contents" title="Link to this heading">#</a></h2>
 <dl class="py class">
 <dt class="sig sig-object py" id="cognition.decision.stage.StagedState">
-<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">cognition.decision.stage.</span></span><span class="sig-name descname"><span class="pre">StagedState</span></span><span class="sig-paren">[</span><em class="sig-param"><span class="n"><span class="pre">T</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">enum.Enum</span></span></em><span class="sig-paren">]</span><a class="headerlink" href="#cognition.decision.stage.StagedState" title="Link to this definition">¶</a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">cognition.decision.stage.</span></span><span class="sig-name descname"><span class="pre">StagedState</span></span><span class="sig-paren">[</span><em class="sig-param"><span class="n"><span class="pre">T</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">enum.Enum</span></span></em><span class="sig-paren">]</span><a class="headerlink" href="#cognition.decision.stage.StagedState" title="Link to this definition">#</a></dt>
 <dd><p>Bases: <a class="reference internal" href="../../util/enumeration/index.html#cognition.util.enumeration.EnumDispatch" title="cognition.util.enumeration.EnumDispatch"><code class="xref py py-obj docutils literal notranslate"><span class="pre">cognition.util.enumeration.EnumDispatch</span></code></a>[<code class="xref py py-obj docutils literal notranslate"><span class="pre">T</span></code>]</p>
 <p>Extensible state with an
 enumerated stage controlled
@@ -247,13 +248,13 @@ take arbitrary supporting arguments)</p></li>
 </ul>
 <dl class="py attribute">
 <dt class="sig sig-object py" id="cognition.decision.stage.StagedState.stage">
-<span class="sig-name descname"><span class="pre">stage</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">T</span></span><a class="headerlink" href="#cognition.decision.stage.StagedState.stage" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">stage</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">T</span></span><a class="headerlink" href="#cognition.decision.stage.StagedState.stage" title="Link to this definition">#</a></dt>
 <dd><p>Required field: locus of task-flow state</p>
 </dd></dl>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="cognition.decision.stage.StagedState.transition">
-<span class="sig-name descname"><span class="pre">transition</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="o"><span class="pre">*</span></span><span class="n"><span class="pre">args</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">kwargs</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.decision.stage.StagedState.transition" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">transition</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="o"><span class="pre">*</span></span><span class="n"><span class="pre">args</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">kwargs</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.decision.stage.StagedState.transition" title="Link to this definition">#</a></dt>
 <dd><p>Update stage via enum-named methods;
 each such method must return
 the next stage, with logic dependent
@@ -275,13 +276,13 @@ upon passed arguments.</p>
 
 <dl class="py type">
 <dt class="sig sig-object py" id="cognition.decision.stage.StageSupporter">
-<span class="property"><span class="k"><span class="pre">type</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">cognition.decision.stage.</span></span><span class="sig-name descname"><span class="pre">StageSupporter</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><a class="reference internal" href="../../util/functypes/index.html#cognition.util.functypes.BiFunction" title="cognition.util.functypes.BiFunction"><span class="pre">BiFunction</span></a><span class="p"><span class="pre">[</span></span><span class="pre">S</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><a class="reference internal" href="../core/index.html#cognition.decision.core.IOContainer" title="cognition.decision.core.IOContainer"><span class="pre">IOContainer</span></a><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">Mapping</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">Any</span><span class="p"><span class="pre">]</span></span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#cognition.decision.stage.StageSupporter" title="Link to this definition">¶</a></dt>
+<span class="property"><span class="k"><span class="pre">type</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">cognition.decision.stage.</span></span><span class="sig-name descname"><span class="pre">StageSupporter</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><a class="reference internal" href="../../util/functypes/index.html#cognition.util.functypes.BiFunction" title="cognition.util.functypes.BiFunction"><span class="pre">BiFunction</span></a><span class="p"><span class="pre">[</span></span><span class="pre">S</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><a class="reference internal" href="../core/index.html#cognition.decision.core.IOContainer" title="cognition.decision.core.IOContainer"><span class="pre">IOContainer</span></a><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">Mapping</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">Any</span><span class="p"><span class="pre">]</span></span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#cognition.decision.stage.StageSupporter" title="Link to this definition">#</a></dt>
 <dd><p>Function to optionally provide kwargs based upon interaction with IO</p>
 </dd></dl>
 
 <dl class="py function">
 <dt class="sig sig-object py" id="cognition.decision.stage.staged_operator">
-<span class="sig-prename descclassname"><span class="pre">cognition.decision.stage.</span></span><span class="sig-name descname"><span class="pre">staged_operator</span></span><span class="sig-paren">[</span><em class="sig-param"><span class="n"><span class="pre">SE</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">SS</span></span></em><span class="sig-paren">]</span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">dp</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">stage</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">kwargs</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.decision.stage.staged_operator" title="Link to this definition">¶</a></dt>
+<span class="sig-prename descclassname"><span class="pre">cognition.decision.stage.</span></span><span class="sig-name descname"><span class="pre">staged_operator</span></span><span class="sig-paren">[</span><em class="sig-param"><span class="n"><span class="pre">SE</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">SS</span></span></em><span class="sig-paren">]</span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">dp</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">stage</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">kwargs</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.decision.stage.staged_operator" title="Link to this definition">#</a></dt>
 <dd><p>Given that a decision process is using a staged
 state, convenience decorator to add a full
 operator that applies during a supplied stage</p>
@@ -347,5 +348,5 @@ operator that applies during a supplied stage</p>
       <script src="../../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
       <script src="../../../../_static/clipboard.min.js?v=a7894cd8"></script>
       <script src="../../../../_static/copybutton.js?v=f281be69"></script>
-      <script src="../../../../_static/shibuya.js?v=cac61aee"></script></body>
+      <script src="../../../../_static/shibuya.js?v=50760d75"></script></body>
 </html>

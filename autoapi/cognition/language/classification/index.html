@@ -6,7 +6,7 @@
     function setColorMode(t){let e=document.documentElement;e.setAttribute("data-color-mode",t);let a=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches,s=t;"auto"===t&&(s=a?"dark":"light"),"light"===s?(e.classList.remove("dark"),e.classList.add("light")):(e.classList.remove("light"),e.classList.add("dark"))}
     setColorMode(localStorage._theme||"auto");
   </script><link rel="stylesheet" type="text/css" href="../../../../_static/pygments.css?v=e1a1ceaf" />
-    <link rel="stylesheet" type="text/css" href="../../../../_static/shibuya.css?v=44020203" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/shibuya.css?v=2ceb65ce" />
     <link rel="stylesheet" type="text/css" href="../../../../_static/graphviz.css?v=4ae1632d" />
     <link rel="stylesheet" type="text/css" href="../../../../_static/copybutton.css?v=76b2166b" />
     <link media="print" rel="stylesheet" type="text/css" href="../../../../_static/print.css?v=20ff2c19" />
@@ -20,7 +20,8 @@
   --sy-f-heading: "Inter", var(--sy-f-sys), var(--sy-f-cjk), sans-serif;
 }
 </style>
-    <meta property="og:type" content="website"/><meta property="og:title" content="cognition.language.classification"/>
+    
+  <meta property="og:type" content="website"/><meta property="og:title" content="cognition.language.classification"/>
     <meta name="twitter:card" content="summary"/>
   </head>
 <body><div class="sy-head">
@@ -137,16 +138,20 @@ data-aria-dark="Switch to auto color mode">
 <li><a class="reference internal" href="#module-contents">Module Contents</a><ul>
 <li><a class="reference internal" href="#cognition.language.classification.DEFAULT_SCHEMA_FIELD_NAME"><code class="docutils literal notranslate"><span class="pre">DEFAULT_SCHEMA_FIELD_NAME</span></code></a></li>
 <li><a class="reference internal" href="#cognition.language.classification.EmpiricalConfidence"><code class="docutils literal notranslate"><span class="pre">EmpiricalConfidence</span></code></a><ul>
-<li><a class="reference internal" href="#cognition.language.classification.EmpiricalConfidence.selected"><code class="docutils literal notranslate">selected</span></code></a></li>
-<li><a class="reference internal" href="#cognition.language.classification.EmpiricalConfidence.trials"><code class="docutils literal notranslate">trials</span></code></a></li>
-<li><a class="reference internal" href="#cognition.language.classification.EmpiricalConfidence.__float__"><code class="docutils literal notranslate">__float__()</span></code></a></li>
+<li><a class="reference internal" href="#cognition.language.classification.EmpiricalConfidence.selected"><code class="docutils literal notranslate"><span class="pre">EmpiricalConfidence.selected</span></code></a></li>
+<li><a class="reference internal" href="#cognition.language.classification.EmpiricalConfidence.trials"><code class="docutils literal notranslate"><span class="pre">EmpiricalConfidence.trials</span></code></a></li>
+<li><a class="reference internal" href="#cognition.language.classification.EmpiricalConfidence.__float__"><code class="docutils literal notranslate"><span class="pre">EmpiricalConfidence.__float__()</span></code></a></li>
 </ul>
 </li>
 <li><a class="reference internal" href="#cognition.language.classification.enum_schema"><code class="docutils literal notranslate"><span class="pre">enum_schema()</span></code></a></li>
 <li><a class="reference internal" href="#cognition.language.classification.EnumClassifier"><code class="docutils literal notranslate"><span class="pre">EnumClassifier</span></code></a><ul>
-<li><a class="reference internal" href="#cognition.language.classification.EnumClassifier.prompt"><code class="docutils literal notranslate">prompt()</span></code></a></li>
-<li><a class="reference internal" href="#cognition.language.classification.EnumClassifier.__call__"><code class="docutils literal notranslate">__call__()</span></code></a></li>
-<li><a class="reference internal" href="#cognition.language.classification.EnumClassifier.classify"><code class="docutils literal notranslate">classify()</span></code></a></li>
+<li><a class="reference internal" href="#cognition.language.classification.EnumClassifier.__call__"><code class="docutils literal notranslate"><span class="pre">EnumClassifier.__call__()</span></code></a></li>
+<li><a class="reference internal" href="#cognition.language.classification.EnumClassifier.classify"><code class="docutils literal notranslate"><span class="pre">EnumClassifier.classify()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#cognition.language.classification.AsyncEnumClassifier"><code class="docutils literal notranslate"><span class="pre">AsyncEnumClassifier</span></code></a><ul>
+<li><a class="reference internal" href="#cognition.language.classification.AsyncEnumClassifier.__call__"><code class="docutils literal notranslate"><span class="pre">AsyncEnumClassifier.__call__()</span></code></a></li>
+<li><a class="reference internal" href="#cognition.language.classification.AsyncEnumClassifier.classify"><code class="docutils literal notranslate"><span class="pre">AsyncEnumClassifier.classify()</span></code></a></li>
 </ul>
 </li>
 </ul>
@@ -194,11 +199,11 @@ data-aria-dark="Switch to auto color mode">
       <div class="relative min-w-0 max-w-6xl px-6 pb-6 pt-8 xl:px-12">
   <article class="yue" role="main">
           <section id="module-cognition.language.classification">
-<span id="cognition-language-classification"></span><h1>cognition.language.classification<a class="headerlink" href="#module-cognition.language.classification" title="Link to this heading">¶</a></h1>
+<span id="cognition-language-classification"></span><h1>cognition.language.classification<a class="headerlink" href="#module-cognition.language.classification" title="Link to this heading">#</a></h1>
 <p>Selecting from amongst enumerated values
 based upon natural language input</p>
 <section id="attributes">
-<h2>Attributes<a class="headerlink" href="#attributes" title="Link to this heading">¶</a></h2>
+<h2>Attributes<a class="headerlink" href="#attributes" title="Link to this heading">#</a></h2>
 <div class="table-wrapper autosummary longtable docutils container">
 <table class="autosummary longtable docutils align-default">
 <tbody>
@@ -210,7 +215,7 @@ based upon natural language input</p>
 </div>
 </section>
 <section id="classes">
-<h2>Classes<a class="headerlink" href="#classes" title="Link to this heading">¶</a></h2>
+<h2>Classes<a class="headerlink" href="#classes" title="Link to this heading">#</a></h2>
 <div class="table-wrapper autosummary longtable docutils container">
 <table class="autosummary longtable docutils align-default">
 <tbody>
@@ -220,12 +225,15 @@ based upon natural language input</p>
 <tr class="row-even"><td><p><a class="reference internal" href="#cognition.language.classification.EnumClassifier" title="cognition.language.classification.EnumClassifier"><code class="xref py py-obj docutils literal notranslate"><span class="pre">EnumClassifier</span></code></a></p></td>
 <td><p>Function to classify an utterance (with confidence)</p></td>
 </tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="#cognition.language.classification.AsyncEnumClassifier" title="cognition.language.classification.AsyncEnumClassifier"><code class="xref py py-obj docutils literal notranslate"><span class="pre">AsyncEnumClassifier</span></code></a></p></td>
+<td><p>Function to classify an utterance (with confidence)</p></td>
+</tr>
 </tbody>
 </table>
 </div>
 </section>
 <section id="functions">
-<h2>Functions<a class="headerlink" href="#functions" title="Link to this heading">¶</a></h2>
+<h2>Functions<a class="headerlink" href="#functions" title="Link to this heading">#</a></h2>
 <div class="table-wrapper autosummary longtable docutils container">
 <table class="autosummary longtable docutils align-default">
 <tbody>
@@ -237,33 +245,33 @@ based upon natural language input</p>
 </div>
 </section>
 <section id="module-contents">
-<h2>Module Contents<a class="headerlink" href="#module-contents" title="Link to this heading">¶</a></h2>
+<h2>Module Contents<a class="headerlink" href="#module-contents" title="Link to this heading">#</a></h2>
 <dl class="py data">
 <dt class="sig sig-object py" id="cognition.language.classification.DEFAULT_SCHEMA_FIELD_NAME">
-<span class="sig-prename descclassname"><span class="pre">cognition.language.classification.</span></span><span class="sig-name descname"><span class="pre">DEFAULT_SCHEMA_FIELD_NAME</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'value'</span></span><a class="headerlink" href="#cognition.language.classification.DEFAULT_SCHEMA_FIELD_NAME" title="Link to this definition">¶</a></dt>
+<span class="sig-prename descclassname"><span class="pre">cognition.language.classification.</span></span><span class="sig-name descname"><span class="pre">DEFAULT_SCHEMA_FIELD_NAME</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'value'</span></span><a class="headerlink" href="#cognition.language.classification.DEFAULT_SCHEMA_FIELD_NAME" title="Link to this definition">#</a></dt>
 <dd><p>Default field name for response schema</p>
 </dd></dl>
 
 <dl class="py class">
 <dt class="sig sig-object py" id="cognition.language.classification.EmpiricalConfidence">
-<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">cognition.language.classification.</span></span><span class="sig-name descname"><span class="pre">EmpiricalConfidence</span></span><a class="headerlink" href="#cognition.language.classification.EmpiricalConfidence" title="Link to this definition">¶</a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">cognition.language.classification.</span></span><span class="sig-name descname"><span class="pre">EmpiricalConfidence</span></span><a class="headerlink" href="#cognition.language.classification.EmpiricalConfidence" title="Link to this definition">#</a></dt>
 <dd><p>Fractional confidence from
 a probabilistic process</p>
 <dl class="py attribute">
 <dt class="sig sig-object py" id="cognition.language.classification.EmpiricalConfidence.selected">
-<span class="sig-name descname"><span class="pre">selected</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">int</span></span><a class="headerlink" href="#cognition.language.classification.EmpiricalConfidence.selected" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">selected</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">int</span></span><a class="headerlink" href="#cognition.language.classification.EmpiricalConfidence.selected" title="Link to this definition">#</a></dt>
 <dd><p>Number of positive outcomes</p>
 </dd></dl>
 
 <dl class="py attribute">
 <dt class="sig sig-object py" id="cognition.language.classification.EmpiricalConfidence.trials">
-<span class="sig-name descname"><span class="pre">trials</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">int</span></span><a class="headerlink" href="#cognition.language.classification.EmpiricalConfidence.trials" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">trials</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">int</span></span><a class="headerlink" href="#cognition.language.classification.EmpiricalConfidence.trials" title="Link to this definition">#</a></dt>
 <dd><p>Number of opportunities</p>
 </dd></dl>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="cognition.language.classification.EmpiricalConfidence.__float__">
-<span class="sig-name descname"><span class="pre">__float__</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#cognition.language.classification.EmpiricalConfidence.__float__" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">__float__</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#cognition.language.classification.EmpiricalConfidence.__float__" title="Link to this definition">#</a></dt>
 <dd><dl class="field-list simple">
 <dt class="field-odd">Return type<span class="colon">:</span></dt>
 <dd class="field-odd"><p>float</p>
@@ -275,7 +283,7 @@ a probabilistic process</p>
 
 <dl class="py function">
 <dt class="sig sig-object py" id="cognition.language.classification.enum_schema">
-<span class="sig-prename descclassname"><span class="pre">cognition.language.classification.</span></span><span class="sig-name descname"><span class="pre">enum_schema</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">enum_type</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">field_name</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">DEFAULT_SCHEMA_FIELD_NAME</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.language.classification.enum_schema" title="Link to this definition">¶</a></dt>
+<span class="sig-prename descclassname"><span class="pre">cognition.language.classification.</span></span><span class="sig-name descname"><span class="pre">enum_schema</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">enum_type</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">field_name</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">DEFAULT_SCHEMA_FIELD_NAME</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.language.classification.enum_schema" title="Link to this definition">#</a></dt>
 <dd><p>Produces a validation schema for
 producing an optional value
 from amongst a supplied enumerated type</p>
@@ -297,9 +305,11 @@ from amongst a supplied enumerated type</p>
 
 <dl class="py class">
 <dt class="sig sig-object py" id="cognition.language.classification.EnumClassifier">
-<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">cognition.language.classification.</span></span><span class="sig-name descname"><span class="pre">EnumClassifier</span></span><span class="sig-paren">[</span><em class="sig-param"><span class="n"><span class="pre">T</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">enum.Enum</span></span></em><span class="sig-paren">]</span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">enum_type</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">task_desc</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.language.classification.EnumClassifier" title="Link to this definition">¶</a></dt>
-<dd><p>Function to classify an utterance (with confidence)
-with respect to an enumerated type.</p>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">cognition.language.classification.</span></span><span class="sig-name descname"><span class="pre">EnumClassifier</span></span><span class="sig-paren">[</span><em class="sig-param"><span class="n"><span class="pre">T</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">enum.Enum</span></span></em><span class="sig-paren">]</span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">enum_type</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">task_desc</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.language.classification.EnumClassifier" title="Link to this definition">#</a></dt>
+<dd><p>Bases: <code class="xref py py-obj docutils literal notranslate"><span class="pre">_ClassifierBase</span></code>[<code class="xref py py-obj docutils literal notranslate"><span class="pre">T</span></code>]</p>
+<p>Function to classify an utterance (with confidence)
+with respect to an enumerated type.
+(blocking; see <a class="reference internal" href="#cognition.language.classification.AsyncEnumClassifier" title="cognition.language.classification.AsyncEnumClassifier"><code class="xref py py-class docutils literal notranslate"><span class="pre">AsyncEnumClassifier</span></code></a> for async code)</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
 <dd class="field-odd"><ul class="simple">
@@ -309,25 +319,8 @@ with respect to an enumerated type.</p>
 </dd>
 </dl>
 <dl class="py method">
-<dt class="sig sig-object py" id="cognition.language.classification.EnumClassifier.prompt">
-<span class="sig-name descname"><span class="pre">prompt</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">utterance</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.language.classification.EnumClassifier.prompt" title="Link to this definition">¶</a></dt>
-<dd><p>Produces the prompt for a supplied utterance</p>
-<dl class="field-list simple">
-<dt class="field-odd">Parameters<span class="colon">:</span></dt>
-<dd class="field-odd"><p><strong>utterance</strong> (<em>str</em>) – user input</p>
-</dd>
-<dt class="field-even">Returns<span class="colon">:</span></dt>
-<dd class="field-even"><p>resulting classifier llm prompt</p>
-</dd>
-<dt class="field-odd">Return type<span class="colon">:</span></dt>
-<dd class="field-odd"><p>str</p>
-</dd>
-</dl>
-</dd></dl>
-
-<dl class="py method">
 <dt class="sig sig-object py" id="cognition.language.classification.EnumClassifier.__call__">
-<span class="sig-name descname"><span class="pre">__call__</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">utterance</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">llm</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">num_trials</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">3</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">timeout_secs</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">10</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.language.classification.EnumClassifier.__call__" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">__call__</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">utterance</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">llm</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">num_trials</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">3</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">timeout_secs</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">10</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.language.classification.EnumClassifier.__call__" title="Link to this definition">#</a></dt>
 <dd><p>Classifies the utterance (with confidence)
 based upon a timeout budget.</p>
 <dl class="field-list simple">
@@ -353,8 +346,95 @@ based upon a timeout budget.</p>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="cognition.language.classification.EnumClassifier.classify">
-<span class="property"><span class="k"><span class="pre">classmethod</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">classify</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">utterance</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">enum_type</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">llm</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">task_desc</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">num_trials</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">3</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">timeout_secs</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">10</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.language.classification.EnumClassifier.classify" title="Link to this definition">¶</a></dt>
+<span class="property"><span class="k"><span class="pre">classmethod</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">classify</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">utterance</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">enum_type</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">llm</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">task_desc</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">num_trials</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">3</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">timeout_secs</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">10</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.language.classification.EnumClassifier.classify" title="Link to this definition">#</a></dt>
 <dd><p>One-off instantiation and calling of a classifier</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>utterance</strong> (<em>str</em>) – text to classify</p></li>
+<li><p><strong>enum_type</strong> (<a class="reference internal" href="../../util/misc/index.html#cognition.util.misc.TypedMixin.type" title="cognition.util.misc.TypedMixin.type"><em>type</em></a><em>[</em><em>T</em><em>]</em>) – type representing options</p></li>
+<li><p><strong>llm</strong> (<em>pydantic_ai.models.Model</em>) – textual model to utilize</p></li>
+<li><p><strong>task_desc</strong> (<em>str</em><em> | </em><em>None</em>) – textual description of the task</p></li>
+<li><p><strong>num_trials</strong> (<em>int</em>) – number of classifications to perform &amp; aggregate</p></li>
+<li><p><strong>timeout_secs</strong> (<em>int</em>)</p></li>
+</ul>
+</dd>
+<dt class="field-even">Timeout_secs<span class="colon">:</span></dt>
+<dd class="field-even"><p>time given per LLM call</p>
+</dd>
+<dt class="field-odd">Returns<span class="colon">:</span></dt>
+<dd class="field-odd"><p>most common classification with confidence</p>
+</dd>
+<dt class="field-even">Return type<span class="colon">:</span></dt>
+<dd class="field-even"><p>tuple[T | None, <a class="reference internal" href="#cognition.language.classification.EmpiricalConfidence" title="cognition.language.classification.EmpiricalConfidence">EmpiricalConfidence</a>]</p>
+</dd>
+</dl>
+</dd></dl>
+
+</dd></dl>
+
+<dl class="py class">
+<dt class="sig sig-object py" id="cognition.language.classification.AsyncEnumClassifier">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">cognition.language.classification.</span></span><span class="sig-name descname"><span class="pre">AsyncEnumClassifier</span></span><span class="sig-paren">[</span><em class="sig-param"><span class="n"><span class="pre">T</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">enum.Enum</span></span></em><span class="sig-paren">]</span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">enum_type</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">task_desc</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.language.classification.AsyncEnumClassifier" title="Link to this definition">#</a></dt>
+<dd><p>Bases: <code class="xref py py-obj docutils literal notranslate"><span class="pre">_ClassifierBase</span></code>[<code class="xref py py-obj docutils literal notranslate"><span class="pre">T</span></code>]</p>
+<p>Function to classify an utterance (with confidence)
+with respect to an enumerated type, for async code:
+<code class="docutils literal notranslate"><span class="pre">value,</span> <span class="pre">conf</span> <span class="pre">=</span> <span class="pre">await</span> <span class="pre">AsyncEnumClassifier(Intent,</span> <span class="pre">task)(utterance,</span> <span class="pre">llm)</span></code></p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>enum_type</strong> (<a class="reference internal" href="../../util/misc/index.html#cognition.util.misc.TypedMixin.type" title="cognition.util.misc.TypedMixin.type"><em>type</em></a><em>[</em><em>T</em><em>]</em>) – type representing options</p></li>
+<li><p><strong>task_desc</strong> (<em>str</em><em> | </em><em>None</em>) – textual description of the task</p></li>
+</ul>
+</dd>
+</dl>
+<dl class="py method">
+<dt class="sig sig-object py" id="cognition.language.classification.AsyncEnumClassifier.__call__">
+<span class="property"><span class="k"><span class="pre">async</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">__call__</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">utterance</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">llm</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">num_trials</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">3</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">timeout_secs</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">10</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.language.classification.AsyncEnumClassifier.__call__" title="Link to this definition">#</a></dt>
+<dd><p>Classifies the utterance (with confidence)
+based upon a timeout budget. Trials run one after another.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>utterance</strong> (<em>str</em>) – text to classify</p></li>
+<li><p><strong>llm</strong> (<em>pydantic_ai.models.Model</em>) – textual model to utilize</p></li>
+<li><p><strong>num_trials</strong> (<em>int</em>) – number of classifications to perform &amp; aggregate</p></li>
+<li><p><strong>timeout_secs</strong> (<em>int</em>)</p></li>
+</ul>
+</dd>
+<dt class="field-even">Timeout_secs<span class="colon">:</span></dt>
+<dd class="field-even"><p>time given per LLM call</p>
+</dd>
+<dt class="field-odd">Returns<span class="colon">:</span></dt>
+<dd class="field-odd"><p>most common classification with confidence</p>
+</dd>
+<dt class="field-even">Return type<span class="colon">:</span></dt>
+<dd class="field-even"><p>tuple[T | None, <a class="reference internal" href="#cognition.language.classification.EmpiricalConfidence" title="cognition.language.classification.EmpiricalConfidence">EmpiricalConfidence</a>]</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="cognition.language.classification.AsyncEnumClassifier.classify">
+<span class="property"><span class="k"><span class="pre">classmethod</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">classify</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">utterance</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">enum_type</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">llm</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">task_desc</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">num_trials</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">3</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">timeout_secs</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">10</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.language.classification.AsyncEnumClassifier.classify" title="Link to this definition">#</a></dt>
+<dd><dl class="field-list simple">
+<dt class="field-odd">Async<span class="colon">:</span></dt>
+<dd class="field-odd"><p></p></dd>
+<dt class="field-even">Parameters<span class="colon">:</span></dt>
+<dd class="field-even"><ul class="simple">
+<li><p><strong>utterance</strong> (<em>str</em>)</p></li>
+<li><p><strong>enum_type</strong> (<a class="reference internal" href="../../util/misc/index.html#cognition.util.misc.TypedMixin.type" title="cognition.util.misc.TypedMixin.type"><em>type</em></a><em>[</em><em>T</em><em>]</em>)</p></li>
+<li><p><strong>llm</strong> (<em>pydantic_ai.models.Model</em>)</p></li>
+<li><p><strong>task_desc</strong> (<em>str</em><em> | </em><em>None</em>)</p></li>
+<li><p><strong>num_trials</strong> (<em>int</em>)</p></li>
+<li><p><strong>timeout_secs</strong> (<em>int</em>)</p></li>
+</ul>
+</dd>
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>tuple[T | None, <a class="reference internal" href="#cognition.language.classification.EmpiricalConfidence" title="cognition.language.classification.EmpiricalConfidence">EmpiricalConfidence</a>]</p>
+</dd>
+</dl>
+<p>One-off instantiation and calling of a classifier</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
 <dd class="field-odd"><ul class="simple">
@@ -428,5 +508,5 @@ based upon a timeout budget.</p>
       <script src="../../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
       <script src="../../../../_static/clipboard.min.js?v=a7894cd8"></script>
       <script src="../../../../_static/copybutton.js?v=f281be69"></script>
-      <script src="../../../../_static/shibuya.js?v=cac61aee"></script></body>
+      <script src="../../../../_static/shibuya.js?v=50760d75"></script></body>
 </html>

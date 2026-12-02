@@ -6,7 +6,7 @@
     function setColorMode(t){let e=document.documentElement;e.setAttribute("data-color-mode",t);let a=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches,s=t;"auto"===t&&(s=a?"dark":"light"),"light"===s?(e.classList.remove("dark"),e.classList.add("light")):(e.classList.remove("light"),e.classList.add("dark"))}
     setColorMode(localStorage._theme||"auto");
   </script><link rel="stylesheet" type="text/css" href="../../../../_static/pygments.css?v=e1a1ceaf" />
-    <link rel="stylesheet" type="text/css" href="../../../../_static/shibuya.css?v=44020203" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/shibuya.css?v=2ceb65ce" />
     <link rel="stylesheet" type="text/css" href="../../../../_static/graphviz.css?v=4ae1632d" />
     <link rel="stylesheet" type="text/css" href="../../../../_static/copybutton.css?v=76b2166b" />
     <link media="print" rel="stylesheet" type="text/css" href="../../../../_static/print.css?v=20ff2c19" />
@@ -20,7 +20,8 @@
   --sy-f-heading: "Inter", var(--sy-f-sys), var(--sy-f-cjk), sans-serif;
 }
 </style>
-    <meta property="og:type" content="website"/><meta property="og:title" content="cognition.decision.state"/>
+    
+  <meta property="og:type" content="website"/><meta property="og:title" content="cognition.decision.state"/>
     <meta name="twitter:card" content="summary"/>
   </head>
 <body><div class="sy-head">
@@ -134,21 +135,21 @@ data-aria-dark="Switch to auto color mode">
 <li><a class="reference internal" href="#classes">Classes</a></li>
 <li><a class="reference internal" href="#module-contents">Module Contents</a><ul>
 <li><a class="reference internal" href="#cognition.decision.state.SelfReinitState"><code class="docutils literal notranslate"><span class="pre">SelfReinitState</span></code></a><ul>
-<li><a class="reference internal" href="#cognition.decision.state.SelfReinitState._reinit"><code class="docutils literal notranslate">_reinit()</span></code></a></li>
-<li><a class="reference internal" href="#cognition.decision.state.SelfReinitState.__call__"><code class="docutils literal notranslate">__call__()</span></code></a></li>
+<li><a class="reference internal" href="#cognition.decision.state.SelfReinitState._reinit"><code class="docutils literal notranslate"><span class="pre">SelfReinitState._reinit()</span></code></a></li>
+<li><a class="reference internal" href="#cognition.decision.state.SelfReinitState.__call__"><code class="docutils literal notranslate"><span class="pre">SelfReinitState.__call__()</span></code></a></li>
 </ul>
 </li>
 <li><a class="reference internal" href="#cognition.decision.state.SelfElaborationState"><code class="docutils literal notranslate"><span class="pre">SelfElaborationState</span></code></a><ul>
-<li><a class="reference internal" href="#cognition.decision.state.SelfElaborationState.ELABORATOR_NAME"><code class="docutils literal notranslate">ELABORATOR_NAME</span></code></a></li>
-<li><a class="reference internal" href="#cognition.decision.state.SelfElaborationState.elaborator"><code class="docutils literal notranslate">elaborator</span></code></a></li>
-<li><a class="reference internal" href="#cognition.decision.state.SelfElaborationState._elaborate"><code class="docutils literal notranslate">_elaborate()</span></code></a></li>
+<li><a class="reference internal" href="#cognition.decision.state.SelfElaborationState.ELABORATOR_NAME"><code class="docutils literal notranslate"><span class="pre">SelfElaborationState.ELABORATOR_NAME</span></code></a></li>
+<li><a class="reference internal" href="#cognition.decision.state.SelfElaborationState.elaborator"><code class="docutils literal notranslate"><span class="pre">SelfElaborationState.elaborator</span></code></a></li>
+<li><a class="reference internal" href="#cognition.decision.state.SelfElaborationState._elaborate"><code class="docutils literal notranslate"><span class="pre">SelfElaborationState._elaborate()</span></code></a></li>
 </ul>
 </li>
 <li><a class="reference internal" href="#cognition.decision.state.PTEState"><code class="docutils literal notranslate"><span class="pre">PTEState</span></code></a><ul>
-<li><a class="reference internal" href="#cognition.decision.state.PTEState.p"><code class="docutils literal notranslate">p</span></code></a></li>
-<li><a class="reference internal" href="#cognition.decision.state.PTEState.t"><code class="docutils literal notranslate">t</span></code></a></li>
-<li><a class="reference internal" href="#cognition.decision.state.PTEState.e"><code class="docutils literal notranslate">e</span></code></a></li>
-<li><a class="reference internal" href="#cognition.decision.state.PTEState.__str__"><code class="docutils literal notranslate">__str__()</span></code></a></li>
+<li><a class="reference internal" href="#cognition.decision.state.PTEState.p"><code class="docutils literal notranslate"><span class="pre">PTEState.p</span></code></a></li>
+<li><a class="reference internal" href="#cognition.decision.state.PTEState.t"><code class="docutils literal notranslate"><span class="pre">PTEState.t</span></code></a></li>
+<li><a class="reference internal" href="#cognition.decision.state.PTEState.e"><code class="docutils literal notranslate"><span class="pre">PTEState.e</span></code></a></li>
+<li><a class="reference internal" href="#cognition.decision.state.PTEState.__str__"><code class="docutils literal notranslate"><span class="pre">PTEState.__str__()</span></code></a></li>
 </ul>
 </li>
 <li><a class="reference internal" href="#cognition.decision.state.PEState"><code class="docutils literal notranslate"><span class="pre">PEState</span></code></a></li>
@@ -197,10 +198,10 @@ data-aria-dark="Switch to auto color mode">
       <div class="relative min-w-0 max-w-6xl px-6 pb-6 pt-8 xl:px-12">
   <article class="yue" role="main">
           <section id="module-cognition.decision.state">
-<span id="cognition-decision-state"></span><h1>cognition.decision.state<a class="headerlink" href="#module-cognition.decision.state" title="Link to this heading">¶</a></h1>
+<span id="cognition-decision-state"></span><h1>cognition.decision.state<a class="headerlink" href="#module-cognition.decision.state" title="Link to this heading">#</a></h1>
 <p>Re-usable state components</p>
 <section id="classes">
-<h2>Classes<a class="headerlink" href="#classes" title="Link to this heading">¶</a></h2>
+<h2>Classes<a class="headerlink" href="#classes" title="Link to this heading">#</a></h2>
 <div class="table-wrapper autosummary longtable docutils container">
 <table class="autosummary longtable docutils align-default">
 <tbody>
@@ -221,17 +222,17 @@ data-aria-dark="Switch to auto color mode">
 </div>
 </section>
 <section id="module-contents">
-<h2>Module Contents<a class="headerlink" href="#module-contents" title="Link to this heading">¶</a></h2>
+<h2>Module Contents<a class="headerlink" href="#module-contents" title="Link to this heading">#</a></h2>
 <dl class="py class">
 <dt class="sig sig-object py" id="cognition.decision.state.SelfReinitState">
-<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">cognition.decision.state.</span></span><span class="sig-name descname"><span class="pre">SelfReinitState</span></span><a class="headerlink" href="#cognition.decision.state.SelfReinitState" title="Link to this definition">¶</a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">cognition.decision.state.</span></span><span class="sig-name descname"><span class="pre">SelfReinitState</span></span><a class="headerlink" href="#cognition.decision.state.SelfReinitState" title="Link to this definition">#</a></dt>
 <dd><p>State that internally handles reinitialization.</p>
 <p>Supply a subclass instance to a decision process
 as a <code class="docutils literal notranslate"><span class="pre">state_initializer</span></code> and the result will be
 internal control about dp reinit.</p>
 <dl class="py method">
 <dt class="sig sig-object py" id="cognition.decision.state.SelfReinitState._reinit">
-<span class="sig-name descname"><span class="pre">_reinit</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#cognition.decision.state.SelfReinitState._reinit" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">_reinit</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#cognition.decision.state.SelfReinitState._reinit" title="Link to this definition">#</a></dt>
 <dd><p>Override to implement custom reinit logic</p>
 <dl class="field-list simple">
 <dt class="field-odd">Return type<span class="colon">:</span></dt>
@@ -242,7 +243,7 @@ internal control about dp reinit.</p>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="cognition.decision.state.SelfReinitState.__call__">
-<span class="sig-name descname"><span class="pre">__call__</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#cognition.decision.state.SelfReinitState.__call__" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">__call__</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#cognition.decision.state.SelfReinitState.__call__" title="Link to this definition">#</a></dt>
 <dd><dl class="field-list simple">
 <dt class="field-odd">Return type<span class="colon">:</span></dt>
 <dd class="field-odd"><p>Self</p>
@@ -254,7 +255,7 @@ internal control about dp reinit.</p>
 
 <dl class="py class">
 <dt class="sig sig-object py" id="cognition.decision.state.SelfElaborationState">
-<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">cognition.decision.state.</span></span><span class="sig-name descname"><span class="pre">SelfElaborationState</span></span><a class="headerlink" href="#cognition.decision.state.SelfElaborationState" title="Link to this definition">¶</a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">cognition.decision.state.</span></span><span class="sig-name descname"><span class="pre">SelfElaborationState</span></span><a class="headerlink" href="#cognition.decision.state.SelfElaborationState" title="Link to this definition">#</a></dt>
 <dd><p>Bases: <a class="reference internal" href="#cognition.decision.state.SelfReinitState" title="cognition.decision.state.SelfReinitState"><code class="xref py py-obj docutils literal notranslate"><span class="pre">SelfReinitState</span></code></a></p>
 <p>State that self-serves elaboration.</p>
 <p>A decision process that uses an instance’s
@@ -265,13 +266,13 @@ via a protected property (that can then be
 exposed via state-designer preference).</p>
 <dl class="py attribute">
 <dt class="sig sig-object py" id="cognition.decision.state.SelfElaborationState.ELABORATOR_NAME">
-<span class="sig-name descname"><span class="pre">ELABORATOR_NAME</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'self_elab'</span></span><a class="headerlink" href="#cognition.decision.state.SelfElaborationState.ELABORATOR_NAME" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">ELABORATOR_NAME</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'self_elab'</span></span><a class="headerlink" href="#cognition.decision.state.SelfElaborationState.ELABORATOR_NAME" title="Link to this definition">#</a></dt>
 <dd><p>Name of the resulting elaborator</p>
 </dd></dl>
 
 <dl class="py property">
 <dt class="sig sig-object py" id="cognition.decision.state.SelfElaborationState.elaborator">
-<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">elaborator</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference internal" href="../core/index.html#cognition.decision.core.Elaborator" title="cognition.decision.core.Elaborator"><span class="pre">cognition.decision.core.Elaborator</span></a><span class="p"><span class="pre">[</span></span><span class="pre">Self</span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#cognition.decision.state.SelfElaborationState.elaborator" title="Link to this definition">¶</a></dt>
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">elaborator</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference internal" href="../core/index.html#cognition.decision.core.Elaborator" title="cognition.decision.core.Elaborator"><span class="pre">cognition.decision.core.Elaborator</span></a><span class="p"><span class="pre">[</span></span><span class="pre">Self</span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#cognition.decision.state.SelfElaborationState.elaborator" title="Link to this definition">#</a></dt>
 <dd><dl class="field-list simple">
 <dt class="field-odd">Returns<span class="colon">:</span></dt>
 <dd class="field-odd"><p>fixed elaborator for this instance</p>
@@ -284,7 +285,7 @@ exposed via state-designer preference).</p>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="cognition.decision.state.SelfElaborationState._elaborate">
-<span class="sig-name descname"><span class="pre">_elaborate</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">io</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.decision.state.SelfElaborationState._elaborate" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">_elaborate</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">io</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.decision.state.SelfElaborationState._elaborate" title="Link to this definition">#</a></dt>
 <dd><p>Override to implement custom elaboration logic</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -303,7 +304,7 @@ exposed via state-designer preference).</p>
 
 <dl class="py class">
 <dt class="sig sig-object py" id="cognition.decision.state.PTEState">
-<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">cognition.decision.state.</span></span><span class="sig-name descname"><span class="pre">PTEState</span></span><span class="sig-paren">[</span><em class="sig-param"><span class="n"><span class="pre">P</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">T</span></span></em><span class="sig-paren">]</span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">p_init_value</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">t_init</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.decision.state.PTEState" title="Link to this definition">¶</a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">cognition.decision.state.</span></span><span class="sig-name descname"><span class="pre">PTEState</span></span><span class="sig-paren">[</span><em class="sig-param"><span class="n"><span class="pre">P</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">T</span></span></em><span class="sig-paren">]</span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">p_init_value</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">t_init</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.decision.state.PTEState" title="Link to this definition">#</a></dt>
 <dd><p>Bases: <a class="reference internal" href="#cognition.decision.state.SelfElaborationState" title="cognition.decision.state.SelfElaborationState"><code class="xref py py-obj docutils literal notranslate"><span class="pre">SelfElaborationState</span></code></a></p>
 <p>Container for state that…</p>
 <ul class="simple">
@@ -322,7 +323,7 @@ via a custom implementation of <cite>_elaborate</cite></p></li>
 </dl>
 <dl class="py property">
 <dt class="sig sig-object py" id="cognition.decision.state.PTEState.p">
-<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">p</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">P</span></span><a class="headerlink" href="#cognition.decision.state.PTEState.p" title="Link to this definition">¶</a></dt>
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">p</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">P</span></span><a class="headerlink" href="#cognition.decision.state.PTEState.p" title="Link to this definition">#</a></dt>
 <dd><dl class="field-list simple">
 <dt class="field-odd">Returns<span class="colon">:</span></dt>
 <dd class="field-odd"><p>persistent state</p>
@@ -335,7 +336,7 @@ via a custom implementation of <cite>_elaborate</cite></p></li>
 
 <dl class="py property">
 <dt class="sig sig-object py" id="cognition.decision.state.PTEState.t">
-<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">t</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">T</span></span><a class="headerlink" href="#cognition.decision.state.PTEState.t" title="Link to this definition">¶</a></dt>
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">t</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">T</span></span><a class="headerlink" href="#cognition.decision.state.PTEState.t" title="Link to this definition">#</a></dt>
 <dd><dl class="field-list simple">
 <dt class="field-odd">Returns<span class="colon">:</span></dt>
 <dd class="field-odd"><p>transient state</p>
@@ -348,7 +349,7 @@ via a custom implementation of <cite>_elaborate</cite></p></li>
 
 <dl class="py property">
 <dt class="sig sig-object py" id="cognition.decision.state.PTEState.e">
-<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">e</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference internal" href="../../util/misc/index.html#cognition.util.misc.AttrReferral" title="cognition.util.misc.AttrReferral"><span class="pre">cognition.util.misc.AttrReferral</span></a></span><a class="headerlink" href="#cognition.decision.state.PTEState.e" title="Link to this definition">¶</a></dt>
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">e</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference internal" href="../../util/misc/index.html#cognition.util.misc.AttrReferral" title="cognition.util.misc.AttrReferral"><span class="pre">cognition.util.misc.AttrReferral</span></a></span><a class="headerlink" href="#cognition.decision.state.PTEState.e" title="Link to this definition">#</a></dt>
 <dd><dl class="field-list simple">
 <dt class="field-odd">Returns<span class="colon">:</span></dt>
 <dd class="field-odd"><p>elaborated state</p>
@@ -361,7 +362,7 @@ via a custom implementation of <cite>_elaborate</cite></p></li>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="cognition.decision.state.PTEState.__str__">
-<span class="sig-name descname"><span class="pre">__str__</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#cognition.decision.state.PTEState.__str__" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">__str__</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#cognition.decision.state.PTEState.__str__" title="Link to this definition">#</a></dt>
 <dd><dl class="field-list simple">
 <dt class="field-odd">Return type<span class="colon">:</span></dt>
 <dd class="field-odd"><p>str</p>
@@ -373,7 +374,7 @@ via a custom implementation of <cite>_elaborate</cite></p></li>
 
 <dl class="py class">
 <dt class="sig sig-object py" id="cognition.decision.state.PEState">
-<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">cognition.decision.state.</span></span><span class="sig-name descname"><span class="pre">PEState</span></span><span class="sig-paren">[</span><em class="sig-param"><span class="n"><span class="pre">P</span></span></em><span class="sig-paren">]</span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">p_init_value</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.decision.state.PEState" title="Link to this definition">¶</a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">cognition.decision.state.</span></span><span class="sig-name descname"><span class="pre">PEState</span></span><span class="sig-paren">[</span><em class="sig-param"><span class="n"><span class="pre">P</span></span></em><span class="sig-paren">]</span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">p_init_value</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.decision.state.PEState" title="Link to this definition">#</a></dt>
 <dd><p>Bases: <a class="reference internal" href="#cognition.decision.state.PTEState" title="cognition.decision.state.PTEState"><code class="xref py py-obj docutils literal notranslate"><span class="pre">PTEState</span></code></a>[<code class="xref py py-obj docutils literal notranslate"><span class="pre">P</span></code>, <code class="xref py py-obj docutils literal notranslate"><span class="pre">None</span></code>]</p>
 <p>Convenience special case of <a class="reference internal" href="#cognition.decision.state.PTEState" title="cognition.decision.state.PTEState"><code class="xref py py-class docutils literal notranslate"><span class="pre">PTEState</span></code></a>
 whose transient state is <code class="docutils literal notranslate"><span class="pre">None</span></code></p>
@@ -432,5 +433,5 @@ whose transient state is <code class="docutils literal notranslate"><span class=
       <script src="../../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
       <script src="../../../../_static/clipboard.min.js?v=a7894cd8"></script>
       <script src="../../../../_static/copybutton.js?v=f281be69"></script>
-      <script src="../../../../_static/shibuya.js?v=cac61aee"></script></body>
+      <script src="../../../../_static/shibuya.js?v=50760d75"></script></body>
 </html>

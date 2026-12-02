@@ -6,7 +6,7 @@
     function setColorMode(t){let e=document.documentElement;e.setAttribute("data-color-mode",t);let a=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches,s=t;"auto"===t&&(s=a?"dark":"light"),"light"===s?(e.classList.remove("dark"),e.classList.add("light")):(e.classList.remove("light"),e.classList.add("dark"))}
     setColorMode(localStorage._theme||"auto");
   </script><link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=e1a1ceaf" />
-    <link rel="stylesheet" type="text/css" href="../_static/shibuya.css?v=44020203" />
+    <link rel="stylesheet" type="text/css" href="../_static/shibuya.css?v=2ceb65ce" />
     <link rel="stylesheet" type="text/css" href="../_static/graphviz.css?v=4ae1632d" />
     <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
     <link media="print" rel="stylesheet" type="text/css" href="../_static/print.css?v=20ff2c19" />
@@ -20,7 +20,8 @@
   --sy-f-heading: "Inter", var(--sy-f-sys), var(--sy-f-cjk), sans-serif;
 }
 </style>
-    <meta property="og:type" content="website"/><meta property="og:title" content="Cognitive Agent (Cogent)"/>
+    
+  <meta property="og:type" content="website"/><meta property="og:title" content="Cognitive Agent (Cogent)"/>
     <meta name="twitter:card" content="summary"/>
   </head>
 <body><div class="sy-head">
@@ -170,7 +171,7 @@ data-aria-dark="Switch to auto color mode">
       <div class="relative min-w-0 max-w-6xl px-6 pb-6 pt-8 xl:px-12">
   <article class="yue" role="main">
           <section class="tex2jax_ignore mathjax_ignore" id="cognitive-agent-cogent">
-<h1>Cognitive Agent (Cogent)<a class="headerlink" href="#cognitive-agent-cogent" title="Link to this heading">¶</a></h1>
+<h1>Cognitive Agent (Cogent)<a class="headerlink" href="#cognitive-agent-cogent" title="Link to this heading">#</a></h1>
 <p>A <code class="docutils literal notranslate"><span class="pre">Cogent</span></code> (short for <strong>Cog</strong>nitive Ag<strong>ent</strong>) is an integrated runtime framework designed to drive autonomous decision-making by coupling <a class="reference external" href="https://en.wikipedia.org/wiki/Neuro-symbolic_AI">neurosymbolic</a> foundation with environment interaction. At its core, a <code class="docutils literal notranslate"><span class="pre">Cogent</span></code> continuously executes a three-phase loop:</p>
 <ul class="simple">
 <li><p><strong>Perceive:</strong> Gathers real-time telemetry from the environment through <strong>Sensors</strong>.</p></li>
@@ -183,7 +184,7 @@ data-aria-dark="Switch to auto color mode">
 <p><code class="docutils literal notranslate"><span class="pre">cognition</span></code>’s <code class="docutils literal notranslate"><span class="pre">Cogent</span></code> uses a neurosymbolic foundation to drive agent behavior. Rather than blacklisting bad behavior post-hoc, <code class="docutils literal notranslate"><span class="pre">Cogent</span></code> enables developers to whitelist valid actions, guaranteeing that agent decision-making stays within a defined governance envelope.</p>
 </div>
 <section id="neurosymbolic-operation">
-<h2>Neurosymbolic Operation<a class="headerlink" href="#neurosymbolic-operation" title="Link to this heading">¶</a></h2>
+<h2>Neurosymbolic Operation<a class="headerlink" href="#neurosymbolic-operation" title="Link to this heading">#</a></h2>
 <p>Rather than relying exclusively on Large Language Models (LLMs) to handle all reasoning and decision making steps, a <code class="docutils literal notranslate"><span class="pre">Cogent</span></code> relies on a heterogenous reasoning foundation implementing both neural and symbolic AI:</p>
 <ul class="simple">
 <li><p><strong>Natural Language Understanding &amp; Generation:</strong> Handled via <a class="reference internal" href="language.html"><span class="std std-doc">Language Models</span></a>.</p></li>
@@ -193,7 +194,7 @@ data-aria-dark="Switch to auto color mode">
 <p>As the <code class="docutils literal notranslate"><span class="pre">cognition</span></code> library grows it will be extended to include algorithms for <a class="reference external" href="https://pgmpy.org/index.html">causal reasoning</a>, <a class="reference external" href="https://github.com/lab-v2/pyreason">temporal logics</a>, <a class="reference external" href="https://gitlab.com/wmgp9/nyx">spatio-temporal planning</a>, diagnosis and remediation, numerical optimization etc.; all centered out processing structured information repesented via a knowledge graph.</p>
 </section>
 <section id="scientific-principles">
-<h2>Scientific Principles<a class="headerlink" href="#scientific-principles" title="Link to this heading">¶</a></h2>
+<h2>Scientific Principles<a class="headerlink" href="#scientific-principles" title="Link to this heading">#</a></h2>
 <p>The <code class="docutils literal notranslate"><span class="pre">cogent</span></code> component is grounded in classical Intelligent Agent theory, combining probabilistic reasoning with deterministic execution guarantees. Built upon the PEAS (Performance, Environment, Actuators, Sensors) paradigm, it establishes a formal boundary that decouples perception and action interfaces from the internal cognitive decision loop. To achieve adaptive yet reliable agent behavior, <code class="docutils literal notranslate"><span class="pre">cogent</span></code> employs a neurosymbolic foundation that integrates the generative, open-ended capabilities of Large Language Models with formal logic engines, graph algorithms, and automated planners. This hybrid foundation enables flexible language understanding &amp; generation while ensuring system actions remain provably bounded within explicit domain constraints.</p>
 <p>The <code class="docutils literal notranslate"><span class="pre">cogent</span></code> component and the broader <code class="docutils literal notranslate"><span class="pre">cognition</span></code> library represent a modern instantiation of the <a class="reference external" href="https://en.wikipedia.org/wiki/Cognitive_architecture">cognitive architecture</a> movement, particularly <a class="reference external" href="https://soar.eecs.umich.edu/">Soar</a> for the era of foundation models. Where early symbolic architectures struggled with brittle perception and knowledge-acquisition bottlenecks, modern Large Language Models offer unprecedented semantic flexibility but lack structural statefulness, deliberate goal regulation, and bounded execution loops. <code class="docutils literal notranslate"><span class="pre">cognition</span></code> bridges this historical divide by embedding statistical models within a structured cognitive loop.
 It brings insights from powerful machine learning &amp; reasoning agent architectures such as PRODIGY to the modern agentic AI stack.</p>
@@ -209,7 +210,7 @@ It brings insights from powerful machine learning &amp; reasoning agent architec
 </div>
 </section>
 <section id="why-use-a-cogent">
-<h2>Why Use a Cogent?<a class="headerlink" href="#why-use-a-cogent" title="Link to this heading">¶</a></h2>
+<h2>Why Use a Cogent?<a class="headerlink" href="#why-use-a-cogent" title="Link to this heading">#</a></h2>
 <p><code class="docutils literal notranslate"><span class="pre">Cogent</span></code> provides an integrated runtime to leverage a broad suite of AI algorithms beyond language models for predictable, verifiable, and autonomous decision-making.</p>
 <ul class="simple">
 <li><p><strong>Heterogenous Reasoning Capabilities:</strong></p>
@@ -222,7 +223,7 @@ It brings insights from powerful machine learning &amp; reasoning agent architec
 </ul>
 </section>
 <section id="implementation-details">
-<h2>Implementation Details<a class="headerlink" href="#implementation-details" title="Link to this heading">¶</a></h2>
+<h2>Implementation Details<a class="headerlink" href="#implementation-details" title="Link to this heading">#</a></h2>
 <p>A <code class="docutils literal notranslate"><span class="pre">Cogent</span></code> implements its Perceive-Decide-Act loop by integrating three core components:</p>
 <ul class="simple">
 <li><p>A supplied <code class="docutils literal notranslate"><span class="pre">DecisionProcess</span></code> (orchestrator)</p></li>
@@ -302,5 +303,5 @@ It brings insights from powerful machine learning &amp; reasoning agent architec
       <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
       <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
       <script src="../_static/copybutton.js?v=f281be69"></script>
-      <script src="../_static/shibuya.js?v=cac61aee"></script></body>
+      <script src="../_static/shibuya.js?v=50760d75"></script></body>
 </html>

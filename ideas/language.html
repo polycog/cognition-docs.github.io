@@ -6,7 +6,7 @@
     function setColorMode(t){let e=document.documentElement;e.setAttribute("data-color-mode",t);let a=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches,s=t;"auto"===t&&(s=a?"dark":"light"),"light"===s?(e.classList.remove("dark"),e.classList.add("light")):(e.classList.remove("light"),e.classList.add("dark"))}
     setColorMode(localStorage._theme||"auto");
   </script><link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=e1a1ceaf" />
-    <link rel="stylesheet" type="text/css" href="../_static/shibuya.css?v=44020203" />
+    <link rel="stylesheet" type="text/css" href="../_static/shibuya.css?v=2ceb65ce" />
     <link rel="stylesheet" type="text/css" href="../_static/graphviz.css?v=4ae1632d" />
     <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
     <link media="print" rel="stylesheet" type="text/css" href="../_static/print.css?v=20ff2c19" />
@@ -20,7 +20,8 @@
   --sy-f-heading: "Inter", var(--sy-f-sys), var(--sy-f-cjk), sans-serif;
 }
 </style>
-    <meta property="og:type" content="website"/><meta property="og:title" content="Language"/>
+    
+  <meta property="og:type" content="website"/><meta property="og:title" content="Language"/>
     <meta name="twitter:card" content="summary"/>
   </head>
 <body><div class="sy-head">
@@ -169,7 +170,7 @@ data-aria-dark="Switch to auto color mode">
       <div class="relative min-w-0 max-w-6xl px-6 pb-6 pt-8 xl:px-12">
   <article class="yue" role="main">
           <section class="tex2jax_ignore mathjax_ignore" id="language">
-<h1>Language<a class="headerlink" href="#language" title="Link to this heading">¶</a></h1>
+<h1>Language<a class="headerlink" href="#language" title="Link to this heading">#</a></h1>
 <p>Modern LLM inference engines provide native <strong>structured output</strong> primitives such as JSON mode that forces models into generating schema-compliant JSON payloads – <code class="docutils literal notranslate"><span class="pre">cognition</span></code> builds upon these mechanisms into a dedicated agent design pattern:</p>
 <ul class="simple">
 <li><p><strong>From Raw Schemas to Domain Contracts:</strong> <code class="docutils literal notranslate"><span class="pre">cognition</span></code> leverages Pydantic and type reflection to map raw language directly to strongly typed Python domain objects that are immediately ready for downstream agentic decision-making and reasoning.</p></li>
@@ -182,7 +183,7 @@ data-aria-dark="Switch to auto color mode">
 <p><code class="docutils literal notranslate"><span class="pre">cognition</span></code> builds upon the structured output mechanisms, but restricts LLMs strictly to <em>transduction</em> (mapping between natural language and typed domain contracts) without granting the LLM authority to execute tool calls or direct system flow.</p>
 </div>
 <section id="what-are-the-scientific-principles">
-<h2>What are the scientific principles?<a class="headerlink" href="#what-are-the-scientific-principles" title="Link to this heading">¶</a></h2>
+<h2>What are the scientific principles?<a class="headerlink" href="#what-are-the-scientific-principles" title="Link to this heading">#</a></h2>
 <p>LLM-based semantic transduction relies fundamentally on the Distributional Hypothesis, which posits that linguistic elements with shared contextual distributions inhabit adjacent regions within a high-dimensional continuous vector space <span class="math notranslate nohighlight">\({R}^d\)</span>. Through multi-head self-attention mechanisms, large language models project both high-variance natural prose (e.g., <em>“cancel my plan immediately”</em>) and rigid, typed domain contracts (e.g., <code class="docutils literal notranslate"><span class="pre">{&quot;action&quot;:</span> <span class="pre">&quot;TERMINATE&quot;}</span></code>) onto aligned continuous manifolds within this shared space. By establishing a topological isomorphism between human language and structured schema primitives, the model abstracts away superficial syntactic differences, enabling reliable, invariant bidirectional translation based on contextual meaning.</p>
 <div class="admonition seealso">
 <p class="admonition-title">See also</p>
@@ -200,7 +201,7 @@ A technical deep-dive into the state machines, logit-masking, and token-level co
 </div>
 </section>
 <section id="why-use-the-language-module">
-<h2>Why use the <code class="docutils literal notranslate"><span class="pre">language</span></code> module?<a class="headerlink" href="#why-use-the-language-module" title="Link to this heading">¶</a></h2>
+<h2>Why use the <code class="docutils literal notranslate"><span class="pre">language</span></code> module?<a class="headerlink" href="#why-use-the-language-module" title="Link to this heading">#</a></h2>
 <p>Building reliable AI systems requires separating flexible semantic understanding from core decision-making and reasoning. The <code class="docutils literal notranslate"><span class="pre">language</span></code> module serves as an isolating boundary, enabling agent designers to harness the natural language comprehension of LLMs without surrendering system control flow to non-deterministic execution loops.</p>
 <ul class="simple">
 <li><p><strong>Guaranteed Execution Determinism:</strong> Restricts the LLM strictly to intent translation, ensuring all downstream state transitions and business rules are evaluated by predictable application code.</p></li>
@@ -211,7 +212,7 @@ A technical deep-dive into the state machines, logit-masking, and token-level co
 </ul>
 </section>
 <section id="implementation-details">
-<h2>Implementation Details<a class="headerlink" href="#implementation-details" title="Link to this heading">¶</a></h2>
+<h2>Implementation Details<a class="headerlink" href="#implementation-details" title="Link to this heading">#</a></h2>
 <p><code class="docutils literal notranslate"><span class="pre">cognition</span></code> provides multiple utilities to integrate language processing &amp; generation within cogent decision-making.
 To support access to multiple providers, and integrate with knowledge-driven data modeling, this functionality is built on <a class="reference external" href="https://pydantic.dev/docs/ai/">Pydantic AI</a>.</p>
 <div class="admonition tip">
@@ -289,7 +290,7 @@ To support access to multiple providers, and integrate with knowledge-driven dat
       <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
       <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
       <script src="../_static/copybutton.js?v=f281be69"></script>
-      <script src="../_static/shibuya.js?v=cac61aee"></script>
+      <script src="../_static/shibuya.js?v=50760d75"></script>
       <script>window.MathJax = {"options": {"processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
       <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script></body>
 </html>

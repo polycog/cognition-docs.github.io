@@ -6,7 +6,7 @@
     function setColorMode(t){let e=document.documentElement;e.setAttribute("data-color-mode",t);let a=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches,s=t;"auto"===t&&(s=a?"dark":"light"),"light"===s?(e.classList.remove("dark"),e.classList.add("light")):(e.classList.remove("light"),e.classList.add("dark"))}
     setColorMode(localStorage._theme||"auto");
   </script><link rel="stylesheet" type="text/css" href="../../../../_static/pygments.css?v=e1a1ceaf" />
-    <link rel="stylesheet" type="text/css" href="../../../../_static/shibuya.css?v=44020203" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/shibuya.css?v=2ceb65ce" />
     <link rel="stylesheet" type="text/css" href="../../../../_static/graphviz.css?v=4ae1632d" />
     <link rel="stylesheet" type="text/css" href="../../../../_static/copybutton.css?v=76b2166b" />
     <link media="print" rel="stylesheet" type="text/css" href="../../../../_static/print.css?v=20ff2c19" />
@@ -20,7 +20,8 @@
   --sy-f-heading: "Inter", var(--sy-f-sys), var(--sy-f-cjk), sans-serif;
 }
 </style>
-    <meta property="og:type" content="website"/><meta property="og:title" content="cognition.cogent.cogent"/>
+    
+  <meta property="og:type" content="website"/><meta property="og:title" content="cognition.cogent.cogent"/>
     <meta name="twitter:card" content="summary"/>
   </head>
 <body><div class="sy-head">
@@ -137,22 +138,22 @@ data-aria-dark="Switch to auto color mode">
 <li><a class="reference internal" href="#cognition.cogent.cogent.self_sensor"><code class="docutils literal notranslate"><span class="pre">self_sensor()</span></code></a></li>
 <li><a class="reference internal" href="#cognition.cogent.cogent.self_actuator"><code class="docutils literal notranslate"><span class="pre">self_actuator()</span></code></a></li>
 <li><a class="reference internal" href="#cognition.cogent.cogent.Cogent"><code class="docutils literal notranslate"><span class="pre">Cogent</span></code></a><ul>
-<li><a class="reference internal" href="#cognition.cogent.cogent.Cogent.DEFAULT_NAME"><code class="docutils literal notranslate">DEFAULT_NAME</span></code></a></li>
-<li><a class="reference internal" href="#cognition.cogent.cogent.Cogent.__init_subclass__"><code class="docutils literal notranslate">__init_subclass__()</span></code></a></li>
-<li><a class="reference internal" href="#cognition.cogent.cogent.Cogent.__str__"><code class="docutils literal notranslate">__str__()</span></code></a></li>
-<li><a class="reference internal" href="#cognition.cogent.cogent.Cogent.dp"><code class="docutils literal notranslate">dp</span></code></a></li>
-<li><a class="reference internal" href="#cognition.cogent.cogent.Cogent.name"><code class="docutils literal notranslate">name</span></code></a></li>
-<li><a class="reference internal" href="#cognition.cogent.cogent.Cogent.params"><code class="docutils literal notranslate">params</span></code></a></li>
-<li><a class="reference internal" href="#cognition.cogent.cogent.Cogent.add_sensor"><code class="docutils literal notranslate">add_sensor()</span></code></a></li>
-<li><a class="reference internal" href="#cognition.cogent.cogent.Cogent.sensor"><code class="docutils literal notranslate">sensor()</span></code></a></li>
-<li><a class="reference internal" href="#cognition.cogent.cogent.Cogent.as_sensor"><code class="docutils literal notranslate">as_sensor()</span></code></a></li>
-<li><a class="reference internal" href="#cognition.cogent.cogent.Cogent.add_actuator"><code class="docutils literal notranslate">add_actuator()</span></code></a></li>
-<li><a class="reference internal" href="#cognition.cogent.cogent.Cogent.actuator"><code class="docutils literal notranslate">actuator()</span></code></a></li>
-<li><a class="reference internal" href="#cognition.cogent.cogent.Cogent.as_actuator"><code class="docutils literal notranslate">as_actuator()</span></code></a></li>
-<li><a class="reference internal" href="#cognition.cogent.cogent.Cogent.perception"><code class="docutils literal notranslate">perception()</span></code></a></li>
-<li><a class="reference internal" href="#cognition.cogent.cogent.Cogent.gate_run_once"><code class="docutils literal notranslate">gate_run_once()</span></code></a></li>
-<li><a class="reference internal" href="#cognition.cogent.cogent.Cogent.gate_run_forever"><code class="docutils literal notranslate">gate_run_forever()</span></code></a></li>
-<li><a class="reference internal" href="#cognition.cogent.cogent.Cogent.__call__"><code class="docutils literal notranslate">__call__()</span></code></a></li>
+<li><a class="reference internal" href="#cognition.cogent.cogent.Cogent.DEFAULT_NAME"><code class="docutils literal notranslate"><span class="pre">Cogent.DEFAULT_NAME</span></code></a></li>
+<li><a class="reference internal" href="#cognition.cogent.cogent.Cogent.__init_subclass__"><code class="docutils literal notranslate"><span class="pre">Cogent.__init_subclass__()</span></code></a></li>
+<li><a class="reference internal" href="#cognition.cogent.cogent.Cogent.__str__"><code class="docutils literal notranslate"><span class="pre">Cogent.__str__()</span></code></a></li>
+<li><a class="reference internal" href="#cognition.cogent.cogent.Cogent.dp"><code class="docutils literal notranslate"><span class="pre">Cogent.dp</span></code></a></li>
+<li><a class="reference internal" href="#cognition.cogent.cogent.Cogent.name"><code class="docutils literal notranslate"><span class="pre">Cogent.name</span></code></a></li>
+<li><a class="reference internal" href="#cognition.cogent.cogent.Cogent.params"><code class="docutils literal notranslate"><span class="pre">Cogent.params</span></code></a></li>
+<li><a class="reference internal" href="#cognition.cogent.cogent.Cogent.add_sensor"><code class="docutils literal notranslate"><span class="pre">Cogent.add_sensor()</span></code></a></li>
+<li><a class="reference internal" href="#cognition.cogent.cogent.Cogent.sensor"><code class="docutils literal notranslate"><span class="pre">Cogent.sensor()</span></code></a></li>
+<li><a class="reference internal" href="#cognition.cogent.cogent.Cogent.as_sensor"><code class="docutils literal notranslate"><span class="pre">Cogent.as_sensor()</span></code></a></li>
+<li><a class="reference internal" href="#cognition.cogent.cogent.Cogent.add_actuator"><code class="docutils literal notranslate"><span class="pre">Cogent.add_actuator()</span></code></a></li>
+<li><a class="reference internal" href="#cognition.cogent.cogent.Cogent.actuator"><code class="docutils literal notranslate"><span class="pre">Cogent.actuator()</span></code></a></li>
+<li><a class="reference internal" href="#cognition.cogent.cogent.Cogent.as_actuator"><code class="docutils literal notranslate"><span class="pre">Cogent.as_actuator()</span></code></a></li>
+<li><a class="reference internal" href="#cognition.cogent.cogent.Cogent.perception"><code class="docutils literal notranslate"><span class="pre">Cogent.perception()</span></code></a></li>
+<li><a class="reference internal" href="#cognition.cogent.cogent.Cogent.gate_run_once"><code class="docutils literal notranslate"><span class="pre">Cogent.gate_run_once()</span></code></a></li>
+<li><a class="reference internal" href="#cognition.cogent.cogent.Cogent.gate_run_forever"><code class="docutils literal notranslate"><span class="pre">Cogent.gate_run_forever()</span></code></a></li>
+<li><a class="reference internal" href="#cognition.cogent.cogent.Cogent.__call__"><code class="docutils literal notranslate"><span class="pre">Cogent.__call__()</span></code></a></li>
 </ul>
 </li>
 </ul>
@@ -200,10 +201,10 @@ data-aria-dark="Switch to auto color mode">
       <div class="relative min-w-0 max-w-6xl px-6 pb-6 pt-8 xl:px-12">
   <article class="yue" role="main">
           <section id="module-cognition.cogent.cogent">
-<span id="cognition-cogent-cogent"></span><h1>cognition.cogent.cogent<a class="headerlink" href="#module-cognition.cogent.cogent" title="Link to this heading">¶</a></h1>
+<span id="cognition-cogent-cogent"></span><h1>cognition.cogent.cogent<a class="headerlink" href="#module-cognition.cogent.cogent" title="Link to this heading">#</a></h1>
 <p>(Cog)nitive ag(ents)</p>
 <section id="classes">
-<h2>Classes<a class="headerlink" href="#classes" title="Link to this heading">¶</a></h2>
+<h2>Classes<a class="headerlink" href="#classes" title="Link to this heading">#</a></h2>
 <div class="table-wrapper autosummary longtable docutils container">
 <table class="autosummary longtable docutils align-default">
 <tbody>
@@ -215,7 +216,7 @@ data-aria-dark="Switch to auto color mode">
 </div>
 </section>
 <section id="functions">
-<h2>Functions<a class="headerlink" href="#functions" title="Link to this heading">¶</a></h2>
+<h2>Functions<a class="headerlink" href="#functions" title="Link to this heading">#</a></h2>
 <div class="table-wrapper autosummary longtable docutils container">
 <table class="autosummary longtable docutils align-default">
 <tbody>
@@ -230,10 +231,10 @@ data-aria-dark="Switch to auto color mode">
 </div>
 </section>
 <section id="module-contents">
-<h2>Module Contents<a class="headerlink" href="#module-contents" title="Link to this heading">¶</a></h2>
+<h2>Module Contents<a class="headerlink" href="#module-contents" title="Link to this heading">#</a></h2>
 <dl class="py function">
 <dt class="sig sig-object py" id="cognition.cogent.cogent.self_sensor">
-<span class="sig-prename descclassname"><span class="pre">cognition.cogent.cogent.</span></span><span class="sig-name descname"><span class="pre">self_sensor</span></span><span class="sig-paren">[</span><em class="sig-param"><span class="n"><span class="pre">C</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">T</span></span></em><span class="sig-paren">]</span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">m</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.cogent.cogent.self_sensor" title="Link to this definition">¶</a></dt>
+<span class="sig-prename descclassname"><span class="pre">cognition.cogent.cogent.</span></span><span class="sig-name descname"><span class="pre">self_sensor</span></span><span class="sig-paren">[</span><em class="sig-param"><span class="n"><span class="pre">C</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">T</span></span></em><span class="sig-paren">]</span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">m</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.cogent.cogent.self_sensor" title="Link to this definition">#</a></dt>
 <dd><p>Decorator to mark a cogent method for use as a sensor upon instance init</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -250,7 +251,7 @@ data-aria-dark="Switch to auto color mode">
 
 <dl class="py function">
 <dt class="sig sig-object py" id="cognition.cogent.cogent.self_actuator">
-<span class="sig-prename descclassname"><span class="pre">cognition.cogent.cogent.</span></span><span class="sig-name descname"><span class="pre">self_actuator</span></span><span class="sig-paren">[</span><em class="sig-param"><span class="n"><span class="pre">C</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">P</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">F</span></span></em><span class="sig-paren">]</span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">m</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.cogent.cogent.self_actuator" title="Link to this definition">¶</a></dt>
+<span class="sig-prename descclassname"><span class="pre">cognition.cogent.cogent.</span></span><span class="sig-name descname"><span class="pre">self_actuator</span></span><span class="sig-paren">[</span><em class="sig-param"><span class="n"><span class="pre">C</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">P</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">F</span></span></em><span class="sig-paren">]</span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">m</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.cogent.cogent.self_actuator" title="Link to this definition">#</a></dt>
 <dd><p>Decorator to mark a cogent method for use as an actuator upon instance init</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -267,7 +268,7 @@ data-aria-dark="Switch to auto color mode">
 
 <dl class="py class">
 <dt class="sig sig-object py" id="cognition.cogent.cogent.Cogent">
-<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">cognition.cogent.cogent.</span></span><span class="sig-name descname"><span class="pre">Cogent</span></span><span class="sig-paren">[</span><em class="sig-param"><span class="n"><span class="pre">DP</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="../../decision/core/index.html#cognition.decision.core.BaseDecisionProcess" title="cognition.decision.core.BaseDecisionProcess"><span class="pre">cognition.decision.core.BaseDecisionProcess</span></a><span class="p"><span class="pre">[</span></span><span class="pre">Any</span><span class="p"><span class="pre">]</span></span></span></em><span class="sig-paren">]</span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">decision_process</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">name</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">DEFAULT_NAME</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">kwargs</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.cogent.cogent.Cogent" title="Link to this definition">¶</a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">cognition.cogent.cogent.</span></span><span class="sig-name descname"><span class="pre">Cogent</span></span><span class="sig-paren">[</span><em class="sig-param"><span class="n"><span class="pre">DP</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="../../decision/core/index.html#cognition.decision.core.BaseDecisionProcess" title="cognition.decision.core.BaseDecisionProcess"><span class="pre">cognition.decision.core.BaseDecisionProcess</span></a><span class="p"><span class="pre">[</span></span><span class="pre">Any</span><span class="p"><span class="pre">]</span></span></span></em><span class="sig-paren">]</span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">decision_process</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">name</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">DEFAULT_NAME</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">kwargs</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.cogent.cogent.Cogent" title="Link to this definition">#</a></dt>
 <dd><p>Bases: <a class="reference internal" href="../../decision/dp/index.html#cognition.decision.dp.NamedObject" title="cognition.decision.dp.NamedObject"><code class="xref py py-obj docutils literal notranslate"><span class="pre">cognition.decision.dp.NamedObject</span></code></a></p>
 <p>Base for a cognitive agent that uses type <code class="docutils literal notranslate"><span class="pre">S</span></code>
 for decision process state, and <code class="docutils literal notranslate"><span class="pre">DP</span></code> as the
@@ -283,12 +284,12 @@ type of decision process</p>
 </dl>
 <dl class="py attribute">
 <dt class="sig sig-object py" id="cognition.cogent.cogent.Cogent.DEFAULT_NAME">
-<span class="sig-name descname"><span class="pre">DEFAULT_NAME</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'cogent'</span></span><a class="headerlink" href="#cognition.cogent.cogent.Cogent.DEFAULT_NAME" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">DEFAULT_NAME</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'cogent'</span></span><a class="headerlink" href="#cognition.cogent.cogent.Cogent.DEFAULT_NAME" title="Link to this definition">#</a></dt>
 <dd></dd></dl>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="cognition.cogent.cogent.Cogent.__init_subclass__">
-<span class="property"><span class="k"><span class="pre">classmethod</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">__init_subclass__</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">kwargs</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.cogent.cogent.Cogent.__init_subclass__" title="Link to this definition">¶</a></dt>
+<span class="property"><span class="k"><span class="pre">classmethod</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">__init_subclass__</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">kwargs</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.cogent.cogent.Cogent.__init_subclass__" title="Link to this definition">#</a></dt>
 <dd><dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
 <dd class="field-odd"><p><strong>kwargs</strong> (<em>Any</em>)</p>
@@ -301,7 +302,7 @@ type of decision process</p>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="cognition.cogent.cogent.Cogent.__str__">
-<span class="sig-name descname"><span class="pre">__str__</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#cognition.cogent.cogent.Cogent.__str__" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">__str__</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#cognition.cogent.cogent.Cogent.__str__" title="Link to this definition">#</a></dt>
 <dd><dl class="field-list simple">
 <dt class="field-odd">Return type<span class="colon">:</span></dt>
 <dd class="field-odd"><p>str</p>
@@ -311,7 +312,7 @@ type of decision process</p>
 
 <dl class="py property">
 <dt class="sig sig-object py" id="cognition.cogent.cogent.Cogent.dp">
-<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">dp</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">DP</span></span><a class="headerlink" href="#cognition.cogent.cogent.Cogent.dp" title="Link to this definition">¶</a></dt>
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">dp</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">DP</span></span><a class="headerlink" href="#cognition.cogent.cogent.Cogent.dp" title="Link to this definition">#</a></dt>
 <dd><dl class="field-list simple">
 <dt class="field-odd">Returns<span class="colon">:</span></dt>
 <dd class="field-odd"><p>decision process for this cogent</p>
@@ -324,7 +325,7 @@ type of decision process</p>
 
 <dl class="py property">
 <dt class="sig sig-object py" id="cognition.cogent.cogent.Cogent.name">
-<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">name</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#cognition.cogent.cogent.Cogent.name" title="Link to this definition">¶</a></dt>
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">name</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#cognition.cogent.cogent.Cogent.name" title="Link to this definition">#</a></dt>
 <dd><dl class="field-list simple">
 <dt class="field-odd">Returns<span class="colon">:</span></dt>
 <dd class="field-odd"><p>cogent’s name</p>
@@ -337,7 +338,7 @@ type of decision process</p>
 
 <dl class="py property">
 <dt class="sig sig-object py" id="cognition.cogent.cogent.Cogent.params">
-<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">params</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">collections.abc.Mapping</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">Any</span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#cognition.cogent.cogent.Cogent.params" title="Link to this definition">¶</a></dt>
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">params</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">collections.abc.Mapping</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">Any</span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#cognition.cogent.cogent.Cogent.params" title="Link to this definition">#</a></dt>
 <dd><dl class="field-list simple">
 <dt class="field-odd">Returns<span class="colon">:</span></dt>
 <dd class="field-odd"><p>optional augmentations to the cogent</p>
@@ -350,7 +351,7 @@ type of decision process</p>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="cognition.cogent.cogent.Cogent.add_sensor">
-<span class="sig-name descname"><span class="pre">add_sensor</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">sensor</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.cogent.cogent.Cogent.add_sensor" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">add_sensor</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">sensor</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.cogent.cogent.Cogent.add_sensor" title="Link to this definition">#</a></dt>
 <dd><p>Add a sensor to the cogent</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -367,7 +368,7 @@ type of decision process</p>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="cognition.cogent.cogent.Cogent.sensor">
-<span class="sig-name descname"><span class="pre">sensor</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">kwargs</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.cogent.cogent.Cogent.sensor" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">sensor</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">kwargs</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.cogent.cogent.Cogent.sensor" title="Link to this definition">#</a></dt>
 <dd><p>Decorator version of <a class="reference internal" href="#cognition.cogent.cogent.Cogent.add_sensor" title="cognition.cogent.cogent.Cogent.add_sensor"><code class="xref py py-meth docutils literal notranslate"><span class="pre">Cogent.add_sensor()</span></code></a></p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -384,7 +385,7 @@ type of decision process</p>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="cognition.cogent.cogent.Cogent.as_sensor">
-<span class="sig-name descname"><span class="pre">as_sensor</span></span><span class="sig-paren">[</span><em class="sig-param"><span class="n"><span class="pre">T</span></span></em><span class="sig-paren">]</span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">name</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.cogent.cogent.Cogent.as_sensor" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">as_sensor</span></span><span class="sig-paren">[</span><em class="sig-param"><span class="n"><span class="pre">T</span></span></em><span class="sig-paren">]</span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">name</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.cogent.cogent.Cogent.as_sensor" title="Link to this definition">#</a></dt>
 <dd><p>Decorator version of <a class="reference internal" href="../env/index.html#cognition.cogent.env.create_sensor" title="cognition.cogent.env.create_sensor"><code class="xref py py-func docutils literal notranslate"><span class="pre">env.create_sensor()</span></code></a></p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -401,7 +402,7 @@ type of decision process</p>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="cognition.cogent.cogent.Cogent.add_actuator">
-<span class="sig-name descname"><span class="pre">add_actuator</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">actuator</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.cogent.cogent.Cogent.add_actuator" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">add_actuator</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">actuator</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.cogent.cogent.Cogent.add_actuator" title="Link to this definition">#</a></dt>
 <dd><p>Add an actuator to the cogent</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -418,7 +419,7 @@ type of decision process</p>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="cognition.cogent.cogent.Cogent.actuator">
-<span class="sig-name descname"><span class="pre">actuator</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">kwargs</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.cogent.cogent.Cogent.actuator" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">actuator</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">kwargs</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.cogent.cogent.Cogent.actuator" title="Link to this definition">#</a></dt>
 <dd><p>Decorator version of <a class="reference internal" href="#cognition.cogent.cogent.Cogent.add_actuator" title="cognition.cogent.cogent.Cogent.add_actuator"><code class="xref py py-meth docutils literal notranslate"><span class="pre">Cogent.add_actuator()</span></code></a></p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -435,7 +436,7 @@ type of decision process</p>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="cognition.cogent.cogent.Cogent.as_actuator">
-<span class="sig-name descname"><span class="pre">as_actuator</span></span><span class="sig-paren">[</span><em class="sig-param"><span class="n"><span class="pre">P</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">F</span></span></em><span class="sig-paren">]</span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">name</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.cogent.cogent.Cogent.as_actuator" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">as_actuator</span></span><span class="sig-paren">[</span><em class="sig-param"><span class="n"><span class="pre">P</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">F</span></span></em><span class="sig-paren">]</span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">name</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.cogent.cogent.Cogent.as_actuator" title="Link to this definition">#</a></dt>
 <dd><p>Decorator version of <a class="reference internal" href="../env/index.html#cognition.cogent.env.create_actuator" title="cognition.cogent.env.create_actuator"><code class="xref py py-func docutils literal notranslate"><span class="pre">env.create_actuator()</span></code></a></p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -452,7 +453,7 @@ type of decision process</p>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="cognition.cogent.cogent.Cogent.perception">
-<span class="sig-name descname"><span class="pre">perception</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#cognition.cogent.cogent.Cogent.perception" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">perception</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#cognition.cogent.cogent.Cogent.perception" title="Link to this definition">#</a></dt>
 <dd><p>All added sensors are routed to the decision process IO container</p>
 <dl class="field-list simple">
 <dt class="field-odd">Return type<span class="colon">:</span></dt>
@@ -463,7 +464,7 @@ type of decision process</p>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="cognition.cogent.cogent.Cogent.gate_run_once">
-<span class="property"><span class="k"><span class="pre">static</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">gate_run_once</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">_c</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.cogent.cogent.Cogent.gate_run_once" title="Link to this definition">¶</a></dt>
+<span class="property"><span class="k"><span class="pre">static</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">gate_run_once</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">_c</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.cogent.cogent.Cogent.gate_run_once" title="Link to this definition">#</a></dt>
 <dd><p>Immediate end upon decision process termination</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -477,7 +478,7 @@ type of decision process</p>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="cognition.cogent.cogent.Cogent.gate_run_forever">
-<span class="property"><span class="k"><span class="pre">static</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">gate_run_forever</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">_c</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.cogent.cogent.Cogent.gate_run_forever" title="Link to this definition">¶</a></dt>
+<span class="property"><span class="k"><span class="pre">static</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">gate_run_forever</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">_c</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.cogent.cogent.Cogent.gate_run_forever" title="Link to this definition">#</a></dt>
 <dd><p>Restarts decision process upon termination</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -491,7 +492,7 @@ type of decision process</p>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="cognition.cogent.cogent.Cogent.__call__">
-<span class="sig-name descname"><span class="pre">__call__</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">repeat_p</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">gate_run_once</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">max_cycles</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">dp_err_p</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">other_err_p</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">args</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.cogent.cogent.Cogent.__call__" title="Link to this definition">¶</a></dt>
+<span class="sig-name descname"><span class="pre">__call__</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">repeat_p</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">gate_run_once</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">max_cycles</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">dp_err_p</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">other_err_p</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">args</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#cognition.cogent.cogent.Cogent.__call__" title="Link to this definition">#</a></dt>
 <dd><p>After initialization (dp.reinit, add arguments),
 runs a cogent loop…</p>
 <ol class="arabic simple">
@@ -574,5 +575,5 @@ error type occurs (or raise if <code class="docutils literal notranslate"><span 
       <script src="../../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
       <script src="../../../../_static/clipboard.min.js?v=a7894cd8"></script>
       <script src="../../../../_static/copybutton.js?v=f281be69"></script>
-      <script src="../../../../_static/shibuya.js?v=cac61aee"></script></body>
+      <script src="../../../../_static/shibuya.js?v=50760d75"></script></body>
 </html>

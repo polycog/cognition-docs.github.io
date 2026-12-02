@@ -6,7 +6,7 @@
     function setColorMode(t){let e=document.documentElement;e.setAttribute("data-color-mode",t);let a=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches,s=t;"auto"===t&&(s=a?"dark":"light"),"light"===s?(e.classList.remove("dark"),e.classList.add("light")):(e.classList.remove("light"),e.classList.add("dark"))}
     setColorMode(localStorage._theme||"auto");
   </script><link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=e1a1ceaf" />
-    <link rel="stylesheet" type="text/css" href="../_static/shibuya.css?v=44020203" />
+    <link rel="stylesheet" type="text/css" href="../_static/shibuya.css?v=2ceb65ce" />
     <link rel="stylesheet" type="text/css" href="../_static/graphviz.css?v=4ae1632d" />
     <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
     <link media="print" rel="stylesheet" type="text/css" href="../_static/print.css?v=20ff2c19" />
@@ -20,7 +20,8 @@
   --sy-f-heading: "Inter", var(--sy-f-sys), var(--sy-f-cjk), sans-serif;
 }
 </style>
-    <meta property="og:type" content="website"/><meta property="og:title" content="Decision Process (DP)"/>
+    
+  <meta property="og:type" content="website"/><meta property="og:title" content="Decision Process (DP)"/>
     <meta name="twitter:card" content="summary"/>
   </head>
 <body><div class="sy-head">
@@ -176,7 +177,7 @@ data-aria-dark="Switch to auto color mode">
       <div class="relative min-w-0 max-w-6xl px-6 pb-6 pt-8 xl:px-12">
   <article class="yue" role="main">
           <section class="tex2jax_ignore mathjax_ignore" id="decision-process-dp">
-<h1>Decision Process (DP)<a class="headerlink" href="#decision-process-dp" title="Link to this heading">¶</a></h1>
+<h1>Decision Process (DP)<a class="headerlink" href="#decision-process-dp" title="Link to this heading">#</a></h1>
 <p>A <code class="docutils literal notranslate"><span class="pre">DecisionProcess</span></code> is a <strong>declarative, state-driven execution machine</strong> that continually matches a state against a collection of independent operators to determine the next step.</p>
 <div class="note admonition">
 <p class="admonition-title">Agentic AI Equivalent</p>
@@ -196,7 +197,7 @@ data-aria-dark="Switch to auto color mode">
 </ul>
 <p><code class="docutils literal notranslate"><span class="pre">cognition</span></code> uses <code class="docutils literal notranslate"><span class="pre">DecisionProcess</span></code> to continuously evaluate declarative decision criteria against a live state, dynamically computing, executing, and adjusting workflows in real-time. This conceptualization is similar in spirit to a combination of event-driven and data-driven programming paradigms, but they are purpose-built for agentic systems.</p>
 <section id="what-are-the-scientific-principles">
-<h2>What are the scientific principles?<a class="headerlink" href="#what-are-the-scientific-principles" title="Link to this heading">¶</a></h2>
+<h2>What are the scientific principles?<a class="headerlink" href="#what-are-the-scientific-principles" title="Link to this heading">#</a></h2>
 <p>A Decision Process is a generalization of multiple approaches to specifying decision-making policies.</p>
 <p>A Knowledge Augmented <code class="docutils literal notranslate"><span class="pre">DecisionProcess</span></code> (KADP) grounds its execution in formal decision theory and state-space search. While it shares the foundational concepts of states and actions with Markov Decision Processes (MDPs), it diverges from data-driven reinforcement learning by operationalizing the Problem Space Hypothesis by replacing trial-and-error optimization with explicitly programmed expert domain knowledge.</p>
 <p>Rather than relying on environment simulators, reward functions, discount factors, or probabilistic state transitions, a KADP uses deterministic programmatic operators, preconditions, and termination checks. This design bypasses the cold-start problem of reinforcement learning, enabling predictable, auditable, and expert-driven decision-making from the very first step.</p>
@@ -212,7 +213,7 @@ data-aria-dark="Switch to auto color mode">
 </div>
 </section>
 <section id="why-use-a-decision-process">
-<h2>Why use a decision process?<a class="headerlink" href="#why-use-a-decision-process" title="Link to this heading">¶</a></h2>
+<h2>Why use a decision process?<a class="headerlink" href="#why-use-a-decision-process" title="Link to this heading">#</a></h2>
 <p>Using a decision process for orchestration provides an ideal middle ground between deterministic code and non-deterministic AI generation. It fundamentally <strong>balances the need for flexible process execution with the controllability of the process.</strong></p>
 <ul class="simple">
 <li><p><strong>Context-Aware Flexibility:</strong> It behaves with the flexibility of an LLM-driven orchestration, using a live state to dynamically figure out what to do next.</p></li>
@@ -220,11 +221,11 @@ data-aria-dark="Switch to auto color mode">
 </ul>
 </section>
 <section id="implementation-details">
-<h2>Implementation Details<a class="headerlink" href="#implementation-details" title="Link to this heading">¶</a></h2>
+<h2>Implementation Details<a class="headerlink" href="#implementation-details" title="Link to this heading">#</a></h2>
 <p>The <code class="docutils literal notranslate"><span class="pre">DecisionProcess</span></code> operates on a continuous cycle of evaluating state and executing actions:</p>
 <p><img alt="Decision Process Cycle" src="../_images/dp_cycle.png" /></p>
 <section id="core-components">
-<h3>Core Components<a class="headerlink" href="#core-components" title="Link to this heading">¶</a></h3>
+<h3>Core Components<a class="headerlink" href="#core-components" title="Link to this heading">#</a></h3>
 <ul class="simple">
 <li><p><code class="docutils literal notranslate"><span class="pre">state</span></code>: Defines the mutable data needed to represent process progress. Upon initialization of the DP, you provide a function to supply its initial state.</p></li>
 <li><p><code class="docutils literal notranslate"><span class="pre">IOContainer</span></code>: Provides the process with access to non-state data and channels.</p>
@@ -242,7 +243,7 @@ data-aria-dark="Switch to auto color mode">
 </div>
 </section>
 <section id="the-dp-cycle-phases">
-<h3>The DP Cycle (Phases)<a class="headerlink" href="#the-dp-cycle-phases" title="Link to this heading">¶</a></h3>
+<h3>The DP Cycle (Phases)<a class="headerlink" href="#the-dp-cycle-phases" title="Link to this heading">#</a></h3>
 <p>The DP continually executes a cycle consisting of the following phases:</p>
 <ol class="arabic simple">
 <li><p><code class="docutils literal notranslate"><span class="pre">Elaboration</span></code> (via <code class="docutils literal notranslate"><span class="pre">Elaborator</span></code>): Computes value(s) based upon the current state and IO.</p></li>
@@ -267,7 +268,7 @@ data-aria-dark="Switch to auto color mode">
 </div>
 </section>
 <section id="useful-dp-related-abstractions">
-<h3>Useful DP-related Abstractions<a class="headerlink" href="#useful-dp-related-abstractions" title="Link to this heading">¶</a></h3>
+<h3>Useful DP-related Abstractions<a class="headerlink" href="#useful-dp-related-abstractions" title="Link to this heading">#</a></h3>
 <p>While highly flexible, the <code class="docutils literal notranslate"><span class="pre">BaseDecisionProcess</span></code> can be cumbersome to use raw. The <code class="docutils literal notranslate"><span class="pre">DecisionProcess</span></code> subclass integrates common conveniences:</p>
 <ul class="simple">
 <li><p><code class="docutils literal notranslate"><span class="pre">NamedObject</span></code>: An object with an informational read-only name and key/value parameters.</p></li>
@@ -307,7 +308,7 @@ data-aria-dark="Switch to auto color mode">
 </div>
 </section>
 <section id="useful-dp-state-related-abstractions">
-<h3>Useful DP-State-related Abstractions<a class="headerlink" href="#useful-dp-state-related-abstractions" title="Link to this heading">¶</a></h3>
+<h3>Useful DP-State-related Abstractions<a class="headerlink" href="#useful-dp-state-related-abstractions" title="Link to this heading">#</a></h3>
 <ul class="simple">
 <li><p><code class="docutils literal notranslate"><span class="pre">SelfReinitState</span></code>: Implements <code class="docutils literal notranslate"><span class="pre">__call__</span></code> so that supplying an instance as a state initialization function enables custom reinitialization logic.</p></li>
 <li><p><code class="docutils literal notranslate"><span class="pre">Elaborable</span></code> Protocol: If a DP state implements this, it receives a per-cycle callback for within-object elaboration.</p>
@@ -330,7 +331,7 @@ data-aria-dark="Switch to auto color mode">
 </ul>
 </section>
 <section id="typical-dp-usage-e-g-isolated-testing">
-<h3>Typical DP Usage (e.g., Isolated Testing)<a class="headerlink" href="#typical-dp-usage-e-g-isolated-testing" title="Link to this heading">¶</a></h3>
+<h3>Typical DP Usage (e.g., Isolated Testing)<a class="headerlink" href="#typical-dp-usage-e-g-isolated-testing" title="Link to this heading">#</a></h3>
 <ol class="arabic simple">
 <li><p><strong>Design DP state:</strong> (e.g., author a custom state class).</p></li>
 <li><p><strong>Instantiate a DP:</strong> Supply it with a function that outputs an initial state value.</p></li>
@@ -396,5 +397,5 @@ data-aria-dark="Switch to auto color mode">
       <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
       <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
       <script src="../_static/copybutton.js?v=f281be69"></script>
-      <script src="../_static/shibuya.js?v=cac61aee"></script></body>
+      <script src="../_static/shibuya.js?v=50760d75"></script></body>
 </html>
